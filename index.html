@@ -14,7 +14,6 @@
     --border: #dcd6ca;
     --border-strong: #bfb7a7;
 
-    /* Familietakken */
     --branch-vdk: #2c4a6e;
     --branch-lob: #3d6b59;
     --branch-dg: #9e582b;
@@ -22,7 +21,6 @@
     --branch-mok: #8c6d23;
     --branch-other: #52646b;
 
-    /* Betrouwbaarheid */
     --ok-bg: #eaf4ee;
     --ok-fg: #1d5b37;
     --warn-bg: #fdf4e3;
@@ -31,7 +29,7 @@
     --unc-fg: #722b49;
 
     --shadow-sm: 0 2px 6px rgba(31, 36, 40, 0.06);
-    --shadow-md: 0 8px 24px rgba(31, 36, 40, 0.10);
+    --shadow-md: 0 8px 24px rgba(31, 36, 40, 0.11);
     --radius: 10px;
   }
 
@@ -45,692 +43,363 @@
     line-height: 1.55;
     -webkit-font-smoothing: antialiased;
   }
-
-  h1, h2, h3, .serif {
-    font-family: Georgia, "Times New Roman", Palatino, serif;
-    letter-spacing: -0.01em;
-  }
+  h1, h2, h3, .serif { font-family: Georgia, "Times New Roman", Palatino, serif; letter-spacing: -0.01em; }
 
   /* Header */
   header.hero {
     background: linear-gradient(180deg, #212c38 0%, #2c3a47 100%);
     color: #f7f4ee;
-    padding: 2.2rem 1.5rem 1.8rem;
+    padding: 2.1rem 1.5rem 1.7rem;
     border-bottom: 4px solid #b58d4b;
   }
-  .container {
-    max-width: 1380px;
-    margin: 0 auto;
-    padding: 0 1.25rem;
-  }
+  .container { max-width: 1440px; margin: 0 auto; padding: 0 1.25rem; }
   .hero-eyebrow {
-    font-size: 0.78rem;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: #d8c298;
-    margin: 0 0 0.4rem;
-    font-weight: 600;
+    font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.12em;
+    color: #d8c298; margin: 0 0 0.4rem; font-weight: 600;
   }
-  .hero h1 {
-    margin: 0 0 0.65rem;
-    font-size: clamp(1.55rem, 3vw, 2.35rem);
-    font-weight: 700;
-    line-height: 1.2;
-  }
-  .hero p.lead {
-    margin: 0;
-    max-width: 860px;
-    color: #dde3e9;
-    font-size: 0.96rem;
-  }
-  .hero-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.6rem;
-    margin-top: 1.2rem;
-  }
+  .hero h1 { margin: 0 0 0.65rem; font-size: clamp(1.55rem, 3vw, 2.3rem); line-height: 1.2; }
+  .hero p.lead { margin: 0; max-width: 900px; color: #dde3e9; font-size: 0.95rem; }
+  .hero-nav { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.15rem; }
   .hero-nav a {
-    color: #f7f4ee;
-    text-decoration: none;
-    font-size: 0.85rem;
-    padding: 0.42rem 0.85rem;
-    border-radius: 999px;
-    background: rgba(255,255,255,0.11);
-    border: 1px solid rgba(255,255,255,0.18);
-    transition: background 0.15s;
+    color: #f7f4ee; text-decoration: none; font-size: 0.85rem; padding: 0.4rem 0.85rem;
+    border-radius: 999px; background: rgba(255,255,255,0.11); border: 1px solid rgba(255,255,255,0.2);
   }
   .hero-nav a:hover { background: rgba(255,255,255,0.22); }
 
-  /* Toolbar & Legend */
+  /* Toolbar */
   .controls-bar {
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    padding: 0.9rem 1.25rem;
-    position: sticky;
-    top: 0;
-    z-index: 40;
-    box-shadow: var(--shadow-sm);
+    background: var(--surface); border-bottom: 1px solid var(--border);
+    padding: 0.85rem 1.25rem; position: sticky; top: 0; z-index: 40; box-shadow: var(--shadow-sm);
   }
   .controls-inner {
-    max-width: 1380px;
-    margin: 0 auto;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.75rem;
+    max-width: 1440px; margin: 0 auto; display: flex; flex-wrap: wrap;
+    align-items: center; justify-content: space-between; gap: 0.75rem;
   }
-  .btn-group {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.45rem;
-    align-items: center;
-  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }
   button.btn {
-    appearance: none;
-    border: 1px solid var(--border-strong);
-    background: var(--surface-soft);
-    color: var(--ink);
-    padding: 0.42rem 0.8rem;
-    border-radius: 7px;
-    font-size: 0.84rem;
-    font-weight: 500;
-    cursor: pointer;
-    transition: all 0.15s;
+    appearance: none; border: 1px solid var(--border-strong); background: var(--surface-soft);
+    color: var(--ink); padding: 0.42rem 0.8rem; border-radius: 7px; font-size: 0.83rem;
+    font-weight: 500; cursor: pointer; transition: background 0.15s;
   }
   button.btn:hover { background: #eeeae0; }
-  button.btn.active {
-    background: #233242;
-    color: #fff;
-    border-color: #233242;
-  }
-  button.btn.primary {
-    background: #2c4a6e;
-    color: #fff;
-    border-color: #2c4a6e;
-  }
+  button.btn.active { background: #233242; color: #fff; border-color: #233242; }
+  button.btn.primary { background: #2c4a6e; color: #fff; border-color: #2c4a6e; }
   button.btn.primary:hover { background: #213956; }
 
+  /* Legend */
   .legend-panel {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 1rem 1.2rem;
-    margin: 1.25rem auto 1rem;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 1rem;
-    font-size: 0.82rem;
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 0.95rem 1.2rem; margin: 1.2rem auto 1rem;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.95rem; font-size: 0.81rem;
   }
   .legend-group h4 {
-    margin: 0 0 0.45rem;
-    font-size: 0.76rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--muted);
+    margin: 0 0 0.4rem; font-size: 0.75rem; text-transform: uppercase;
+    letter-spacing: 0.08em; color: var(--muted);
   }
-  .legend-items {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.45rem 0.9rem;
-  }
-  .legend-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-  }
-  .swatch {
-    width: 12px;
-    height: 12px;
-    border-radius: 3px;
-    display: inline-block;
-    flex-shrink: 0;
-  }
-  .line-sample {
-    width: 26px;
-    height: 0;
-    border-top: 2.5px solid #3c4650;
-    display: inline-block;
-  }
+  .legend-items { display: flex; flex-wrap: wrap; gap: 0.4rem 0.85rem; }
+  .legend-item { display: inline-flex; align-items: center; gap: 0.38rem; }
+  .swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  .line-sample { width: 26px; height: 0; border-top: 2.5px solid #3c4650; display: inline-block; }
   .line-sample.dashed { border-top-style: dashed; border-top-color: #7c858e; }
   .line-sample.second { border-top-style: dashed; border-top-color: #8c6d23; }
   .line-sample.cousin { border-top: 3px solid #7a3348; }
-  .box-sample {
-    width: 18px;
-    height: 12px;
-    border-radius: 3px;
-    border: 2px solid #2c4a6e;
-    background: #fff;
-    display: inline-block;
-  }
+  .box-sample { width: 18px; height: 12px; border-radius: 3px; border: 2px solid #2c4a6e; background: #fff; display: inline-block; }
   .box-sample.dashed { border-style: dashed; border-color: #8a5600; background: #fffdf7; }
 
-  /* Tree Viewport */
+  /* Tree */
   .tree-wrapper {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    margin: 0 auto 2rem;
-    box-shadow: var(--shadow-sm);
-    overflow: auto;
-    position: relative;
-    -webkit-overflow-scrolling: touch;
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    margin: 0 auto 2rem; box-shadow: var(--shadow-sm); overflow: hidden;
   }
   .tree-hint {
-    font-size: 0.78rem;
-    color: var(--muted);
-    padding: 0.55rem 1rem;
-    border-bottom: 1px solid #ece7dd;
-    background: var(--surface-soft);
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 0.5rem;
+    font-size: 0.78rem; color: var(--muted); padding: 0.55rem 1rem;
+    border-bottom: 1px solid #ece7dd; background: var(--surface-soft);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;
   }
   .tree-scroll {
-    overflow: auto;
-    padding: 1.5rem 1.5rem 2.2rem;
+    overflow: auto; padding: 1.5rem 1.5rem 2.2rem; -webkit-overflow-scrolling: touch;
+  }
+  .tree-scale-box {
+    display: inline-block;
+    position: relative;
   }
   .tree-stage {
     position: relative;
     display: inline-flex;
     flex-direction: column;
-    gap: 54px;
+    gap: 78px;
     min-width: 100%;
     transform-origin: top left;
-    transition: transform 0.15s ease;
-    padding: 10px 24px 20px 10px;
+    padding: 12px 32px 24px 12px;
   }
   svg#tree-lines {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    overflow: visible;
-    z-index: 1;
+    position: absolute; top: 0; left: 0;
+    pointer-events: none; overflow: visible; z-index: 1;
+  }
+  svg#tree-labels {
+    position: absolute; top: 0; left: 0;
+    pointer-events: none; overflow: visible; z-index: 5;
   }
 
-  /* Generations */
   .gen-row {
     display: flex;
-    align-items: stretch;
-    gap: 18px;
+    align-items: flex-start;
+    gap: 20px;
     position: relative;
     z-index: 2;
   }
   .gen-label {
-    width: 106px;
-    flex-shrink: 0;
-    border-right: 2px solid #e4dfd4;
-    padding-right: 10px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-align: right;
+    width: 108px; flex-shrink: 0; border-right: 2px solid #e4dfd4; padding: 8px 12px 8px 0;
+    display: flex; flex-direction: column; justify-content: flex-start; text-align: right;
   }
-  .gen-label strong {
-    font-size: 0.76rem;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    color: #3a4652;
-  }
-  .gen-label span {
-    font-size: 0.72rem;
-    color: var(--muted);
-  }
+  .gen-label strong { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.07em; color: #3a4652; }
+  .gen-label span { font-size: 0.71rem; color: var(--muted); }
   .gen-content {
     display: flex;
     align-items: flex-start;
     justify-content: space-around;
     flex: 1;
-    gap: 34px;
+    gap: 64px;
   }
-
   .cluster {
     display: flex;
     align-items: flex-start;
-    gap: 14px;
-    position: relative;
+    gap: 54px;
   }
   .couple {
     display: flex;
-    align-items: center;
-    gap: 28px;
-    position: relative;
+    align-items: flex-start;
+    gap: 78px;
   }
   .sib-group {
     display: flex;
     align-items: flex-start;
-    gap: 12px;
+    gap: 16px;
   }
 
-  /* Person Card */
+  /* Card */
   .card {
-    width: 212px;
-    background: var(--surface);
-    border: 1.5px solid var(--border-strong);
-    border-top: 4px solid var(--branch-color, #445);
-    border-radius: 9px;
-    padding: 0.65rem 0.7rem 0.6rem;
-    box-shadow: var(--shadow-sm);
-    cursor: pointer;
+    width: 212px; background: var(--surface); border: 1.5px solid var(--border-strong);
+    border-top: 4px solid var(--branch-color, #445); border-radius: 9px;
+    padding: 0.62rem 0.68rem 0.58rem; box-shadow: var(--shadow-sm); cursor: pointer;
     transition: transform 0.14s ease, box-shadow 0.14s ease;
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 0.35rem;
+    display: flex; flex-direction: column; gap: 0.34rem;
   }
-  .card:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-md);
-  }
-  .card.is-sibling {
-    width: 186px;
-    opacity: 0.94;
-    background: #fdfcfa;
-  }
-  .card.status-probable {
-    border-style: dashed;
-    border-top-style: solid;
-    border-color: #c5953c;
-    background: #fffdf9;
-  }
-  .card.status-uncertain {
-    border-style: dashed;
-    border-top-style: solid;
-    border-color: #9e4b6d;
-    background: #fdf9fb;
-  }
-  .card.highlight-pulse {
-    outline: 3px solid #d49b35;
-    outline-offset: 2px;
-  }
+  .card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .card.is-sibling { width: 184px; opacity: 0.95; background: #fdfcfa; }
+  .card.status-probable { border-style: dashed; border-top-style: solid; border-color: #c5953c; background: #fffdf9; }
+  .card.status-uncertain { border-style: dashed; border-top-style: solid; border-color: #9e4b6d; background: #fdf9fb; }
+  .card.highlight-pulse { outline: 3px solid #d49b35; outline-offset: 2px; }
 
-  .card-top {
-    display: flex;
-    gap: 0.55rem;
-    align-items: center;
-  }
+  .card-top { display: flex; gap: 0.55rem; align-items: center; }
   .avatar {
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    flex-shrink: 0;
-    background: #ede9e0;
-    border: 1.5px solid #d5cebf;
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: Georgia, serif;
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: var(--branch-color, #445);
-    position: relative;
+    width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0;
+    background: #ede9e0; border: 1.5px solid #d5cebf; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, serif; font-size: 0.85rem; font-weight: 700; color: var(--branch-color, #445);
   }
-  .avatar img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-  .card-name {
-    font-family: Georgia, serif;
-    font-size: 0.88rem;
-    font-weight: 700;
-    line-height: 1.22;
-    color: var(--ink);
-  }
-  .card-sub {
-    font-size: 0.72rem;
-    color: var(--muted);
-    margin-top: 2px;
-  }
-  .card-dates {
-    font-size: 0.75rem;
-    color: #2f373f;
-    line-height: 1.35;
-    border-top: 1px solid #efebe2;
-    padding-top: 0.35rem;
-  }
-  .card-dates div {
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-  .card-meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.28rem;
-    margin-top: 0.15rem;
-    align-items: center;
-  }
-  .badge {
-    font-size: 0.65rem;
-    font-weight: 600;
-    padding: 0.12rem 0.42rem;
-    border-radius: 999px;
-    display: inline-block;
-    line-height: 1.3;
-  }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .card-name { font-family: Georgia, serif; font-size: 0.87rem; font-weight: 700; line-height: 1.22; }
+  .card-sub { font-size: 0.71rem; color: var(--muted); margin-top: 2px; }
+  .card-dates { font-size: 0.74rem; color: #2f373f; line-height: 1.35; border-top: 1px solid #efebe2; padding-top: 0.32rem; }
+  .card-dates div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card-meta { display: flex; flex-wrap: wrap; gap: 0.26rem; margin-top: 0.12rem; }
+  .badge { font-size: 0.64rem; font-weight: 600; padding: 0.12rem 0.42rem; border-radius: 999px; display: inline-block; line-height: 1.3; }
   .badge-ok { background: var(--ok-bg); color: var(--ok-fg); }
   .badge-prob { background: var(--warn-bg); color: var(--warn-fg); }
   .badge-unc { background: var(--unc-bg); color: var(--unc-fg); }
   .badge-role { background: #ece8df; color: #434b53; }
   .badge-half { background: #f4ebd2; color: #755814; }
+  .badge-scan { background: #e8eff6; color: #224468; }
 
-  .src-chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.24rem;
-    margin-top: 0.15rem;
-  }
+  .src-chips { display: flex; flex-wrap: wrap; gap: 0.22rem; margin-top: 0.12rem; }
   .src-chip {
-    font-size: 0.64rem;
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    background: #eff2f5;
-    color: #2c4a6e;
-    border: 1px solid #d4dde6;
-    border-radius: 4px;
-    padding: 0.05rem 0.32rem;
-    text-decoration: none;
+    font-size: 0.64rem; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: #eff2f5; color: #2c4a6e; border: 1px solid #d4dde6;
+    border-radius: 4px; padding: 0.05rem 0.32rem; text-decoration: none;
   }
   .src-chip:hover { background: #dce5ee; }
 
-  /* Hide siblings in direct mode */
   .mode-direct .is-sibling { display: none !important; }
   .mode-direct .sib-only-cluster { display: none !important; }
+  .mode-direct .sib-group { display: none !important; }
 
-  /* Sections below tree */
+  /* Sections */
   section.content-section {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 1.6rem 1.7rem;
-    margin: 0 auto 2rem;
-    box-shadow: var(--shadow-sm);
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 1.6rem 1.7rem; margin: 0 auto 2rem; box-shadow: var(--shadow-sm);
   }
   section.content-section h2 {
-    margin: 0 0 0.4rem;
-    font-size: 1.45rem;
-    color: #212c38;
-    border-bottom: 2px solid #e7e1d4;
-    padding-bottom: 0.5rem;
+    margin: 0 0 0.4rem; font-size: 1.45rem; color: #212c38;
+    border-bottom: 2px solid #e7e1d4; padding-bottom: 0.5rem;
   }
-  .section-intro {
-    color: var(--muted);
-    font-size: 0.9rem;
-    margin: 0 0 1.25rem;
+  .section-intro { color: var(--muted); font-size: 0.9rem; margin: 0 0 1.15rem; }
+
+  /* Bulk Scan Dropzone */
+  .bulk-drop {
+    border: 2px dashed #9eb0c4; border-radius: 10px; background: #f4f7fa;
+    padding: 1.1rem 1.25rem; margin-bottom: 1.4rem;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .bulk-drop.dragover { background: #e3edf7; border-color: #2c4a6e; }
+  .bulk-drop h3 { margin: 0 0 0.25rem; font-size: 1rem; color: #213447; }
+  .bulk-drop p { margin: 0; font-size: 0.82rem; color: #445363; max-width: 720px; }
+  .bulk-status {
+    font-size: 0.8rem; font-weight: 600; padding: 0.35rem 0.7rem;
+    border-radius: 999px; background: #fff; border: 1px solid #c9d5e2; color: #213447;
   }
 
   /* Archives grid */
-  .archive-group-title {
-    font-size: 1.02rem;
-    margin: 1.4rem 0 0.75rem;
-    color: #2c3a47;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-  .archive-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-    gap: 0.95rem;
-  }
+  .archive-group-title { font-size: 1.04rem; margin: 1.45rem 0 0.75rem; color: #2c3a47; }
+  .archive-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 1rem; }
   .doc-card {
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--branch-color, #2c4a6e);
-    border-radius: 8px;
-    padding: 0.9rem 1rem;
-    background: var(--surface-soft);
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
-    transition: box-shadow 0.15s;
+    border: 1px solid var(--border); border-left: 4px solid var(--branch-color, #2c4a6e);
+    border-radius: 8px; padding: 0.95rem 1rem; background: var(--surface-soft);
+    display: flex; flex-direction: column; gap: 0.45rem;
   }
-  .doc-card.highlight-pulse {
-    outline: 3px solid #d49b35;
-    background: #fffcf4;
-  }
-  .doc-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 0.5rem;
-  }
+  .doc-card.highlight-pulse { outline: 3px solid #d49b35; background: #fffcf4; }
+  .doc-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; }
   .doc-id {
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 0.75rem;
-    font-weight: 700;
-    background: #233242;
-    color: #fff;
-    padding: 0.14rem 0.45rem;
-    border-radius: 4px;
-    flex-shrink: 0;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.75rem; font-weight: 700;
+    background: #233242; color: #fff; padding: 0.14rem 0.45rem; border-radius: 4px; flex-shrink: 0;
   }
-  .doc-title {
-    font-weight: 700;
-    font-size: 0.92rem;
-    color: var(--ink);
+  .doc-title { font-weight: 700; font-size: 0.93rem; color: var(--ink); }
+  .doc-body { font-size: 0.82rem; color: #343c44; }
+  .doc-body p { margin: 0.22rem 0; }
+
+  .scan-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.55rem; margin-top: 0.3rem;
   }
-  .doc-file {
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 0.7rem;
-    color: var(--muted);
-    word-break: break-all;
+  .scan-slot {
+    border: 1px solid #d9d2c5; border-radius: 7px; background: #fff; padding: 0.45rem;
+    display: flex; flex-direction: column; gap: 0.3rem; text-align: center;
   }
-  .doc-body {
-    font-size: 0.82rem;
-    color: #343c44;
+  .scan-slot img {
+    width: 100%; height: 135px; object-fit: cover; border-radius: 5px;
+    border: 1px solid #e6e0d4; cursor: zoom-in; background: #f2efe8;
   }
-  .doc-body p { margin: 0.25rem 0; }
-  .doc-preview {
-    margin-top: 0.35rem;
-    border: 1px dashed #c8c0b1;
-    border-radius: 6px;
-    padding: 0.45rem;
-    background: #fff;
-    text-align: center;
-    font-size: 0.74rem;
-    color: var(--muted);
+  .scan-fallback {
+    display: none; padding: 0.75rem 0.4rem; border-radius: 5px;
+    background: #f7f4ec; border: 1px dashed #c8bfb0; font-size: 0.72rem; color: var(--muted);
   }
-  .doc-preview img {
-    max-width: 100%;
-    max-height: 180px;
-    object-fit: contain;
-    border-radius: 4px;
-    cursor: zoom-in;
-    display: block;
-    margin: 0 auto 0.35rem;
+  .scan-fallback code {
+    display: block; margin-top: 0.25rem; font-size: 0.66rem; color: #2c4a6e; word-break: break-all;
   }
-  .doc-people {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.3rem;
-    margin-top: 0.25rem;
-  }
+  .scan-caption { font-size: 0.72rem; font-weight: 600; color: #2c3a47; }
+  .scan-upload-link { font-size: 0.7rem; color: #2c4a6e; cursor: pointer; font-weight: 600; text-decoration: underline; }
+
+  .doc-people { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.25rem; }
   .person-link-btn {
-    font-size: 0.72rem;
-    background: #fff;
-    border: 1px solid #cfc8ba;
-    color: #233242;
-    border-radius: 999px;
-    padding: 0.14rem 0.52rem;
-    cursor: pointer;
+    font-size: 0.72rem; background: #fff; border: 1px solid #cfc8ba;
+    color: #233242; border-radius: 999px; padding: 0.14rem 0.52rem; cursor: pointer;
   }
   .person-link-btn:hover { background: #e9e4d9; }
 
-  /* Verification tables & lists */
-  .verif-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-    gap: 1rem;
-    margin-bottom: 1.5rem;
-  }
-  .verif-box {
-    background: var(--surface-soft);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 1rem 1.1rem;
-  }
-  .verif-box h3 {
-    margin: 0 0 0.55rem;
-    font-size: 1rem;
-    color: #212c38;
-  }
-  .verif-box ul {
-    margin: 0;
-    padding-left: 1.15rem;
-    font-size: 0.84rem;
-  }
+  /* Verification */
+  .verif-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+  .verif-box { background: var(--surface-soft); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.1rem; }
+  .verif-box h3 { margin: 0 0 0.55rem; font-size: 1rem; color: #212c38; }
+  .verif-box ul { margin: 0; padding-left: 1.15rem; font-size: 0.84rem; }
   .verif-box li { margin-bottom: 0.45rem; }
 
   .table-wrap { overflow-x: auto; }
-  table.audit-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 0.81rem;
-  }
+  table.audit-table { width: 100%; border-collapse: collapse; font-size: 0.81rem; }
   table.audit-table th, table.audit-table td {
-    text-align: left;
-    padding: 0.55rem 0.65rem;
-    border-bottom: 1px solid #e6e0d4;
-    vertical-align: top;
+    text-align: left; padding: 0.55rem 0.65rem; border-bottom: 1px solid #e6e0d4; vertical-align: top;
   }
-  table.audit-table th {
-    background: #f1ede4;
-    font-weight: 700;
-    color: #2c3a47;
-    white-space: nowrap;
-  }
+  table.audit-table th { background: #f1ede4; font-weight: 700; color: #2c3a47; white-space: nowrap; }
   table.audit-table tr:hover td { background: #faf8f3; }
 
-  /* Modal */
+  /* Modal & Lightbox */
   .modal-backdrop {
-    position: fixed;
-    inset: 0;
-    background: rgba(20, 28, 36, 0.62);
-    z-index: 100;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    padding: 1rem;
+    position: fixed; inset: 0; background: rgba(20, 28, 36, 0.65); z-index: 100;
+    display: none; align-items: center; justify-content: center; padding: 1rem;
   }
   .modal-backdrop.open { display: flex; }
   .modal {
-    background: var(--surface);
-    border-radius: 12px;
-    max-width: 680px;
-    width: 100%;
-    max-height: 88vh;
-    overflow-y: auto;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.28);
+    background: var(--surface); border-radius: 12px; max-width: 740px; width: 100%;
+    max-height: 88vh; overflow-y: auto; box-shadow: 0 20px 50px rgba(0,0,0,0.3);
     border-top: 5px solid #2c4a6e;
   }
   .modal-head {
-    padding: 1.15rem 1.35rem 0.9rem;
-    border-bottom: 1px solid var(--border);
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 1rem;
+    padding: 1.15rem 1.35rem 0.9rem; border-bottom: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem;
   }
-  .modal-head-left {
-    display: flex;
-    gap: 0.9rem;
-    align-items: center;
-  }
+  .modal-head-left { display: flex; gap: 0.9rem; align-items: center; }
   .modal-avatar {
-    width: 68px;
-    height: 68px;
-    border-radius: 50%;
-    background: #ede9e0;
-    border: 2px solid #cfc7b8;
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: Georgia, serif;
-    font-size: 1.35rem;
-    font-weight: 700;
-    flex-shrink: 0;
+    width: 68px; height: 68px; border-radius: 50%; background: #ede9e0;
+    border: 2px solid #cfc7b8; overflow: hidden; display: flex; align-items: center;
+    justify-content: center; font-family: Georgia, serif; font-size: 1.35rem; font-weight: 700; flex-shrink: 0;
   }
   .modal-avatar img { width: 100%; height: 100%; object-fit: cover; }
   .modal-close {
-    background: transparent;
-    border: 1px solid var(--border-strong);
-    border-radius: 6px;
-    width: 32px;
-    height: 32px;
-    font-size: 1.15rem;
-    cursor: pointer;
-    color: var(--muted);
+    background: transparent; border: 1px solid var(--border-strong); border-radius: 6px;
+    width: 32px; height: 32px; font-size: 1.15rem; cursor: pointer; color: var(--muted);
   }
-  .modal-body {
-    padding: 1.15rem 1.35rem 1.4rem;
-    font-size: 0.87rem;
-  }
-  .detail-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 0.65rem;
-    margin-bottom: 1rem;
-  }
-  .detail-item {
-    background: var(--surface-soft);
-    border: 1px solid #e9e3d7;
-    border-radius: 7px;
-    padding: 0.55rem 0.7rem;
-  }
-  .detail-item label {
-    display: block;
-    font-size: 0.7rem;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--muted);
-    margin-bottom: 2px;
-  }
+  .modal-body { padding: 1.15rem 1.35rem 1.4rem; font-size: 0.87rem; }
+  .detail-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.65rem; margin-bottom: 0.9rem; }
+  .detail-item { background: var(--surface-soft); border: 1px solid #e9e3d7; border-radius: 7px; padding: 0.55rem 0.7rem; }
+  .detail-item label { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 2px; }
   .photo-upload-box {
-    background: #f5f2eb;
-    border: 1px dashed #bfb6a5;
-    border-radius: 8px;
-    padding: 0.7rem 0.85rem;
-    margin: 0.85rem 0;
-    font-size: 0.8rem;
+    background: #f5f2eb; border: 1px dashed #bfb6a5; border-radius: 8px;
+    padding: 0.7rem 0.85rem; margin: 0.85rem 0; font-size: 0.8rem;
   }
-  .photo-upload-box input[type="file"] { margin-top: 0.4rem; font-size: 0.78rem; max-width: 100%; }
+  .modal-scan-strip {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(125px, 1fr));
+    gap: 0.5rem; margin-top: 0.45rem;
+  }
+  .modal-scan-thumb {
+    border: 1px solid #dcd6ca; border-radius: 6px; padding: 0.3rem; background: #fff;
+    text-align: center; font-size: 0.68rem; color: var(--muted);
+  }
+  .modal-scan-thumb img {
+    width: 100%; height: 84px; object-fit: cover; border-radius: 4px; cursor: zoom-in; display: block; margin-bottom: 0.25rem;
+  }
 
-  /* SVG styling */
-  .svg-line-primary { stroke: #3a4652; stroke-width: 2; fill: none; }
-  .svg-line-secondary { stroke: #7d8790; stroke-width: 2; stroke-dasharray: 6 4; fill: none; }
-  .svg-line-second-m { stroke: #8c6d23; stroke-width: 2; stroke-dasharray: 5 3; fill: none; }
-  .svg-line-cousin { stroke: #7a3348; stroke-width: 2.4; fill: none; }
-  .svg-pill-bg { fill: #ffffff; stroke: #bfb7a7; stroke-width: 1.2; }
-  .svg-pill-cousin { fill: #fdf4f6; stroke: #7a3348; stroke-width: 1.4; }
-  .svg-pill-second { fill: #fbf6e8; stroke: #8c6d23; stroke-width: 1.4; stroke-dasharray: 3 2; }
+  .lightbox-backdrop {
+    position: fixed; inset: 0; background: rgba(12, 17, 23, 0.88); z-index: 200;
+    display: none; flex-direction: column; align-items: center; justify-content: center; padding: 1.25rem;
+  }
+  .lightbox-backdrop.open { display: flex; }
+  .lightbox-top {
+    width: 100%; max-width: 1120px; display: flex; justify-content: space-between; align-items: center;
+    color: #f3efe6; margin-bottom: 0.75rem; gap: 1rem;
+  }
+  .lightbox-top h4 { margin: 0; font-size: 1rem; font-family: Georgia, serif; }
+  .lightbox-top span { font-size: 0.78rem; color: #c7cfd7; }
+  .lightbox-img-wrap {
+    max-width: 1120px; max-height: 78vh; overflow: auto; border-radius: 8px; background: #1a2129; padding: 6px;
+  }
+  .lightbox-img-wrap img { max-width: 100%; max-height: 74vh; display: block; border-radius: 4px; }
+
+  /* SVG */
+  .svg-line-primary { stroke: #3a4652; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .svg-line-secondary { stroke: #7d8790; stroke-width: 2; stroke-dasharray: 6 4; fill: none; stroke-linecap: round; }
+  .svg-line-second-m { stroke: #8c6d23; stroke-width: 2.2; stroke-dasharray: 5 3; fill: none; stroke-linecap: round; }
+  .svg-line-cousin { stroke: #7a3348; stroke-width: 2.6; fill: none; stroke-linecap: round; }
+  .svg-pill-bg { fill: #ffffff; stroke: #a89f8e; stroke-width: 1.3; }
+  .svg-pill-cousin { fill: #fdf4f6; stroke: #7a3348; stroke-width: 1.5; }
+  .svg-pill-second { fill: #fbf6e8; stroke: #8c6d23; stroke-width: 1.5; stroke-dasharray: 3 2; }
   .svg-pill-text {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-size: 10px;
-    font-weight: 700;
-    fill: #2c3a47;
-    text-anchor: middle;
-    dominant-baseline: central;
+    font-size: 10px; font-weight: 700; fill: #2c3a47; text-anchor: middle; dominant-baseline: central;
   }
+  .svg-sub-text {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 9px; font-weight: 600; fill: #6b5820; text-anchor: middle; dominant-baseline: central;
+  }
+  .svg-sub-cousin { fill: #7a3348; }
 
-  footer {
-    text-align: center;
-    padding: 1.5rem 1rem 2.5rem;
-    font-size: 0.78rem;
-    color: var(--muted);
-  }
+  footer { text-align: center; padding: 1.5rem 1rem 2.5rem; font-size: 0.78rem; color: var(--muted); }
 
   @media (max-width: 720px) {
     header.hero { padding: 1.5rem 1rem; }
     section.content-section { padding: 1.15rem 1rem; }
     .gen-label { width: 78px; }
-    .gen-label strong { font-size: 0.68rem; }
-    .card { width: 196px; }
+    .card { width: 194px; }
+    .archive-grid { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -738,14 +407,14 @@
 
 <header class="hero">
   <div class="container">
-    <p class="hero-eyebrow">Geverifieerd Genealogisch Dossier &amp; Archiefoverzicht</p>
+    <p class="hero-eyebrow">Geverifieerd Genealogisch Dossier &amp; Gekoppelde Archiefscans</p>
     <h1>Stamboom Van den Kerkhoff &amp; De Groot–Alter</h1>
     <p class="lead">
-      Zes kritisch geverifieerde generaties van de families <strong>Van den Kerkhoff</strong>, <strong>Lobensteijn</strong>, <strong>De Groot</strong>, <strong>Alter</strong> en <strong>Mok</strong> (ca. 1835–heden). Elke lijn, datum en plaats is getoetst aan het ingebrachte archiefmateriaal (Stadsarchief Rotterdam, Arolsen Archives en familieoverzichten). Onzekere of nog niet met een primaire akte bewezen gegevens zijn expliciet gemarkeerd.
+      Zes geverifieerde generaties van de families <strong>Van den Kerkhoff</strong>, <strong>Lobensteijn</strong>, <strong>De Groot</strong>, <strong>Alter</strong> en <strong>Mok</strong> (1837–heden), inclusief alle 20 unieke archiefscans uit dit onderzoek gekoppeld aan de juiste akten en persoonsdossiers.
     </p>
     <nav class="hero-nav" aria-label="Snelle navigatie">
       <a href="#stamboom">1. Visuele Stamboom</a>
-      <a href="#archiefmateriaal">2. Archiefmateriaal</a>
+      <a href="#archiefmateriaal">2. Archiefmateriaal &amp; Scans</a>
       <a href="#verificatie">3. Verificatie &amp; Correcties</a>
     </nav>
   </div>
@@ -755,19 +424,18 @@
   <div class="controls-inner">
     <div class="btn-group" role="group" aria-label="Weergavemodus">
       <button class="btn active" id="btn-direct" onclick="setMode('direct')">Directe lijn &amp; kerngezinnen</button>
-      <button class="btn" id="btn-full" onclick="setMode('full')">Volledige boom (incl. broers, zussen &amp; halfsibs)</button>
+      <button class="btn" id="btn-full" onclick="setMode('full')">Volledige boom (incl. alle broers, zussen &amp; halfsibs)</button>
     </div>
     <div class="btn-group">
-      <button class="btn" onclick="changeZoom(-0.12)" title="Uitzoomen">− Zoom</button>
+      <button class="btn" onclick="changeZoom(-0.12)">− Zoom</button>
       <button class="btn" onclick="resetZoom()" id="zoom-label">100%</button>
-      <button class="btn" onclick="changeZoom(0.12)" title="Inzoomen">+ Zoom</button>
-      <button class="btn primary" onclick="exportStandaloneHTML()" title="Sla dit bestand inclusief eventuele geüploade foto's of scans op">Exporteer HTML</button>
+      <button class="btn" onclick="changeZoom(0.12)">+ Zoom</button>
+      <button class="btn primary" onclick="exportStandaloneHTML()">Exporteer volledige HTML (incl. scans)</button>
     </div>
   </div>
 </div>
 
 <main class="container">
-  <!-- Legenda -->
   <section class="legend-panel" aria-label="Legenda">
     <div class="legend-group">
       <h4>Familietakken (bovenrand kaart)</h4>
@@ -777,20 +445,20 @@
         <span class="legend-item"><span class="swatch" style="background:var(--branch-dg)"></span>De Groot</span>
         <span class="legend-item"><span class="swatch" style="background:var(--branch-alt)"></span>Alter</span>
         <span class="legend-item"><span class="swatch" style="background:var(--branch-mok)"></span>Mok (2e huw. Jetje)</span>
-        <span class="legend-item"><span class="swatch" style="background:var(--branch-other)"></span>Stam / Korevaar</span>
+        <span class="legend-item"><span class="swatch" style="background:var(--branch-other)"></span>Stam / Korevaar / Mariska</span>
       </div>
     </div>
     <div class="legend-group">
       <h4>Betrouwbaarheid (rand kaart)</h4>
       <div class="legend-items">
         <span class="legend-item"><span class="box-sample"></span>Bevestigd door primair archief</span>
-        <span class="legend-item"><span class="box-sample dashed"></span>Waarschijnlijk / mondeling / deels onbekend (?)</span>
+        <span class="legend-item"><span class="box-sample dashed"></span>Waarschijnlijk / mondeling / onzeker (?)</span>
       </div>
     </div>
     <div class="legend-group">
       <h4>Lijnsoorten (relaties)</h4>
       <div class="legend-items">
-        <span class="legend-item"><span class="line-sample"></span>Bevestigde relatie (primair)</span>
+        <span class="legend-item"><span class="line-sample"></span>Primair bewezen relatie</span>
         <span class="legend-item"><span class="line-sample dashed"></span>Mondelinge opgave / secundair</span>
         <span class="legend-item"><span class="line-sample second"></span>2e huwelijk / halfbroer &amp; -zus</span>
         <span class="legend-item"><span class="line-sample cousin"></span>Neef-en-nichthuwelijk (∞ 1924)</span>
@@ -801,170 +469,160 @@
   <!-- 1. VISUELE STAMBOOM -->
   <section id="stamboom" class="tree-wrapper">
     <div class="tree-hint">
-      <span><strong>Tip:</strong> Klik op een persoonskaart voor bronnen, adressen, foto-upload en verificatie. Klik op een blauwe broncode (bijv. <code>[R1]</code>) om direct naar het archiefstuk te springen.</span>
-      <span>Scroll horizontaal of gebruik de zoomknoppen op kleinere schermen.</span>
+      <span><strong>Tip:</strong> Klik op een persoonskaart voor de gekoppelde archiefscans, adressen en bronnen (of om een portretfoto toe te voegen).</span>
+      <span>Scroll horizontaal of zoom op kleinere schermen — lijnen blijven nu op elk zoomniveau exact vastzitten.</span>
     </div>
     <div class="tree-scroll" id="tree-scroll">
-      <div class="tree-stage mode-direct" id="tree-stage">
-        <svg id="tree-lines" aria-hidden="true"></svg>
+      <div class="tree-scale-box" id="tree-scale-box">
+        <div class="tree-stage mode-direct" id="tree-stage">
+          <svg id="tree-lines" aria-hidden="true"></svg>
+          <svg id="tree-labels" aria-hidden="true"></svg>
 
-        <!-- GENERATIE I -->
-        <div class="gen-row" data-gen="1">
-          <div class="gen-label">
-            <strong>Generatie I</strong>
-            <span>Oudouders<br>ca. 1835–1917</span>
-          </div>
-          <div class="gen-content">
-            <div class="couple" id="couple-lob1">
-              <div class="card-slot" data-pid="jacobus_lob"></div>
-              <div class="card-slot" data-pid="hendrika_bos"></div>
-            </div>
-            <div class="couple" id="couple-alt1">
-              <div class="card-slot" data-pid="eliazar_alt"></div>
-              <div class="card-slot" data-pid="saartje_kuit"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- GENERATIE II -->
-        <div class="gen-row" data-gen="2">
-          <div class="gen-label">
-            <strong>Generatie II</strong>
-            <span>Betovergrootouders<br>1860–1963</span>
-          </div>
-          <div class="gen-content">
-            <div class="cluster">
-              <div class="couple" id="couple-vdk2">
-                <div class="card-slot" data-pid="petrus_vdk"></div>
-                <div class="card-slot" data-pid="cornelia_lob"></div>
+          <!-- GENERATIE I -->
+          <div class="gen-row" data-gen="1">
+            <div class="gen-label"><strong>Generatie I</strong><span>Oudouders<br>1835–1917</span></div>
+            <div class="gen-content">
+              <div class="couple">
+                <div class="card-slot" data-pid="jacobus_lob"></div>
+                <div class="card-slot" data-pid="hendrika_bos"></div>
               </div>
-              <div class="sib-group">
-                <div class="card-slot" data-pid="julianus_lob"></div>
-                <div class="card-slot" data-pid="boudewijn_lob"></div>
-                <div class="card-slot" data-pid="jacobus_lob_jr"></div>
-                <div class="card-slot" data-pid="wilhelmina_lob"></div>
-                <div class="card-slot" data-pid="geertruida_lob"></div>
-                <div class="card-slot" data-pid="johanna_lob"></div>
-              </div>
-            </div>
-
-            <div class="cluster">
-              <!-- Jetje Alter in het midden tussen 2e huwelijk (links: Machiel Mok) en 1e huwelijk (rechts: Abraham de Groot) -->
-              <div class="couple" id="trio-jetje">
-                <div class="card-slot" data-pid="machiel_mok"></div>
-                <div class="card-slot" data-pid="jetje_alt"></div>
-                <div class="card-slot" data-pid="abraham_dg"></div>
-              </div>
-              <div class="couple" id="couple-noach">
-                <div class="card-slot" data-pid="noach_alt"></div>
-                <div class="card-slot" data-pid="sophia_alt"></div>
-              </div>
-              <div class="sib-group">
-                <div class="card-slot" data-pid="salomon_alt"></div>
-                <div class="card-slot" data-pid="gabriel_alt"></div>
-                <div class="card-slot" data-pid="hendrik_alt"></div>
-                <div class="card-slot" data-pid="israel_alt"></div>
+              <div class="couple">
+                <div class="card-slot" data-pid="eliazar_alt"></div>
+                <div class="card-slot" data-pid="saartje_kuit"></div>
               </div>
             </div>
           </div>
-        </div>
 
-        <!-- GENERATIE III -->
-        <div class="gen-row" data-gen="3">
-          <div class="gen-label">
-            <strong>Generatie III</strong>
-            <span>Overgrootouders<br>1893–1977</span>
-          </div>
-          <div class="gen-content">
-            <div class="cluster">
-              <div class="sib-group">
-                <div class="card-slot" data-pid="willem_vdk"></div>
-                <div class="card-slot" data-pid="hendrika_vdk"></div>
-                <div class="card-slot" data-pid="anthonius_vdk"></div>
-                <div class="card-slot" data-pid="julianus_vdk"></div>
-                <div class="card-slot" data-pid="johanna1_vdk"></div>
-                <div class="card-slot" data-pid="petrus_jr_vdk"></div>
-                <div class="card-slot" data-pid="johanna2_vdk"></div>
+          <!-- GENERATIE II -->
+          <div class="gen-row" data-gen="2">
+            <div class="gen-label"><strong>Generatie II</strong><span>Betovergrootouders<br>1860–1963</span></div>
+            <div class="gen-content">
+              <div class="cluster">
+                <div class="couple">
+                  <div class="card-slot" data-pid="petrus_vdk"></div>
+                  <div class="card-slot" data-pid="cornelia_lob"></div>
+                </div>
+                <div class="sib-group">
+                  <div class="card-slot" data-pid="julianus_lob"></div>
+                  <div class="card-slot" data-pid="boudewijn_lob"></div>
+                  <div class="card-slot" data-pid="jacobus_lob_jr"></div>
+                  <div class="card-slot" data-pid="wilhelmina_lob"></div>
+                  <div class="card-slot" data-pid="geertruida_lob"></div>
+                  <div class="card-slot" data-pid="johanna_lob"></div>
+                </div>
               </div>
-              <div class="couple" id="couple-jacobus">
-                <div class="card-slot" data-pid="jacobus_vdk"></div>
-                <div class="card-slot" data-pid="breggitha_stam"></div>
-              </div>
-            </div>
 
-            <div class="cluster">
-              <!-- Halfbroer & halfzus uit 2e huwelijk Jetje Alter x Machiel Mok -->
-              <div class="sib-group sib-only-cluster">
-                <div class="card-slot" data-pid="sophie_mok"></div>
-                <div class="card-slot" data-pid="marcus_mok"></div>
-              </div>
-              <!-- Broers & zussen Eliazar uit 1e huwelijk Jetje Alter x Abraham de Groot -->
-              <div class="sib-group">
-                <div class="card-slot" data-pid="duifje_dg"></div>
-                <div class="card-slot" data-pid="sara_dg"></div>
-                <div class="card-slot" data-pid="emanuel_dg"></div>
-                <div class="card-slot" data-pid="izaak_dg"></div>
-                <div class="card-slot" data-pid="samuel_dg"></div>
-                <div class="card-slot" data-pid="anna_dg"></div>
-              </div>
-              <!-- Neef-en-nichthuwelijk direct naast elkaar -->
-              <div class="couple" id="couple-eliazar">
-                <div class="card-slot" data-pid="eliazar_dg"></div>
-                <div class="card-slot" data-pid="sara_alt"></div>
-              </div>
-              <!-- Zus & broer van Sara Alter -->
-              <div class="sib-group">
-                <div class="card-slot" data-pid="rebecca_alt"></div>
-                <div class="card-slot" data-pid="eduard_alt"></div>
+              <div class="cluster">
+                <div class="couple">
+                  <div class="card-slot" data-pid="machiel_mok"></div>
+                  <div class="card-slot" data-pid="jetje_alt"></div>
+                  <div class="card-slot" data-pid="abraham_dg"></div>
+                </div>
+                <div class="couple">
+                  <div class="card-slot" data-pid="noach_alt"></div>
+                  <div class="card-slot" data-pid="sophia_alt"></div>
+                </div>
+                <div class="sib-group">
+                  <div class="card-slot" data-pid="salomon_alt"></div>
+                  <div class="card-slot" data-pid="gabriel_alt"></div>
+                  <div class="card-slot" data-pid="hendrik_alt"></div>
+                  <div class="card-slot" data-pid="israel_alt"></div>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <!-- GENERATIE IV -->
-        <div class="gen-row" data-gen="4">
-          <div class="gen-label">
-            <strong>Generatie IV</strong>
-            <span>Grootouders<br>ca. 1925–heden</span>
-          </div>
-          <div class="gen-content">
-            <div class="cluster">
-              <div class="couple" id="couple-johan">
-                <div class="card-slot" data-pid="johan_vdk"></div>
-                <div class="card-slot" data-pid="henriette_dg"></div>
+          <!-- GENERATIE III -->
+          <div class="gen-row" data-gen="3">
+            <div class="gen-label"><strong>Generatie III</strong><span>Overgrootouders<br>1893–1977</span></div>
+            <div class="gen-content">
+              <div class="cluster">
+                <div class="sib-group">
+                  <div class="card-slot" data-pid="willem_vdk"></div>
+                  <div class="card-slot" data-pid="hendrika_vdk"></div>
+                  <div class="card-slot" data-pid="anthonius_vdk"></div>
+                  <div class="card-slot" data-pid="julianus_vdk"></div>
+                  <div class="card-slot" data-pid="johanna1_vdk"></div>
+                  <div class="card-slot" data-pid="petrus_jr_vdk"></div>
+                  <div class="card-slot" data-pid="johanna2_vdk"></div>
+                </div>
+                <div class="couple">
+                  <div class="card-slot" data-pid="jacobus_vdk"></div>
+                  <div class="card-slot" data-pid="breggitha_stam"></div>
+                </div>
               </div>
-              <div class="card-slot" data-pid="nico_dg"></div>
+
+              <div class="cluster">
+                <div class="sib-group sib-only-cluster">
+                  <div class="card-slot" data-pid="sophie_mok"></div>
+                  <div class="card-slot" data-pid="marcus_mok"></div>
+                </div>
+                <div class="sib-group">
+                  <div class="card-slot" data-pid="duifje_dg"></div>
+                  <div class="card-slot" data-pid="sara_dg"></div>
+                  <div class="card-slot" data-pid="emanuel_dg"></div>
+                  <div class="card-slot" data-pid="izaak_dg"></div>
+                  <div class="card-slot" data-pid="samuel_dg"></div>
+                  <div class="card-slot" data-pid="anna_dg"></div>
+                </div>
+                <div class="couple">
+                  <div class="card-slot" data-pid="eliazar_dg"></div>
+                  <div class="card-slot" data-pid="sara_alt"></div>
+                </div>
+                <div class="sib-group">
+                  <div class="card-slot" data-pid="rebecca_alt"></div>
+                  <div class="card-slot" data-pid="eduard_alt"></div>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
 
-        <!-- GENERATIE V -->
-        <div class="gen-row" data-gen="5">
-          <div class="gen-label">
-            <strong>Generatie V</strong>
-            <span>Ouders<br>Na 1945</span>
-          </div>
-          <div class="gen-content">
-            <div class="cluster">
-              <div class="card-slot" data-pid="elizabeth_vdk"></div>
-              <div class="couple" id="couple-robert">
-                <div class="card-slot" data-pid="robert_vdk"></div>
-                <div class="card-slot" data-pid="suzanne_kor"></div>
+          <!-- GENERATIE IV -->
+          <div class="gen-row" data-gen="4">
+            <div class="gen-label"><strong>Generatie IV</strong><span>Grootouders<br>1925–heden</span></div>
+            <div class="gen-content">
+              <div class="cluster">
+                <div class="couple">
+                  <div class="card-slot" data-pid="johan_vdk"></div>
+                  <div class="card-slot" data-pid="henriette_dg"></div>
+                </div>
+              </div>
+              <div class="cluster">
+                <div class="couple">
+                  <div class="card-slot" data-pid="nico_dg"></div>
+                  <div class="card-slot" data-pid="mariska_dg"></div>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <!-- GENERATIE VI -->
-        <div class="gen-row" data-gen="6">
-          <div class="gen-label">
-            <strong>Generatie VI</strong>
-            <span>Huidige generatie</span>
+          <!-- GENERATIE V -->
+          <div class="gen-row" data-gen="5">
+            <div class="gen-label"><strong>Generatie V</strong><span>Ouders &amp; neven<br>Na 1945</span></div>
+            <div class="gen-content">
+              <div class="cluster">
+                <div class="card-slot" data-pid="elizabeth_vdk"></div>
+                <div class="couple">
+                  <div class="card-slot" data-pid="robert_vdk"></div>
+                  <div class="card-slot" data-pid="suzanne_kor"></div>
+                </div>
+              </div>
+              <div class="cluster">
+                <div class="card-slot" data-pid="erik_dg"></div>
+                <div class="card-slot" data-pid="edwin_dg"></div>
+                <div class="card-slot" data-pid="ernst_dg"></div>
+              </div>
+            </div>
           </div>
-          <div class="gen-content">
-            <div class="cluster">
-              <div class="card-slot" data-pid="reinout_vdk"></div>
-              <div class="card-slot" data-pid="charlotte_vdk"></div>
+
+          <!-- GENERATIE VI -->
+          <div class="gen-row" data-gen="6">
+            <div class="gen-label"><strong>Generatie VI</strong><span>Huidige generatie</span></div>
+            <div class="gen-content">
+              <div class="cluster">
+                <div class="card-slot" data-pid="reinout_vdk"></div>
+                <div class="card-slot" data-pid="charlotte_vdk"></div>
+              </div>
             </div>
           </div>
         </div>
@@ -972,12 +630,27 @@
     </div>
   </section>
 
-  <!-- 2. ARCHIEFMATERIAAL -->
+  <!-- 2. ARCHIEFMATERIAAL & SCANS -->
   <section id="archiefmateriaal" class="content-section">
-    <h2>Archiefmateriaal &amp; Bronnenoverzicht</h2>
+    <h2>Archiefmateriaal &amp; Alle Chat-Scans</h2>
     <p class="section-intro">
-      Alle akten, bevolkingsregisters, oorlogskaarten en familieoverzichten uit dit dossier, gegroepeerd per familietak. Elk document is gekoppeld aan de bijbehorende persoonskaartjes. Je kunt per archiefstuk optioneel jouw lokale scan inladen en daarna via <strong>Exporteer HTML</strong> alles permanent in één bestand opslaan.
+      Alle 20 unieke archiefscans, akten, gezinskaarten en familieoverzichten uit dit gesprek zijn hier op exacte bestandsnaam gekoppeld. Sla dit HTML-bestand op in dezelfde map als je scans (dan laden ze vanzelf), <strong>óf</strong> sleep al je scans in één keer in het vak hieronder en klik daarna op <em>Exporteer volledige HTML</em> om ze permanent in één bestand in te sluiten.
     </p>
+
+    <div class="bulk-drop" id="bulk-drop">
+      <div>
+        <h3>Alle chat-scans in één keer koppelen &amp; insluiten</h3>
+        <p>Selecteer of sleep al je bestanden (Arolsen PNG's, Rotterdamse JPG's, screenshots en foto's van tante Elizabeth) tegelijk hierin. Bestandsnamen — ook <code>(1)</code>-duplicaten — worden automatisch op de juiste plek gezet.</p>
+      </div>
+      <div style="display:flex;align-items:center;gap:0.65rem;flex-wrap:wrap;">
+        <span class="bulk-status" id="bulk-status">Scans zichtbaar: 0 / 20</span>
+        <label class="btn primary" style="display:inline-block;padding:0.48rem 0.9rem;border-radius:7px;font-size:0.83rem;cursor:pointer;">
+          + Kies scans (meerdere tegelijk)
+          <input type="file" accept="image/*" multiple style="display:none" onchange="handleBulkFiles(this.files)">
+        </label>
+      </div>
+    </div>
+
     <div id="archive-container"></div>
   </section>
 
@@ -985,47 +658,41 @@
   <section id="verificatie" class="content-section">
     <h2>Verificatie, Gecorrigeerde Lijnen &amp; Openstaande Punten</h2>
     <p class="section-intro">
-      Volledige verantwoording van alle controles op interne consistentie, leeftijden, tegenstrijdigheden tussen bronnen en gecorrigeerde stamboomlijnen.
+      Overzicht van alle uitgevoerde broncontroles, gecorrigeerde tegenstrijdigheden en onbewezen punten die vervolgonderzoek vereisen.
     </p>
 
     <div class="verif-grid">
       <div class="verif-box">
-        <h3>1. Wat er is gecorrigeerd (tegenstrijdigheden)</h3>
+        <h3>1. Gecorrigeerde fouten &amp; tegenstrijdigheden</h3>
         <ul>
-          <li><strong>Eliazar de Groot (ChatGPT-fout):</strong> ChatGPT suggereerde twee in Sobibor vermoorde naamgenoten (geb. 1884 en 1895). <code>[A2]</code>, <code>[R1]</code> en <code>[R2]</code> bewijzen dat het gaat om <strong>Eliazar de Groot</strong> (geb. 25-01-1897, Delft), die in oktober 1942 uit Westerbork ontvluchtte en overleefde. Op <code>[F1]</code> stond de typfout <em>1887</em> (al met de hand verbeterd naar 1897).</li>
-          <li><strong>Sophia Alter (1876 vs. 1878):</strong> Op <code>[F1]</code> en <code>[F2]</code> staat 26-09-1876. Zowel haar eigen Rotterdamse gezinskaart <code>[R5]</code> (<em>26/9 '78</em>) als de huwelijksakte van Sara uit 1924 <code>[R1]</code> (leeftijd 46) bewijzen dat <strong>26-09-1878</strong> juist is. Primair bevolkingsregister weegt zwaarder dan het familieoverzicht.</li>
-          <li><strong>"Sara Abraham" (1898) &amp; ontbrekende broers:</strong> Op <code>[F2]</code> staat ten onrechte <em>Sara Abraham</em> en ontbreken twee zonen. Gezinskaart <code>[R4]</code> bevestigt haar echte naam <strong>Sara de Groot</strong> (28-11-1898) én voegt <strong>Emanuel</strong> (1900–1917) en <strong>Izaak</strong> (1902) toe.</li>
-          <li><strong>Petrus <em>Martinus</em> vs. <em>Marinus</em> van den Kerkhoff:</strong> Oorlogswebsites spellen <em>Marinus</em> (overgenomen van Jacobus' overlijdensakte 1942). Gezinskaart <code>[R6]</code> bewijst de officiële naam <strong>Petrus Martinus van den Kerkhoff</strong>.</li>
-          <li><strong>Twee dochters Johanna Cornelia (1903 &amp; 1906):</strong> <code>[R6]</code> laat zien dat de eerste dochter (30-04-1903) op 20-10-1903 overleed, waarna een in 1906 geboren zusje naar haar werd vernoemd (gehuwd 29-04-1936 met Johannes Broeder).</li>
-          <li><strong>Zandvoorterallee 24 vs. 26 (Heemstede, 1945):</strong> <code>[A2]</code> vermeldt in rood potlood als gissing nr. 24, terwijl <code>[A1]</code> en <code>[A4]</code> op 18-09-1945 eensluidend <strong>nr. 26</strong> geven. Nr. 26 is primair het sterkst; beide staan vermeld.</li>
+          <li><strong>Eliazar de Groot (ChatGPT-fout):</strong> De twee door ChatGPT genoemde Sobibor-slachtoffers (1884 &amp; 1895) zijn aantoonbaar onjuist. <code>[A2]</code>, <code>[R1]</code> en <code>[R2]</code> bewijzen: <strong>Eliazar de Groot</strong> (25-01-1897, Delft), ontvlucht uit Westerbork in okt. 1942 en overlevende van WOII.</li>
+          <li><strong>Sophia Alter (1876 vs. 1878):</strong> <code>[F1, F2]</code> noemen 1876, maar haar eigen gezinskaart <code>[R5]</code> (<em>26/9 '78</em>) en haar leeftijd (46 jr.) op <code>[R1]</code> bewijzen <strong>26-09-1878</strong>.</li>
+          <li><strong>"Sara Abraham" &amp; ontbrekende zonen:</strong> <code>[R4]</code> corrigeert "Sara Abraham" op <code>[F2]</code> naar <strong>Sara de Groot</strong> (28-11-1898) en voegt de ontbrekende broers <strong>Emanuel</strong> (1900–1917) en <strong>Izaak</strong> (1902) toe.</li>
+          <li><strong>Petrus <em>Martinus</em> vs. <em>Marinus</em> van den Kerkhoff:</strong> <code>[R6]</code> bevestigt de officiële naam <strong>Petrus Martinus</strong> (10-11-1860, Heinkenszand, R.K.).</li>
+          <li><strong>Twee dochters Johanna Cornelia (1903 &amp; 1906):</strong> <code>[R6]</code> toont het overlijden van het eerste zusje (20-10-1903) en de vernoeming van het tweede zusje (03-12-1906, ∞ 1936 Johannes Broeder).</li>
+          <li><strong>Zandvoorterallee 24 vs. 26 (Heemstede, 1945):</strong> <code>[A2]</code> noemt nr. 24 als gissing in potlood; <code>[A1]</code> en <code>[A4]</code> geven op 18-09-1945 eensluidend <strong>nr. 26</strong>.</li>
           <li><strong>Religie Lobensteijn:</strong> <code>[R6]</code> (<em>NH</em>) en <code>[R7]</code> (<em>Ned Herv</em>) bevestigen dat de familie Lobensteijn Nederlands Hervormd was en niet Joods.</li>
-          <li><strong>Nico de Groot (Kampereiland-claim):</strong> ChatGPT's koppeling aan Kampereiland / familie Schutte / Koos Postuma is onbewezen en geschrapt. De familieoverlevering (Waddeneiland) blijft gemarkeerd als onbewezen.</li>
+          <li><strong>Nico de Groot (WOII):</strong> ChatGPT's Kampereiland/Schutte-claim is onbewezen en geschrapt. De mondelinge overlevering (Waddeneiland) blijft gemarkeerd als onbewezen.</li>
         </ul>
       </div>
 
       <div class="verif-box">
-        <h3>2. Gecorrigeerde verbindingslijnen</h3>
+        <h3>2. Gecorrigeerde lijnen &amp; nieuw toegevoegde tak</h3>
         <ul>
-          <li><strong>Onbewezen 18e-/19e-eeuwse takken losgekoppeld:</strong> In de eerdere HTML stonden harde lijnen naar generaties zonder geüploade akte (Julianus Godtlieb Lobensteijn ca. 1735, Willem van den Kerkhoff &amp; Johanna Aazen, Jozeph Joost Stam &amp; Grietje Hopman, Emanuel de Groot &amp; Duifje de Jong, Isaac Alter ca. 1809). Deze lijnen zijn verwijderd en als onderzoekssporen opgenomen.</li>
-          <li><strong>1e vs. 2e huwelijk Jetje Alter gescheiden:</strong> Jetje Alter staat nu tussen haar 2e echtgenoot <strong>Machiel Mok</strong> (links, gestippelde okerkleurige lijn) en haar 1e echtgenoot <strong>Abraham de Groot</strong> (rechts, doorgetrokken lijn). Zo zijn <strong>Sophie</strong> en <strong>Marcus Mok</strong> ondubbelzinnig als halfzus en halfbroer van Eliazar zichtbaar — niet als kinderen van Abraham.</li>
-          <li><strong>Neef-en-nichthuwelijk kruisingsvrij:</strong> <strong>Eliazar Alter &amp; Saartje Kuit</strong> staan direct boven hun kinderen Jetje en Noach, waarna Eliazar de Groot en Sara Alter direct naast elkaar samenkomen (bordeaux huwelijksbalk <em>∞ 1924</em>), zonder één kruisende lijn.</li>
-          <li><strong>Bewijskracht zichtbaar in lijnen:</strong> Relaties die nog niet met een geüploade akte zijn bewezen (zoals Jacobus/Breggitha → Johan → Henriette → Robert/Elizabeth → Reinout/Charlotte) zijn met een <strong>gestippelde lijn</strong> getekend.</li>
-          <li><strong>Uitgesloten niet-verwanten:</strong> Scan <code>[X1]</code> (Elisabeth de Groot, akte 3879) en de bovenste twee regels op <code>[R7]</code> (familie Gelton) zijn uit de stamboom verwijderd.</li>
+          <li><strong>Huwelijks- en ouder-kindlijnen rond Jetje Alter hersteld:</strong> <strong>Machiel Mok</strong> (links, gestippelde okerkleurige balk <em>2e huw. / stiefvader</em>) en <strong>Abraham de Groot</strong> (rechts, doorgetrokken balk <em>1e huw.</em>) zijn nu exact op de juiste hoogte verbonden met <strong>Jetje Alter</strong>, zodat de lijn naar <strong>Eliazar de Groot</strong> precies tussen Jetje en Abraham vertrekt en in de volledige weergave <strong>Sophie</strong> en <strong>Marcus Mok</strong> onder Machiel &amp; Jetje hangen.</li>
+          <li><strong>Zoom-verschuiving verholpen:</strong> De SVG-lijnen gebruiken nu pure layout-coördinaten met een aparte label-laag, zodat lijnen en huwelijkslabels nooit meer verschuiven of achter kaarten verdwijnen.</li>
+          <li><strong>Tak Nico de Groot &amp; Mariska:</strong> Onder Nico staan <strong>Mariska</strong> (vroedvrouw/verloskundige) en hun zonen <strong>Erik</strong>, <strong>Edwin</strong> (textielhandelaar, Castricum) en <strong>Ernst</strong> met gestippelde lijnen (mondelinge opgave <code>[M1]</code>).</li>
+          <li><strong>Onbewezen oudere generaties losgekoppeld:</strong> Voorouders zonder geüploade akte (Stam, Willem v.d. Kerkhoff, Emanuel de Groot, Isaac Alter ca. 1809, Julianus Godtlieb Lobensteijn ca. 1735) hebben géén lijn in de boom.</li>
         </ul>
       </div>
 
       <div class="verif-box">
-        <h3>3. Onzekere punten &amp; vervolgonderzoek</h3>
+        <h3>3. Nog openstaande onderzoekspunten</h3>
         <ul>
-          <li><strong>Ontbrekende burgerlijke data (generaties IV–VI):</strong> Geboorte-, huwelijks- en eventuele overlijdensdata van <strong>Johan van den Kerkhoff</strong>, overlijdensdatum van <strong>Henriette de Groot</strong> en <strong>Eliazar de Groot</strong>, en data van <strong>Nico de Groot</strong>, <strong>Robert Elia</strong>, <strong>Elizabeth</strong>, <strong>Suzanne Korevaar</strong>, <strong>Reinout</strong> en <strong>Charlotte</strong> zijn nog onbekend in dit dossier. Oplossing: CBG Persoonskaarten/Persoonslijsten (voor overledenen) en familiedocumenten.</li>
-          <li><strong>Ouders van Sophia Alter (1878):</strong> Op <code>[R1]</code> treedt <strong>David Alter</strong> (49 jr., vleeschhouwer Den Haag, oom van de bruid) op als getuige en op <code>[R5]</code> woont <strong>Johanna Alter</strong> (1885, behuwdzuster van Noach) in. De huwelijksakte van Noach Alter &amp; Sophia Alter (Den Haag, ca. 1898–1901) zal bevestigen hoe Sophia's tak aansluit op de familie Alter.</li>
-          <li><strong>Lopende archiefaanvragen (reeds voorbereid):</strong>
-            (1) <em>Collectie Overijssel</em> (toegang 0652: brieven aan/van Jacobus van den Kerkhoff, 1942);
-            (2) <em>Kamp Westerbork</em> (kampregister / Barak 66 / ontsnapping Eliazar de Groot, okt. 1942);
-            (3) <em>Stadsarchief Amsterdam</em> (JOKOS-dossier #8994 van Noach &amp; Sophia Alter);
-            (4) <em>Noord-Hollands Archief Krantenviewer</em> (overlijdensadvertentie Sara Alter, maart 1971; Grote Houtstraat 36).</li>
-          <li><strong>Nog te verifiëren diepere takken (geen lijn getekend):</strong> ouders van Breggitha Stam (<em>Jozeph Joost Stam &amp; Grietje Hopman</em>, Den Helder/Egmond), ouders van Petrus Martinus v.d. Kerkhoff (<em>Willem v.d. Kerkhoff &amp; Johanna Cornelia Aazen</em>, Heinkenszand/Bergen op Zoom), ouders van Abraham de Groot (<em>Emanuel de Groot &amp; Duifje de Jong</em>), voorouders Lobensteijn (<em>Julianus Godtlieb Lobensteijn</em>, ca. 1735 Saksen) en de tak <em>Korevaar</em>.</li>
-          <li><strong>Portretfoto's:</strong> Er zijn nog geen familieportretten geüpload. Klik op een persoonskaart om een foto toe te voegen met jaartal en herkomst.</li>
+          <li><strong>Generaties IV–VI (privacygrens):</strong> Exacte data van Johan van den Kerkhoff, overlijdensdata van Henriette en Eliazar de Groot, meisjesnaam &amp; data van Mariska, en geboortedata van Robert Elia, Elizabeth, Suzanne Korevaar, Erik, Edwin, Ernst, Reinout en Charlotte zijn nog onbekend (opvragen via CBG voor overledenen).</li>
+          <li><strong>Ouders van Sophia Alter (1878):</strong> Huwelijksakte Noach Alter × Sophia Alter (Den Haag, ca. 1898–1901) ophalen bij Haags Gemeentearchief.</li>
+          <li><strong>Lopende archiefaanvragen (conceptmails staan klaar in Gmail):</strong> Collectie Overijssel (toegang 0652, brieven Jacobus 1942), Kamp Westerbork (Barak 66 / ontsnapping Eliazar okt. 1942) en Stadsarchief Amsterdam (JOKOS-dossier #8994).</li>
+          <li><strong>Overige archieven:</strong> Noord-Hollands Archief Krantenviewer (overlijdensadvertentie Sara Alter maart 1971; Grote Houtstraat 36) en Regionaal Archief Alkmaar (Castricumse kranten voor Edwin de Groot / Mariska).</li>
         </ul>
       </div>
     </div>
@@ -1049,7 +716,7 @@
 </main>
 
 <footer>
-  Zelfstandig HTML-stamboombestand — werkt volledig offline zonder externe bestanden. Bijgewerkt op basis van geverifieerde archiefscans (december 2026).
+  Zelfstandig HTML-stamboombestand met automatische scan-koppeling en base64-export.
 </footer>
 
 <!-- Persoonsdossier Modal -->
@@ -1069,665 +736,478 @@
   </div>
 </div>
 
+<!-- Lightbox -->
+<div class="lightbox-backdrop" id="lightbox" onclick="if(event.target.id==='lightbox') closeLightbox()">
+  <div class="lightbox-top">
+    <div>
+      <h4 id="lb-title"></h4>
+      <span id="lb-sub"></span>
+    </div>
+    <button class="btn" onclick="closeLightbox()">Sluiten &times;</button>
+  </div>
+  <div class="lightbox-img-wrap">
+    <img id="lb-img" src="" alt="">
+  </div>
+</div>
+
 <script>
-/* =========================================================
-   DATA: GEVERIFIEERDE PERSONEN
-   status: 'confirmed' | 'probable' | 'uncertain'
-   ========================================================= */
 const PEOPLE = {
-  // GENERATIE I
+  // GEN I
   jacobus_lob: {
     id: 'jacobus_lob', gen: 'I', name: 'Jacobus Lobensteijn', initials: 'JL', branch: 'lob',
-    birth: '12-02-1837, Schoonhoven', death: 'onbekend',
-    occupation: 'Boekbinder', religion: 'Nederlands Hervormd (Ned Herv)',
-    addresses: ['Rotterdam, Wijk 15 nr. 9² (Nadorstlaan) — vanaf 1860'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboortedatum, geboorteplaats, beroep, religie, huwelijksdatum (12-09-1860) en zeven kinderen primair bevestigd door Rotterdams Bevolkingsregister [R7]. Overlijdensdatum onbekend.',
-    sources: ['R7'],
-    notes: 'Gehuwd op 12 september 1860 met Hendrika Wilhelmina van den Bos. Leeftijd bij geboorte kinderen (23–37 jaar) volledig consistent.'
+    birth: '12-02-1837, Schoonhoven', death: 'onbekend', occupation: 'Boekbinder', religion: 'Ned Herv',
+    addresses: ['Rotterdam, Wijk 15 nr. 9² (Nadorstlaan) — vanaf 1860'], status: 'confirmed',
+    reliabilityNote: 'Geboorte, beroep, religie, huwelijk (12-09-1860) en zeven kinderen primair bevestigd door [R7].',
+    sources: ['R7'], notes: 'Gehuwd op 12 september 1860 met Hendrika Wilhelmina van den Bos.'
   },
   hendrika_bos: {
     id: 'hendrika_bos', gen: 'I', name: 'Hendrika Wilhelmina van den Bos', initials: 'HB', branch: 'lob',
-    birth: '24-11-1837, onbekend (vermoedelijk Rotterdam)', death: 'onbekend',
-    occupation: 'onbekend', religion: 'Nederlands Hervormd (Ned Herv)',
-    addresses: ['Rotterdam, Wijk 15 nr. 9² (Nadorstlaan)'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboortedatum, religie, huwelijk (12-09-1860) en moederschap primair bevestigd door [R7]. Geboorteplaats staat blanco op het Rotterdamse wijkblad (meestal ter plaatse, maar niet expliciet uitgeschreven).',
-    sources: ['R7'],
-    notes: 'Moeder van Cornelia Alida Lobensteijn en zes andere kinderen.'
+    birth: '24-11-1837, onbekend (vermoedelijk Rotterdam)', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv',
+    addresses: ['Rotterdam, Wijk 15 nr. 9² (Nadorstlaan)'], status: 'confirmed',
+    reliabilityNote: 'Geboortedatum, religie, huwelijk en moederschap primair bevestigd door [R7].',
+    sources: ['R7'], notes: 'Moeder van Cornelia Alida Lobensteijn en zes andere kinderen.'
   },
   eliazar_alt: {
     id: 'eliazar_alt', gen: 'I', name: 'Eliazar Alter', initials: 'EA', branch: 'alt',
     birth: 'onbekend (sec.: 01-01-1837, Den Haag)', death: 'vóór 28-12-1940 (sec.: 11-01-1917, Den Haag)',
-    occupation: 'onbekend (sec.: koopman)', religion: 'Nederlands-Israëlitisch (afgeleid van kinderen)',
-    addresses: ['onbekend (sec.: Den Haag)'],
-    status: 'probable',
-    reliabilityNote: 'Vaderschap over Jetje Alter en huwelijk met Saartje Kuit primair bevestigd door overlijdensakte Jetje Alter [R3]. Vaderschap over Noach Alter bevestigd via familieoverzicht [F1, F2] en familieverwantschap op [R1]. Exacte geboorte- en overlijdensdata (1837–1917) komen uit secundair onderzoek (nog geen geüploade akte).',
-    sources: ['R3', 'F1', 'F2'],
-    notes: 'Grootvader van zowel Eliazar de Groot als Sara Alter (stamvader achter het neef-en-nichthuwelijk van 1924).'
+    occupation: 'onbekend (sec.: koopman)', religion: 'N.I. (afgeleid)',
+    addresses: ['onbekend (sec.: Den Haag)'], status: 'probable',
+    reliabilityNote: 'Vaderschap over Jetje Alter en huwelijk met Saartje Kuit primair bevestigd door [R3]; vaderschap over Noach via [F1, F2]. Exacte data 1837–1917 nog met akte te verifiëren.',
+    sources: ['R3', 'F1', 'F2'], notes: 'Grootvader van zowel Eliazar de Groot als Sara Alter.'
   },
   saartje_kuit: {
     id: 'saartje_kuit', gen: 'I', name: 'Saartje Kuit (Kuijt)', initials: 'SK', branch: 'alt',
     birth: 'onbekend (sec.: 16-02-1835, Herwijnen)', death: 'vóór 28-12-1940 (sec.: 07-10-1914)',
-    occupation: 'onbekend', religion: 'Nederlands-Israëlitisch (afgeleid van kinderen)',
-    addresses: ['onbekend'],
-    status: 'probable',
-    reliabilityNote: 'Naam (Saartje Kuit) en moederschap over Jetje Alter primair bevestigd door overlijdensakte [R3]. Exacte levensdata (1835–1914) uit secundair onderzoek; nog te verifiëren in primaire akten.',
-    sources: ['R3'],
-    notes: 'Op de overlijdensakte van Jetje Alter [R3] gespeld als "Kuit" en vermeld als reeds overleden.'
+    occupation: 'onbekend', religion: 'N.I. (afgeleid)', addresses: ['onbekend'], status: 'probable',
+    reliabilityNote: 'Naam (Kuit) en moederschap over Jetje Alter primair bevestigd door [R3]. Data 1835–1914 nog te verifiëren.',
+    sources: ['R3'], notes: 'Op de overlijdensakte van Jetje Alter [R3] vermeld als reeds overleden.'
   },
 
-  // GENERATIE II
+  // GEN II
   petrus_vdk: {
     id: 'petrus_vdk', gen: 'II', name: 'Petrus Martinus van den Kerkhoff', initials: 'PK', branch: 'vdk',
-    birth: '10-11-1860, Heinkenszand', death: 'onbekend (sec.: ca. 1940)',
-    occupation: 'Timmerman', religion: 'Rooms-Katholiek (R.K.)',
-    addresses: ['Den Haag (tot 27-05-1896)', 'Rotterdam, Assendelftstraat 5', 'Rotterdam, Schoutenstraat 8b / 10a'],
-    status: 'confirmed',
-    reliabilityNote: 'Volledige naam (Martinus, niet Marinus), geboortedatum, geboorteplaats, religie, beroep, adressen en acht kinderen primair bevestigd door Rotterdamse gezinskaart [R6]. Overlijdensdatum en huwelijksdatum (sec.: 1895) nog te verifiëren met akte.',
-    sources: ['R6'],
-    notes: 'Correctie: in oorlogsregisters staat soms "Marinus", maar zijn eigen gezinskaart [R6] bewijst "Martinus". Eind jaren \'30 werd een Persoonskaart aangelegd.'
+    birth: '10-11-1860, Heinkenszand', death: 'onbekend (sec.: ca. 1940)', occupation: 'Timmerman', religion: 'Rooms-Katholiek (R.K.)',
+    addresses: ['Den Haag (tot 27-05-1896)', 'Rotterdam, Assendelftstraat 5', 'Rotterdam, Schoutenstraat 8b / 10a'], status: 'confirmed',
+    reliabilityNote: 'Naam (Martinus, niet Marinus), geboorte, religie, beroep, adressen en 8 kinderen primair bevestigd door [R6].',
+    sources: ['R6'], notes: 'Correctie: in oorlogsregisters staat soms "Marinus", maar [R6] bewijst "Martinus".'
   },
   cornelia_lob: {
     id: 'cornelia_lob', gen: 'II', name: 'Cornelia Alida Lobensteijn', initials: 'CL', branch: 'lob',
-    birth: '09-01-1872, Rotterdam', death: 'onbekend',
-    occupation: 'onbekend', religion: 'Nederlands Hervormd (NH)',
-    addresses: ['Rotterdam, Nadorstlaan (Wijk 15 nr. 9²)', 'Den Haag (tot 27-05-1896)', 'Rotterdam, Assendelftstraat 5 & Schoutenstraat 8b / 10a'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboortedatum, ouders en religie dubbel primair bevestigd door zowel haar ouderlijk bevolkingsregister [R7] als haar eigen gezinskaart [R6]. Overlijdensdatum onbekend.',
-    sources: ['R6', 'R7'],
-    notes: 'Bewijst dat de tak Lobensteijn Nederlands Hervormd was en niet Joods. Al haar acht kinderen werden eveneens als NH ingeschreven [R6].'
+    birth: '09-01-1872, Rotterdam', death: 'onbekend', occupation: 'onbekend', religion: 'Nederlands Hervormd (NH)',
+    addresses: ['Rotterdam, Nadorstlaan', 'Den Haag (tot 27-05-1896)', 'Rotterdam, Assendelftstraat 5 & Schoutenstraat 8b/10a'], status: 'confirmed',
+    reliabilityNote: 'Geboorte, ouders en NH-lidmaatschap dubbel primair bevestigd door [R7] en [R6].',
+    sources: ['R6', 'R7'], notes: 'Bewijst dat de familie Lobensteijn Nederlands Hervormd was en niet Joods.'
   },
-  // Broers & zussen van Cornelia Alida Lobensteijn (volledige weergave)
-  julianus_lob: {
-    id: 'julianus_lob', gen: 'II', name: 'Julianus Jacobus Lobensteijn', initials: 'JL', branch: 'lob', isSibling: true,
-    birth: '27-12-1860, Rotterdam (ter plaatse)', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv',
-    addresses: ['Rotterdam, Nadorstlaan'], status: 'confirmed',
-    reliabilityNote: 'Primair bevestigd op ouderlijk bevolkingsregister [R7].', sources: ['R7'],
-    notes: 'Oudste broer van Cornelia Alida. Zijn voornamen keren terug bij Cornelia\'s zoon Julianus Jacobus van den Kerkhoff (1901–1925).'
-  },
-  boudewijn_lob: {
-    id: 'boudewijn_lob', gen: 'II', name: 'Boudewijn Lobensteijn', initials: 'BL', branch: 'lob', isSibling: true,
-    birth: '20-10-1862, Rotterdam (ter plaatse)', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv',
-    addresses: ['Rotterdam, Nadorstlaan'], status: 'confirmed',
-    reliabilityNote: 'Primair bevestigd op ouderlijk bevolkingsregister [R7].', sources: ['R7'], notes: 'Broer van Cornelia Alida.'
-  },
-  jacobus_lob_jr: {
-    id: 'jacobus_lob_jr', gen: 'II', name: 'Jacobus Lobensteijn', initials: 'JL', branch: 'lob', isSibling: true,
-    birth: '08-12-1864, Rotterdam (ter plaatse)', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv',
-    addresses: ['Rotterdam, Nadorstlaan'], status: 'confirmed',
-    reliabilityNote: 'Primair bevestigd op ouderlijk bevolkingsregister [R7].', sources: ['R7'], notes: 'Broer van Cornelia Alida.'
-  },
-  wilhelmina_lob: {
-    id: 'wilhelmina_lob', gen: 'II', name: 'Wilhelmina Hendrika Lobensteijn', initials: 'WL', branch: 'lob', isSibling: true,
-    birth: '04-03-1867, Rotterdam (ter plaatse)', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv',
-    addresses: ['Rotterdam, Nadorstlaan'], status: 'confirmed',
-    reliabilityNote: 'Primair bevestigd op ouderlijk bevolkingsregister [R7]. (Dagcijfer moeilijk leesbaar: 1 of 4 maart 1867).', sources: ['R7'], notes: 'Zus van Cornelia Alida.'
-  },
-  geertruida_lob: {
-    id: 'geertruida_lob', gen: 'II', name: 'Geertruida Johanna Lobensteijn', initials: 'GL', branch: 'lob', isSibling: true,
-    birth: '27-03-1869, Rotterdam (ter plaatse)', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv',
-    addresses: ['Rotterdam, Nadorstlaan'], status: 'confirmed',
-    reliabilityNote: 'Primair bevestigd op ouderlijk bevolkingsregister [R7].', sources: ['R7'], notes: 'Zus van Cornelia Alida.'
-  },
-  johanna_lob: {
-    id: 'johanna_lob', gen: 'II', name: 'Johanna Elisabetha Lobensteijn', initials: 'JL', branch: 'lob', isSibling: true,
-    birth: '14-05-1874, Rotterdam (ter plaatse)', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv',
-    addresses: ['Rotterdam, Nadorstlaan'], status: 'confirmed',
-    reliabilityNote: 'Primair bevestigd op ouderlijk bevolkingsregister [R7].', sources: ['R7'], notes: 'Jongere zus van Cornelia Alida.'
-  },
+  julianus_lob: { id: 'julianus_lob', gen: 'II', name: 'Julianus Jacobus Lobensteijn', initials: 'JL', branch: 'lob', isSibling: true, birth: '27-12-1860, Rotterdam', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv', addresses: ['Rotterdam, Nadorstlaan'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R7].', sources: ['R7'], notes: 'Oudste broer van Cornelia Alida.' },
+  boudewijn_lob: { id: 'boudewijn_lob', gen: 'II', name: 'Boudewijn Lobensteijn', initials: 'BL', branch: 'lob', isSibling: true, birth: '20-10-1862, Rotterdam', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv', addresses: ['Rotterdam, Nadorstlaan'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R7].', sources: ['R7'], notes: 'Broer van Cornelia Alida.' },
+  jacobus_lob_jr: { id: 'jacobus_lob_jr', gen: 'II', name: 'Jacobus Lobensteijn', initials: 'JL', branch: 'lob', isSibling: true, birth: '08-12-1864, Rotterdam', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv', addresses: ['Rotterdam, Nadorstlaan'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R7].', sources: ['R7'], notes: 'Broer van Cornelia Alida.' },
+  wilhelmina_lob: { id: 'wilhelmina_lob', gen: 'II', name: 'Wilhelmina Hendrika Lobensteijn', initials: 'WL', branch: 'lob', isSibling: true, birth: '04-03-1867, Rotterdam', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv', addresses: ['Rotterdam, Nadorstlaan'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R7] (dag: 1 of 4 maart).', sources: ['R7'], notes: 'Zus van Cornelia Alida.' },
+  geertruida_lob: { id: 'geertruida_lob', gen: 'II', name: 'Geertruida Johanna Lobensteijn', initials: 'GL', branch: 'lob', isSibling: true, birth: '27-03-1869, Rotterdam', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv', addresses: ['Rotterdam, Nadorstlaan'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R7].', sources: ['R7'], notes: 'Zus van Cornelia Alida.' },
+  johanna_lob: { id: 'johanna_lob', gen: 'II', name: 'Johanna Elisabetha Lobensteijn', initials: 'JL', branch: 'lob', isSibling: true, birth: '14-05-1874, Rotterdam', death: 'onbekend', occupation: 'onbekend', religion: 'Ned Herv', addresses: ['Rotterdam, Nadorstlaan'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R7].', sources: ['R7'], notes: 'Jongere zus van Cornelia Alida.' },
 
-  // Jetje Alter + 2 huwelijken
   machiel_mok: {
-    id: 'machiel_mok', gen: 'II', name: 'Machiel Mok', initials: 'MM', branch: 'mok',
-    birth: '02-08-1887, Haarlem', death: '1963 (familieoverzicht [F2], exacte datum onbekend)',
-    occupation: 'Winkelbediende', religion: 'Nederlands-Israëlitisch (N.I.)',
-    addresses: ['Den Haag (tot 25-01-1913)', 'Rotterdam, Vijverhofstraat 144/147', 'Rotterdam, Lange Warande 20b', 'Rotterdam, Van der Meydestraat 3a (1933)', 'Rotterdam, Statenweg 74a inw. (22-04-1940)'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboortedatum, geboorteplaats, beroep, religie, huwelijk met Jetje Alter en vaderschap over Sophie & Marcus primair bevestigd door [R3] en [R4]. Overlijdensjaar 1963 en ouders (Markus Mok & Saartje de Lange) uit [F2].',
-    sources: ['R3', 'R4', 'F2'],
-    notes: '2e echtgenoot van Jetje Alter (stiefvader van Eliazar de Groot en diens broers/zussen). Overleefde WOII volgens [F2].'
+    id: 'machiel_mok', gen: 'II', name: 'Machiel Mok', initials: 'MM', branch: 'mok', roleTag: 'Stiefvader Eliazar',
+    birth: '02-08-1887, Haarlem', death: '1963 (via [F2], exacte datum onbekend)', occupation: 'Winkelbediende', religion: 'N.I.',
+    addresses: ['Den Haag (tot 25-01-1913)', 'Rotterdam: Vijverhofstraat 144/147 → Lange Warande 20b → Van der Meydestraat 3a → Statenweg 74a (22-04-1940)'], status: 'confirmed',
+    reliabilityNote: 'Geboorte, beroep, religie, huwelijk met Jetje Alter en kinderen Sophie & Marcus primair bevestigd door [R3, R4].',
+    sources: ['R3', 'R4', 'F2'], notes: '2e echtgenoot van Jetje Alter (stiefvader van Eliazar de Groot). Schakel naar "Volledige boom" om hun kinderen Sophie & Marcus Mok te zien.'
   },
   jetje_alt: {
     id: 'jetje_alt', gen: 'II', name: 'Jetje Alter', initials: 'JA', branch: 'alt',
-    birth: '14-04-1871, Den Haag', death: '28-12-1940 (21:00), Rotterdam',
-    occupation: 'Zonder beroep', religion: 'Nederlands-Israëlitisch (N.I.)',
-    addresses: ['Delft (tijdens 1e huwelijk)', 'Den Haag (tot 25-01-1913)', 'Rotterdam, Vijverhofstraat 144/147', 'Lange Warande 20b', 'Van der Meydestraat 3a', 'Statenweg 74a (vanaf 22-04-1940)'],
-    status: 'confirmed',
-    reliabilityNote: 'Alle kerngegevens, beide huwelijken, ouders (Eliazar Alter & Saartje Kuit) en exact overlijden primair bevestigd door overlijdensakte [R3], huwelijksakte Eliazar [R1] (met handtekening "J Alter") en gezinskaart [R4].',
-    sources: ['R1', 'R3', 'R4', 'F1', 'F2'],
-    notes: '1e huwelijk met Abraham de Groot (†1907); 2e huwelijk met Machiel Mok (16 jaar jonger). Zus van Noach Alter. Haar roepnaam/variant Henriette [F2] leefde voort in kleindochter Henriette de Groot.'
+    birth: '14-04-1871, Den Haag', death: '28-12-1940 (21:00), Rotterdam', occupation: 'Zonder beroep', religion: 'N.I.',
+    addresses: ['Delft (1e huwelijk)', 'Den Haag (tot 25-01-1913)', 'Rotterdam: Vijverhofstraat → Lange Warande 20b → Van der Meydestraat 3a → Statenweg 74a'], status: 'confirmed',
+    reliabilityNote: 'Geboorte, exact overlijden, ouders (Eliazar Alter & Saartje Kuit) en beide huwelijken primair bevestigd door [R1, R3, R4].',
+    sources: ['R1', 'R3', 'R4', 'F1', 'F2'], notes: '1e huwelijk Abraham de Groot (†1907); 2e huwelijk Machiel Mok. Zus van Noach Alter.'
   },
   abraham_dg: {
     id: 'abraham_dg', gen: 'II', name: 'Abraham de Groot', initials: 'AG', branch: 'dg',
     birth: '1866 (op [F1, F2]; sec.: 25-02-1866, Den Haag)', death: '1907 (op [F2]; sec.: 11-05-1907, Delft)',
-    occupation: 'onbekend', religion: 'Nederlands-Israëlitisch (afgeleid van gezin)',
-    addresses: ['Delft (afgeleid van geboorteplaatsen kinderen [R4])'],
-    status: 'probable',
-    reliabilityNote: 'Vaderschap over Eliazar de Groot, 1e huwelijk met Jetje Alter en overlijden vóór 1924 primair bevestigd door [R1] en [R3]. Jaartallen 1866–1907 uit familieoverzicht [F1, F2] en secundaire indexen (nog geen geüploade akte).',
-    sources: ['R1', 'R3', 'F1', 'F2'],
-    notes: '1e echtgenoot van Jetje Alter. Overleed jong (ca. 41 jaar), toen Eliazar 10 jaar oud was.'
+    occupation: 'onbekend', religion: 'N.I. (afgeleid)', addresses: ['Delft (afgeleid van [R4])'], status: 'probable',
+    reliabilityNote: 'Vaderschap over Eliazar en 1e huwelijk met Jetje Alter primair bevestigd door [R1, R3]. Jaartallen 1866–1907 via [F1, F2].',
+    sources: ['R1', 'R3', 'F1', 'F2'], notes: '1e echtgenoot van Jetje Alter; overleed toen Eliazar 10 jaar was.'
   },
   noach_alt: {
     id: 'noach_alt', gen: 'II', name: 'Noach Alter', initials: 'NA', branch: 'alt',
-    birth: '09-10-1873, Den Haag', death: '05-03-1943, Sobibor (via [F2] / Joods Monument)',
-    occupation: 'Winkelbediende (confectie)', religion: 'Nederlands-Israëlitisch (N.I.)',
-    addresses: ['Den Haag (tot 10-04-1905)', 'Rotterdam: Goudscheweg 141 → Spiegelnisserkade 12 → Ged. Botersloot 81b → Lange Warande 34c → Vijverhofstraat 131b → Beukelsdijk 65/55 (1926)', 'Rotterdam, Burg. Meineszlaan 27a (vanaf 07-1930)'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboorte, beroep, huwelijk met Sophia Alter, kinderen en adressen primair bevestigd door [R1] (met handtekening "N Alter") en [R5]. Overlijden in Sobibor via [F2] / Joods Monument. Broer van Jetje Alter [F2].',
-    sources: ['R1', 'R5', 'F1', 'F2'],
-    notes: 'Woonde aan de Burg. Meineszlaan 27a recht tegenover dochter Sara en schoonzoon/neef Eliazar (nr. 20b). JOKOS-dossier #8994 is aangevraagd bij Stadsarchief Amsterdam.'
+    birth: '09-10-1873, Den Haag', death: '05-03-1943, Sobibor (via [F2])', occupation: 'Winkelbediende (confectie)', religion: 'N.I.',
+    addresses: ['Den Haag (tot 10-04-1905)', 'Rotterdam: Goudscheweg 141 → Spiegelnisserkade 12 → Ged. Botersloot 81b → Lange Warande 34c → Vijverhofstraat 131b → Beukelsdijk 65/55', 'Rotterdam, Burg. Meineszlaan 27a (vanaf 07-1930)'], status: 'confirmed',
+    reliabilityNote: 'Geboorte, beroep, huwelijk, kinderen en adressen primair bevestigd door [R1, R5]. Overlijden in Sobibor via [F2].',
+    sources: ['R1', 'R5', 'F1', 'F2'], notes: 'Woonde op Burg. Meineszlaan 27a recht tegenover Sara & Eliazar (nr. 20b). JOKOS-dossier #8994 aangevraagd.'
   },
   sophia_alt: {
     id: 'sophia_alt', gen: 'II', name: 'Sophia Alter', initials: 'SA', branch: 'alt',
-    birth: '26-09-1878, Den Haag (gecorrigeerd van 1876)', death: '05-03-1943, Sobibor (via [F2] / Joods Monument)',
-    occupation: 'Zonder beroep', religion: 'Nederlands-Israëlitisch (N.I.)',
-    addresses: ['Den Haag (tot 10-04-1905)', 'Rotterdam, o.a. Burg. Meineszlaan 27a (vanaf 07-1930)'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboortedatum 26-09-1878, geboorteplaats, huwelijk en kinderen primair bevestigd door [R5] en leeftijd (46 jr.) op [R1] (met handtekening "S Alter"). Overlijden in Sobibor via [F2]. Ouders nog onbekend.',
-    sources: ['R1', 'R5', 'F1', 'F2'],
-    notes: 'Correctie: [F1, F2] vermelden foutief 1876. Haar zus Johanna Alter (geb. 07-01-1885) woonde in 1909–1911 bij het gezin in [R5]; haar vermoedelijke broer David Alter (geb. ca. 1875, Den Haag) was getuige bij Sara\'s huwelijk [R1].'
+    birth: '26-09-1878, Den Haag (gecorrigeerd van 1876)', death: '05-03-1943, Sobibor (via [F2])', occupation: 'Zonder beroep', religion: 'N.I.',
+    addresses: ['Den Haag (tot 10-04-1905)', 'Rotterdam, o.a. Burg. Meineszlaan 27a'], status: 'confirmed',
+    reliabilityNote: 'Geboortedatum 26-09-1878 primair bewezen door [R5] en leeftijd (46 jr.) op [R1]. Overlijden via [F2]. Ouders nog onbekend.',
+    sources: ['R1', 'R5', 'F1', 'F2'], notes: 'Correctie: [F1, F2] noemen foutief 1876.'
   },
-  // Broers van Jetje & Noach Alter (uit [F2], Gabriel ook primair op [R1])
-  salomon_alt: {
-    id: 'salomon_alt', gen: 'II', name: 'Salomon Alter', initials: 'SA', branch: 'alt', isSibling: true,
-    birth: '30-12-1862, onbekend', death: '02-07-1943, Amsterdam', occupation: 'onbekend', religion: 'onbekend',
-    addresses: ['Amsterdam, Jan Willem Brouwerstraat 19 hs'], status: 'probable',
-    reliabilityNote: 'Vermeld als zoon van Eliazar Alter op familieoverzicht [F2] (bron: Joods Monument). Geen geüploade primaire akte.', sources: ['F2'], notes: 'Oudste broer van Jetje en Noach Alter.'
-  },
-  gabriel_alt: {
-    id: 'gabriel_alt', gen: 'II', name: 'Gabriel Alter', initials: 'GA', branch: 'alt', isSibling: true,
-    birth: '06-04-1865, onbekend (ca. 1865 bevestigd via leeftijd 59 op [R1])', death: '20-09-1939, Leiden (via [F2])',
-    occupation: 'Zonder beroep (1924)', religion: 'onbekend',
-    addresses: ['Leiden (1924 [R1])'], status: 'confirmed',
-    reliabilityNote: 'Verwantschap ("oom van den echtgenoot"), leeftijd (59 jr.) en woonplaats Leiden primair bevestigd als huwelijksgetuige op [R1] (met handtekening "G. Alter"). Exacte data via [F2].',
-    sources: ['R1', 'F2'], notes: 'Broer van Jetje en Noach Alter.'
-  },
-  hendrik_alt: {
-    id: 'hendrik_alt', gen: 'II', name: 'Hendrik Alter', initials: 'HA', branch: 'alt', isSibling: true,
-    birth: '18-05-1866, onbekend', death: '08-10-1942, Auschwitz (via [F2])', occupation: 'onbekend', religion: 'onbekend',
-    addresses: ['Den Haag, Jan Blankenstraat 43'], status: 'probable',
-    reliabilityNote: 'Vermeld op familieoverzicht [F2] (bron: Joods Monument). Geen geüploade primaire akte.', sources: ['F2'], notes: 'Broer van Jetje en Noach Alter.'
-  },
-  israel_alt: {
-    id: 'israel_alt', gen: 'II', name: 'Israel Alter', initials: 'IA', branch: 'alt', isSibling: true,
-    birth: '01-08-1867, onbekend', death: '16-04-1943, Sobibor (via [F2])', occupation: 'onbekend', religion: 'onbekend',
-    addresses: ['Arnhem, J. Cremerstraat 90'], status: 'probable',
-    reliabilityNote: 'Vermeld op familieoverzicht [F2] (bron: Joods Monument). Geen geüploade primaire akte.', sources: ['F2'], notes: 'Broer van Jetje en Noach Alter.'
-  },
+  salomon_alt: { id: 'salomon_alt', gen: 'II', name: 'Salomon Alter', initials: 'SA', branch: 'alt', isSibling: true, birth: '30-12-1862, onbekend', death: '02-07-1943, Amsterdam', occupation: 'onbekend', religion: 'onbekend', addresses: ['Amsterdam, Jan Willem Brouwerstraat 19 hs'], status: 'probable', reliabilityNote: 'Via familieoverzicht [F2] (Joods Monument).', sources: ['F2'], notes: 'Broer van Jetje en Noach Alter.' },
+  gabriel_alt: { id: 'gabriel_alt', gen: 'II', name: 'Gabriel Alter', initials: 'GA', branch: 'alt', isSibling: true, birth: '06-04-1865 (ca. 1865 bevestigd via 59 jr. op [R1])', death: '20-09-1939, Leiden (via [F2])', occupation: 'Zonder beroep (1924)', religion: 'onbekend', addresses: ['Leiden (1924 [R1])'], status: 'confirmed', reliabilityNote: 'Primair bevestigd als huwelijksgetuige ("oom van den echtgenoot") op [R1]; data via [F2].', sources: ['R1', 'F2'], notes: 'Broer van Jetje en Noach Alter.' },
+  hendrik_alt: { id: 'hendrik_alt', gen: 'II', name: 'Hendrik Alter', initials: 'HA', branch: 'alt', isSibling: true, birth: '18-05-1866, onbekend', death: '08-10-1942, Auschwitz', occupation: 'onbekend', religion: 'onbekend', addresses: ['Den Haag, Jan Blankenstraat 43'], status: 'probable', reliabilityNote: 'Via [F2] (Joods Monument).', sources: ['F2'], notes: 'Broer van Jetje en Noach Alter.' },
+  israel_alt: { id: 'israel_alt', gen: 'II', name: 'Israel Alter', initials: 'IA', branch: 'alt', isSibling: true, birth: '01-08-1867, onbekend', death: '16-04-1943, Sobibor', occupation: 'onbekend', religion: 'onbekend', addresses: ['Arnhem, J. Cremerstraat 90'], status: 'probable', reliabilityNote: 'Via [F2] (Joods Monument).', sources: ['F2'], notes: 'Broer van Jetje en Noach Alter.' },
 
-  // GENERATIE III
+  // GEN III
   jacobus_vdk: {
     id: 'jacobus_vdk', gen: 'III', name: 'Jacobus ("Koos") van den Kerkhoff', initials: 'JK', branch: 'vdk',
-    birth: '10-10-1898, Rotterdam', death: '16-10-1942, Woudenberg (gefusilleerd; secundair)',
-    occupation: 'Timmerman [R6]; later districtsbestuurder Alg. Bouwvakarbeidersbond (sec.)',
-    religion: 'Nederlands Hervormd (NH) [R6]',
-    addresses: ['Rotterdam, Assendelftstraat / Schoutenstraat [R6]', 'Hoensbroek (1920–1921) [R6]', 'Haarlem, Santpoorterstraat 25 (1922–1923) [R6]', 'Velsen-Noord, Stationsweg 79 (22-06-1925) [R6]', 'Zwolle, De Genestetstraat 21 (1942, sec.)'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboorte, ouders, beroep, religie en verhuizingen 1898–1925 primair bevestigd door [R6]. Huwelijk (17-06-1925, Haarlem — sluit exact aan bij vertrek naar Velsen op 22-06-1925!), gijzeling in Beekvliet (04-05-1942) en executie (16-10-1942) via openbare oorlogsregisters (Erelijst, WO2Slachtoffers, Collectie Overijssel).',
-    sources: ['R6'],
-    notes: 'Op 4 mei 1942 als gijzelaar opgepakt en op 16 oktober 1942 bij Woudenberg gefusilleerd — in exact dezelfde week dat Eliazar de Groot in Kamp Westerbork zat. Verzoek om scans van zijn brieven (toegang 0652) is voorbereid voor Collectie Overijssel.'
+    birth: '10-10-1898, Rotterdam', death: '16-10-1942, Woudenberg (gefusilleerd, sec.)',
+    occupation: 'Timmerman [R6]; later districtsbestuurder Alg. Bouwvakarbeidersbond (sec.)', religion: 'NH [R6]',
+    addresses: ['Rotterdam [R6]', 'Hoensbroek (1920–1921) [R6]', 'Haarlem, Santpoorterstraat 25 (1922–1923) [R6]', 'Velsen-Noord, Stationsweg 79 (22-06-1925) [R6]', 'Zwolle, De Genestetstraat 21 (1942, sec.)'], status: 'confirmed',
+    reliabilityNote: 'Geboorte, ouders, religie, beroep en verhuizingen 1898–1925 primair bevestigd door [R6]. Gijzeling (Beekvliet, 04-05-1942) en executie (16-10-1942) uit openbare oorlogsregisters.',
+    sources: ['R6'], notes: 'In exact dezelfde week gefusilleerd dat Eliazar de Groot in Kamp Westerbork zat. Verzoek om brieven (Collectie Overijssel 0652) voorbereid.'
   },
   breggitha_stam: {
     id: 'breggitha_stam', gen: 'III', name: 'Breggitha Engelina Stam', initials: 'BS', branch: 'other',
-    birth: '29-05-1893, Den Helder (secundair)', death: '09-12-1977, Sassenheim (secundair)',
-    occupation: 'onbekend', religion: 'onbekend',
-    addresses: ['Den Helder (sec.)', 'Zwolle, De Genestetstraat 21 (1942, sec.)', 'Sassenheim (1977, sec.)'],
-    status: 'probable',
-    reliabilityNote: 'Voornamen ("Bregitta Engelina") en huwelijk met Jacobus van den Kerkhoff bevestigd door familieopgave; exacte spelling (Breggitha Engelina Stam), data (1893–1977) en huwelijk (17-06-1925 Haarlem) uit openbare archiefindexen. Nog geen geüploade akte of CBG-kaart.',
-    sources: ['M1'],
-    notes: 'Overleefde haar gefusilleerde echtgenoot met 35 jaar. CBG-persoonskaart zal haar adressen na 1942 (Zwolle → regio Haarlem/Sassenheim) en alle kinderen bevestigen.'
+    birth: '29-05-1893, Den Helder (sec.)', death: '09-12-1977, Sassenheim (sec.)', occupation: 'onbekend', religion: 'onbekend',
+    addresses: ['Den Helder (sec.)', 'Zwolle, De Genestetstraat 21 (1942, sec.)', 'Sassenheim (1977, sec.)'], status: 'probable',
+    reliabilityNote: 'Voornamen & huwelijk via [M1]; achternaam Stam en data 1893–1977 uit secundaire archiefindexen (nog geen geüploade akte).',
+    sources: ['M1'], notes: 'CBG-persoonskaart aanbevolen voor adressen na 1942 en exacte geboortedatum van Johan.'
   },
-  // Broers & zussen van Jacobus van den Kerkhoff (allemaal primair op [R6])
-  willem_vdk: {
-    id: 'willem_vdk', gen: 'III', name: 'Willem van den Kerkhoff', initials: 'WK', branch: 'vdk', isSibling: true,
-    birth: '01-08-1896, Rotterdam', death: 'onbekend', occupation: 'Timmerman', religion: 'NH',
-    addresses: ['Rotterdam (eigen GK 02-11-1921)'], status: 'confirmed',
-    reliabilityNote: 'Primair bevestigd door [R6]; gehuwd 02-11-1921.', sources: ['R6'], notes: 'Oudste broer van Jacobus.'
-  },
-  hendrika_vdk: {
-    id: 'hendrika_vdk', gen: 'III', name: 'Hendrika Wilhelmina van den Kerkhoff', initials: 'HK', branch: 'vdk', isSibling: true,
-    birth: '05-09-1897, Rotterdam', death: 'onbekend', occupation: 'Dagdienstbode', religion: 'NH',
-    addresses: ['Rotterdam', 'Bergen op Zoom (1922–1923)', 'Rotterdam (eigen GK 07-07-1924)'], status: 'confirmed',
-    reliabilityNote: 'Primair bevestigd door [R6].', sources: ['R6'], notes: 'Zus van Jacobus.'
-  },
-  anthonius_vdk: {
-    id: 'anthonius_vdk', gen: 'III', name: 'Anthonius van den Kerkhoff', initials: 'AK', branch: 'vdk', isSibling: true,
-    birth: '08-01-1900, Rotterdam', death: '06-08-1900, Rotterdam (7 maanden)', occupation: '—', religion: 'NH',
-    addresses: ['Rotterdam'], status: 'confirmed',
-    reliabilityNote: 'Geboorte en jong overlijden primair bevestigd door [R6].', sources: ['R6'], notes: 'Jong overleden broertje van Jacobus.'
-  },
-  julianus_vdk: {
-    id: 'julianus_vdk', gen: 'III', name: 'Julianus Jacobus van den Kerkhoff', initials: 'JK', branch: 'vdk', isSibling: true,
-    birth: '20-08-1901, Rotterdam', death: '01-02-1925, Schiedam (23 jaar)', occupation: 'onbekend', religion: 'NH',
-    addresses: ['Rotterdam'], status: 'confirmed',
-    reliabilityNote: 'Geboorte en overlijden te Schiedam primair bevestigd door [R6].', sources: ['R6'], notes: 'Broer van Jacobus; overleed op 23-jarige leeftijd.'
-  },
-  johanna1_vdk: {
-    id: 'johanna1_vdk', gen: 'III', name: 'Johanna Cornelia van den Kerkhoff (I)', initials: 'JK', branch: 'vdk', isSibling: true,
-    birth: '30-04-1903, Rotterdam', death: '20-10-1903, Rotterdam (5 maanden)', occupation: '—', religion: 'NH',
-    addresses: ['Rotterdam'], status: 'confirmed',
-    reliabilityNote: 'Geboorte en jong overlijden primair bevestigd door [R6].', sources: ['R6'], notes: 'Eerste dochter met deze naam; overleed na 5 maanden.'
-  },
-  petrus_jr_vdk: {
-    id: 'petrus_jr_vdk', gen: 'III', name: 'Petrus Martinus van den Kerkhoff (jr.)', initials: 'PK', branch: 'vdk', isSibling: true,
-    birth: '01-06-1904, Rotterdam', death: 'onbekend', occupation: 'Timmerman', religion: 'NH',
-    addresses: ['Rotterdam', 'Velsen-IJmuiden, Planciusstraat 20 (dec. 1926)', 'Rotterdam (eigen GK 30-11-1928)'], status: 'confirmed',
-    reliabilityNote: 'Primair bevestigd door [R6].', sources: ['R6'], notes: 'Broer van Jacobus.'
-  },
-  johanna2_vdk: {
-    id: 'johanna2_vdk', gen: 'III', name: 'Johanna Cornelia van den Kerkhoff (II)', initials: 'JK', branch: 'vdk', isSibling: true,
-    birth: '03-12-1906, Rotterdam', death: 'onbekend', occupation: 'Naaister', religion: 'NH',
-    addresses: ['Rotterdam', 'Velsen-IJmuiden, Planciusstraat 20 (1930)'], status: 'confirmed',
-    reliabilityNote: 'Primair bevestigd door [R6]; gehuwd op 29-04-1936 met Johannes Broeder.', sources: ['R6'], notes: 'Vernoemd naar haar in 1903 overleden zusje.'
-  },
+  willem_vdk: { id: 'willem_vdk', gen: 'III', name: 'Willem van den Kerkhoff', initials: 'WK', branch: 'vdk', isSibling: true, birth: '01-08-1896, Rotterdam', death: 'onbekend', occupation: 'Timmerman', religion: 'NH', addresses: ['Rotterdam (eigen GK 02-11-1921)'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R6].', sources: ['R6'], notes: 'Oudste broer van Jacobus; gehuwd 02-11-1921.' },
+  hendrika_vdk: { id: 'hendrika_vdk', gen: 'III', name: 'Hendrika Wilhelmina van den Kerkhoff', initials: 'HK', branch: 'vdk', isSibling: true, birth: '05-09-1897, Rotterdam', death: 'onbekend', occupation: 'Dagdienstbode', religion: 'NH', addresses: ['Rotterdam', 'Bergen op Zoom (1922–1923)'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R6].', sources: ['R6'], notes: 'Zus van Jacobus.' },
+  anthonius_vdk: { id: 'anthonius_vdk', gen: 'III', name: 'Anthonius van den Kerkhoff', initials: 'AK', branch: 'vdk', isSibling: true, birth: '08-01-1900, Rotterdam', death: '06-08-1900, Rotterdam (7 mnd)', occupation: '—', religion: 'NH', addresses: ['Rotterdam'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R6].', sources: ['R6'], notes: 'Jong overleden broertje.' },
+  julianus_vdk: { id: 'julianus_vdk', gen: 'III', name: 'Julianus Jacobus van den Kerkhoff', initials: 'JK', branch: 'vdk', isSibling: true, birth: '20-08-1901, Rotterdam', death: '01-02-1925, Schiedam (23 jr)', occupation: 'onbekend', religion: 'NH', addresses: ['Rotterdam'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R6].', sources: ['R6'], notes: 'Broer van Jacobus; jong overleden te Schiedam.' },
+  johanna1_vdk: { id: 'johanna1_vdk', gen: 'III', name: 'Johanna Cornelia van den Kerkhoff (I)', initials: 'JK', branch: 'vdk', isSibling: true, birth: '30-04-1903, Rotterdam', death: '20-10-1903, Rotterdam (5 mnd)', occupation: '—', religion: 'NH', addresses: ['Rotterdam'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R6].', sources: ['R6'], notes: 'Eerste dochter met deze naam.' },
+  petrus_jr_vdk: { id: 'petrus_jr_vdk', gen: 'III', name: 'Petrus Martinus van den Kerkhoff (jr.)', initials: 'PK', branch: 'vdk', isSibling: true, birth: '01-06-1904, Rotterdam', death: 'onbekend', occupation: 'Timmerman', religion: 'NH', addresses: ['Rotterdam', 'Velsen-IJmuiden, Planciusstraat 20 (1926)'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R6].', sources: ['R6'], notes: 'Broer van Jacobus.' },
+  johanna2_vdk: { id: 'johanna2_vdk', gen: 'III', name: 'Johanna Cornelia van den Kerkhoff (II)', initials: 'JK', branch: 'vdk', isSibling: true, birth: '03-12-1906, Rotterdam', death: 'onbekend', occupation: 'Naaister', religion: 'NH', addresses: ['Rotterdam', 'Velsen-IJmuiden, Planciusstraat 20 (1930)'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R6]; gehuwd 29-04-1936 met Johannes Broeder.', sources: ['R6'], notes: 'Vernoemd naar haar in 1903 overleden zusje.' },
 
-  // Halfbroer & halfzus van Eliazar (2e huwelijk Jetje Alter x Machiel Mok)
-  sophie_mok: {
-    id: 'sophie_mok', gen: 'III', name: 'Sophie Mok', initials: 'SM', branch: 'mok', isSibling: true, isHalf: true,
-    birth: '28-05-1911, Delft', death: '31-01-1944, Auschwitz (via [F2])',
-    occupation: 'onbekend (werkzaam/verbleef bij Isr. Ziekenhuis Amsterdam)', religion: 'N.I.',
-    addresses: ['Rotterdam [R4]', 'Amsterdam, Keizersgracht 110 Isr. ziekenhuis (1930–1936) [R4]', 'Amsterdam, Prinsengracht 649-1 [F2]'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboorte, ouders (Machiel Mok & Jetje Alter) en Amsterdamse periode primair bevestigd door [R4]. Overlijden in Auschwitz en overleving van haar man & zoon Arthur Bessem (1934) uit [F2].',
-    sources: ['R4', 'F2'],
-    notes: 'Halfzus van Eliazar de Groot (dochter uit Jetjes 2e huwelijk met Machiel Mok). Haar echtgenoot en zoon Arthur Bessem (geb. 1934) overleefden WOII [F2].'
-  },
-  marcus_mok: {
-    id: 'marcus_mok', gen: 'III', name: 'Marcus Mok', initials: 'MM', branch: 'mok', isSibling: true, isHalf: true,
-    birth: '10-09-1912, Delft', death: '10-05-1945, Midden-Europa (via [F2])',
-    occupation: 'onbekend', religion: 'N.I.',
-    addresses: ['Rotterdam [R4]', 'Manchester, Engeland (19-09-1933 tot 30-12-1937) [R4]', 'Rotterdam, Nieuwe Binnenweg 153a [F2]'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboorte, ouders en 4-jarig verblijf in Manchester primair bevestigd door [R4]. Overlijden via [F2].',
-    sources: ['R4', 'F2'],
-    notes: 'Halfbroer van Eliazar de Groot (zoon uit Jetjes 2e huwelijk met Machiel Mok). Zijn verblijf in Manchester (1933–1937) wijst mogelijk op een connectie met confectiebedrijf Kattenburg.'
-  },
+  sophie_mok: { id: 'sophie_mok', gen: 'III', name: 'Sophie Mok', initials: 'SM', branch: 'mok', isSibling: true, isHalf: true, birth: '28-05-1911, Delft', death: '31-01-1944, Auschwitz (via [F2])', occupation: 'onbekend', religion: 'N.I.', addresses: ['Rotterdam [R4]', 'Amsterdam, Keizersgracht 110 Isr. ziekenhuis (1930–1936) [R4]', 'Amsterdam, Prinsengracht 649-1 [F2]'], status: 'confirmed', reliabilityNote: 'Geboorte en ouders (Machiel Mok & Jetje Alter) primair bevestigd door [R4]; overlijden en overleving zoon Arthur Bessem (1934) via [F2].', sources: ['R4', 'F2'], notes: 'Halfzus van Eliazar (2e huwelijk Jetje Alter).' },
+  marcus_mok: { id: 'marcus_mok', gen: 'III', name: 'Marcus Mok', initials: 'MM', branch: 'mok', isSibling: true, isHalf: true, birth: '10-09-1912, Delft', death: '10-05-1945, Midden-Europa (via [F2])', occupation: 'onbekend', religion: 'N.I.', addresses: ['Rotterdam [R4]', 'Manchester, Engeland (19-09-1933 tot 30-12-1937) [R4]', 'Rotterdam, Nieuwe Binnenweg 153a [F2]'], status: 'confirmed', reliabilityNote: 'Geboorte, ouders en verblijf in Manchester primair bevestigd door [R4]; overlijden via [F2].', sources: ['R4', 'F2'], notes: 'Halfbroer van Eliazar (2e huwelijk Jetje Alter).' },
+  duifje_dg: { id: 'duifje_dg', gen: 'III', name: 'Duifje de Groot', initials: 'DG', branch: 'dg', isSibling: true, birth: '05-01-1896, Delft', death: '10-09-1943, Auschwitz (via [F2])', occupation: 'Kinderjuffrouw [R4]', religion: 'N.I.', addresses: ['Amsterdam (o.a. Sarphatipark 53) [R4]', 'Amsterdam, Zomerdijkstraat 24 hs [F2]'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R4]; overlijden via [F2].', sources: ['R4', 'F2'], notes: 'Oudste zus van Eliazar.' },
+  sara_dg: { id: 'sara_dg', gen: 'III', name: 'Sara de Groot (gehuwd Turksma)', initials: 'SG', branch: 'dg', isSibling: true, birth: '28-11-1898, Delft', death: '06-10-1944, Auschwitz (via [F2])', occupation: 'onbekend', religion: 'N.I.', addresses: ['Rotterdam [R4]', 'Amsterdam, Keizersgracht Isr. ziekenhuis (1922) [R4]', 'Amsterdam, Roerstraat 36-I [F2]'], status: 'confirmed', reliabilityNote: 'Echte naam primair bevestigd door [R4] (corrigeert "Sara Abraham" op [F2]).', sources: ['R4', 'F2'], notes: 'Zus van Eliazar.' },
+  emanuel_dg: { id: 'emanuel_dg', gen: 'III', name: 'Emanuel de Groot', initials: 'EG', branch: 'dg', isSibling: true, birth: '09-05-1900, Delft', death: '17-02-1917, Rotterdam (16 jr)', occupation: '—', religion: 'N.I.', addresses: ['Rotterdam [R4]'], status: 'confirmed', reliabilityNote: 'Geboorte en vroeg overlijden primair bevestigd door [R4].', sources: ['R4'], notes: 'Broer van Eliazar; ontbrak op [F2].' },
+  izaak_dg: { id: 'izaak_dg', gen: 'III', name: 'Izaak de Groot', initials: 'IG', branch: 'dg', isSibling: true, birth: '15-06-1902, Delft', death: 'onbekend (sec.: 1944 via Kazerne Dossin)', occupation: 'onbekend', religion: 'N.I.', addresses: ['Rotterdam (eigen GK 26-04-1926) [R4]', 'Antwerpen (sec.)'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R4]; ontbrak op [F2].', sources: ['R4'], notes: 'Broer van Eliazar.' },
+  samuel_dg: { id: 'samuel_dg', gen: 'III', name: 'Samuel de Groot', initials: 'SG', branch: 'dg', isSibling: true, birth: '14-08-1903, Delft', death: '31-03-1944, Auschwitz / Polen (via [F2])', occupation: 'onbekend', religion: 'N.I.', addresses: ['Haarlem (tot 25-04-1913) [R4]', 'Rotterdam [R4]', 'Amsterdam, Jekerstraat 81-II [F2]'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R4]; overlijden via [F2].', sources: ['R4', 'F2'], notes: 'Broer van Eliazar.' },
+  anna_dg: { id: 'anna_dg', gen: 'III', name: 'Anna de Groot (gehuwd van Wittene)', initials: 'AG', branch: 'dg', isSibling: true, birth: '19-01-1905, Delft', death: '10-09-1943, Auschwitz (via [F2])', occupation: 'onbekend', religion: 'N.I.', addresses: ['Rotterdam [R4]', 'Almelo, Tijhofslaan 69 (1940) [F2]'], status: 'confirmed', reliabilityNote: 'Geboorte en huwelijk (10-05-1933) primair bevestigd door [R4]; overlijden via [F2].', sources: ['R4', 'F2'], notes: 'Jongste zus van Eliazar.' },
 
-  // Broers & zussen van Eliazar de Groot (1e huwelijk Abraham de Groot x Jetje Alter)
-  duifje_dg: {
-    id: 'duifje_dg', gen: 'III', name: 'Duifje de Groot', initials: 'DG', branch: 'dg', isSibling: true,
-    birth: '05-01-1896, Delft', death: '10-09-1943, Auschwitz (via [F2])',
-    occupation: 'Kinderjuffrouw [R4] (later verpleegster, sec.)', religion: 'N.I.',
-    addresses: ['Amsterdam (tot 1913 & 1920–1933, o.a. Sarphatipark 53) [R4]', 'Rotterdam [R4]', 'Amsterdam, Zomerdijkstraat 24 hs [F2]'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboorte, beroep en verhuizingen primair bevestigd door [R4]. Overlijden op dezelfde dag als zus Anna via [F2].',
-    sources: ['R4', 'F2'], notes: 'Oudste zus van Eliazar.'
-  },
-  sara_dg: {
-    id: 'sara_dg', gen: 'III', name: 'Sara de Groot (gehuwd Turksma)', initials: 'SG', branch: 'dg', isSibling: true,
-    birth: '28-11-1898, Delft', death: '06-10-1944, Auschwitz (via [F2])',
-    occupation: 'onbekend (vertrok naar Isr. ziekenhuis Amsterdam)', religion: 'N.I.',
-    addresses: ['Rotterdam [R4]', 'Amsterdam, Keizersgracht Isr. ziekenhuis (07-12-1922) [R4]', 'Amsterdam, Roerstraat 36-I [F2]'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboorte en echte naam primair bevestigd door [R4]. Correctie: op [F2] staat foutief "Sara Abraham". Overlijden via [F2].',
-    sources: ['R4', 'F2'], notes: 'Zus van Eliazar.'
-  },
-  emanuel_dg: {
-    id: 'emanuel_dg', gen: 'III', name: 'Emanuel de Groot', initials: 'EG', branch: 'dg', isSibling: true,
-    birth: '09-05-1900, Delft', death: '17-02-1917, Rotterdam (16 jaar)',
-    occupation: '—', religion: 'N.I.',
-    addresses: ['Rotterdam [R4]'], status: 'confirmed',
-    reliabilityNote: 'Geboorte en vroeg overlijden op 16-jarige leeftijd primair bevestigd door [R4]. Ontbrak op [F2].',
-    sources: ['R4'], notes: 'Broer van Eliazar; overleed 23 jaar vóór de oorlog.'
-  },
-  izaak_dg: {
-    id: 'izaak_dg', gen: 'III', name: 'Izaak de Groot', initials: 'IG', branch: 'dg', isSibling: true,
-    birth: '15-06-1902, Delft', death: 'onbekend (sec.: 1944, gedeporteerd via Kazerne Dossin)',
-    occupation: 'onbekend (sec.: havenarbeider Antwerpen)', religion: 'N.I.',
-    addresses: ['Rotterdam (eigen GK 26-04-1926) [R4]', 'Antwerpen (sec.)'], status: 'confirmed',
-    reliabilityNote: 'Geboorte en vertrek naar eigen gezinskaart primair bevestigd door [R4]. Ontbrak op [F2]; Belgische deportatie uit secundair onderzoek.',
-    sources: ['R4'], notes: 'Broer van Eliazar.'
-  },
-  samuel_dg: {
-    id: 'samuel_dg', gen: 'III', name: 'Samuel de Groot', initials: 'SG', branch: 'dg', isSibling: true,
-    birth: '14-08-1903, Delft', death: '31-03-1944, Auschwitz / Polen (via [F2])',
-    occupation: 'onbekend', religion: 'N.I.',
-    addresses: ['Haarlem (tot 25-04-1913) [R4]', 'Rotterdam [R4]', 'Amsterdam, Jekerstraat 81-II [F2]'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboorte en inschrijving vanuit Haarlem primair bevestigd door [R4]. Overlijden via [F2].',
-    sources: ['R4', 'F2'], notes: 'Broer van Eliazar.'
-  },
-  anna_dg: {
-    id: 'anna_dg', gen: 'III', name: 'Anna de Groot (gehuwd van Wittene)', initials: 'AG', branch: 'dg', isSibling: true,
-    birth: '19-01-1905, Delft', death: '10-09-1943, Auschwitz (via [F2])',
-    occupation: 'onbekend', religion: 'N.I.',
-    addresses: ['Rotterdam [R4]', 'Almelo, Tijhofslaan 69 (1940) [F2]'], status: 'confirmed',
-    reliabilityNote: 'Geboorte en huwelijk op 10-05-1933 met Levi van Wittene primair bevestigd door [R4]. Overlijden via [F2].',
-    sources: ['R4', 'F2'], notes: 'Jongste zus van Eliazar; omgekomen op dezelfde dag als zus Duifje.'
-  },
-
-  // Hoofdkoppel De Groot - Alter
   eliazar_dg: {
     id: 'eliazar_dg', gen: 'III', name: 'Eliazar de Groot', initials: 'EG', branch: 'dg',
-    birth: '25-01-1897, Delft', death: 'onbekend (leefde nog in jan. 1946 [A2b])',
-    occupation: 'Kleermaker [R1, R2, R4]; later coupeur [A2]',
-    religion: 'Nederlands-Israëlitisch (N.I.)',
-    addresses: ['Utrecht (tot 11-04-1916) [R2, R4]', 'Rotterdam: Beukelsdijk 43 (1924) → 55b (1928) → 112a (1934) → Burg. Meineszlaan 20b (1937) [R2]', 'Haarlem, Muiderslotweg 140 (aug. 1942) [A2]', 'Kamp Westerbork, Barak 66 (okt. 1942) [A2, A3]', 'Heemstede, Zandvoorterallee 24/26 (aug.–sep. 1945) [A1, A2]', 'Haarlem, Grote Houtstraat 36 (11-01-1946) [A2b]'],
-    status: 'confirmed',
-    reliabilityNote: 'Alle levensfeiten t/m januari 1946 viervoudig primair bevestigd door [R1] (met handtekening "E de Groot"), [R2], [R4], [A2], [A2b] en [A3]. Overlijdensdatum onbekend (CBG-persoonskaart opvragen).',
+    birth: '25-01-1897, Delft', death: 'onbekend (leefde nog op 11-01-1946 [A2b])',
+    occupation: 'Kleermaker [R1, R2, R4]; later coupeur [A2]', religion: 'N.I.',
+    addresses: ['Utrecht (tot 11-04-1916) [R2, R4]', 'Rotterdam: Beukelsdijk 43/55b/112a → Burg. Meineszlaan 20b (1937) [R2]', 'Haarlem, Muiderslotweg 140 (1942) [A2]', 'Kamp Westerbork, Barak 66 (okt. 1942) [A2, A3]', 'Heemstede, Zandvoorterallee 24/26 (1945) [A1, A2]', 'Haarlem, Grote Houtstraat 36 (11-01-1946) [A2b]'], status: 'confirmed',
+    reliabilityNote: 'Viervoudig primair bevestigd door [R1, R2, R4, A2, A2b, A3]. Overlijdensdatum onbekend.',
     sources: ['R1', 'R2', 'R4', 'A2', 'A2b', 'A3', 'F1', 'F2'],
-    notes: 'Trouwde op 22-10-1924 met zijn volle nicht Sara Alter. Op 05-10-1942 overgebracht naar Kamp Westerbork, stuurde vanuit Barak 66 een navraag over Henriette & Nico [A3] en ontvluchtte nog in oktober 1942 ("ontvlucht uit Wbk in Oct. 42 — Waarsch. ondergedoken!"). Overleefde WOII.'
+    notes: 'Trouwde op 22-10-1924 met zijn volle nicht Sara Alter. Ontvluchtte in oktober 1942 uit Kamp Westerbork en overleefde WOII.'
   },
   sara_alt: {
     id: 'sara_alt', gen: 'III', name: 'Sara Alter', initials: 'SA', branch: 'alt',
-    birth: '14-05-1902, Den Haag', death: '19-03-1971, onbekend (via [F2])',
-    occupation: 'Zonder beroep', religion: 'Nederlands-Israëlitisch (N.I.)',
-    addresses: ['Den Haag (tot 10-04-1905) [R5]', 'Rotterdam: ouderlijk gezin [R5] → Beukelsdijk 43/55b/112a → Burg. Meineszlaan 20b (1937) [R2]', 'Haarlem, Muiderslotweg 140 (1942) [A4]', 'Heemstede, Zandvoorterallee 26 (18-09-1945) [A4]'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboorte, ouders, huwelijk (22-10-1924), kinderen en overleving WOII primair bevestigd door [R1] (met handtekening "S. Alter"), [R2], [R5] en [A4]. Overlijdensdatum 19-03-1971 uit [F2] (nog te verifiëren met overlijdensadvertentie / CBG).',
-    sources: ['R1', 'R2', 'R5', 'A4', 'F1', 'F2'],
-    notes: 'Enige overlevende van het ouderlijk gezin Noach & Sophia Alter. Overleefde WOII samen met Eliazar, Henriette en Nico.'
+    birth: '14-05-1902, Den Haag', death: '19-03-1971, onbekend (via [F2])', occupation: 'Zonder beroep', religion: 'N.I.',
+    addresses: ['Den Haag (tot 10-04-1905) [R5]', 'Rotterdam: Beukelsdijk → Burg. Meineszlaan 20b [R2]', 'Haarlem, Muiderslotweg 140 (1942) [A4]', 'Heemstede, Zandvoorterallee 26 (18-09-1945) [A4]'], status: 'confirmed',
+    reliabilityNote: 'Geboorte, huwelijk, kinderen en overleving WOII primair bevestigd door [R1, R2, R5, A4]. Overlijdensdatum 19-03-1971 uit [F2].',
+    sources: ['R1', 'R2', 'R5', 'A4', 'F1', 'F2'], notes: 'Enige overlevende van haar ouderlijk gezin Noach & Sophia Alter.'
   },
-  rebecca_alt: {
-    id: 'rebecca_alt', gen: 'III', name: 'Rebecca Alter (gehuwd Spetter)', initials: 'RA', branch: 'alt', isSibling: true,
-    birth: '17-08-1908, Rotterdam', death: '07-05-1943, Sobibor (via [F2])',
-    occupation: 'onbekend', religion: 'N.I.',
-    addresses: ['Rotterdam, Burg. Meineszlaan 27a [F2]'], status: 'confirmed',
-    reliabilityNote: 'Geboorte, ouders en huwelijk op 20-05-1931 met David Spetter primair bevestigd door [R5]. Overlijden (met echtgenoot David Spetter en dochtertje Elizabeth Spetter, 1932–1943) via [F2].',
-    sources: ['R5', 'F2'], notes: 'Zus van Sara Alter. Haar 11-jarige dochter Elizabeth Spetter deelt haar voornaam met tante Elizabeth van den Kerkhoff.'
-  },
-  eduard_alt: {
-    id: 'eduard_alt', gen: 'III', name: 'Eduard Alter', initials: 'EA', branch: 'alt', isSibling: true,
-    birth: '15-06-1913, Rotterdam', death: '01-11-1942, Auschwitz (via [F2])',
-    occupation: 'onbekend', religion: 'N.I.',
-    addresses: ['Rotterdam, Burg. Meineszlaan 27a [R5, F2]'], status: 'confirmed',
-    reliabilityNote: 'Geboorte en ouders primair bevestigd door [R5]. Overlijden in Auschwitz via [F2].',
-    sources: ['R5', 'F2'], notes: 'Jongere broer van Sara Alter.'
-  },
+  rebecca_alt: { id: 'rebecca_alt', gen: 'III', name: 'Rebecca Alter (gehuwd Spetter)', initials: 'RA', branch: 'alt', isSibling: true, birth: '17-08-1908, Rotterdam', death: '07-05-1943, Sobibor (via [F2])', occupation: 'onbekend', religion: 'N.I.', addresses: ['Rotterdam, Burg. Meineszlaan 27a [F2]'], status: 'confirmed', reliabilityNote: 'Geboorte en huwelijk (20-05-1931 David Spetter) primair bevestigd door [R5]; overlijden met gezin via [F2].', sources: ['R5', 'F2'], notes: 'Zus van Sara Alter; moeder van Elizabeth Spetter (1932–1943).' },
+  eduard_alt: { id: 'eduard_alt', gen: 'III', name: 'Eduard Alter', initials: 'EA', branch: 'alt', isSibling: true, birth: '15-06-1913, Rotterdam', death: '01-11-1942, Auschwitz (via [F2])', occupation: 'onbekend', religion: 'N.I.', addresses: ['Rotterdam, Burg. Meineszlaan 27a [R5, F2]'], status: 'confirmed', reliabilityNote: 'Primair bevestigd door [R5]; overlijden via [F2].', sources: ['R5', 'F2'], notes: 'Broer van Sara Alter.' },
 
-  // GENERATIE IV
+  // GEN IV
   johan_vdk: {
     id: 'johan_vdk', gen: 'IV', name: 'Johan van den Kerkhoff', initials: 'JK', branch: 'vdk',
-    birth: 'onbekend (tussen 1925 en 1942)', death: 'onbekend',
-    occupation: 'onbekend', religion: 'onbekend',
-    addresses: ['Zwolle (jeugd, sec.)', 'Heemstede / Aerdenhout (mondeling)'],
-    status: 'uncertain',
-    reliabilityNote: 'Naam, ouders (Jacobus van den Kerkhoff & Breggitha Engelina Stam), huwelijk met Henriette de Groot en vaderschap over Robert Elia & Elizabeth gebaseerd op mondelinge familieopgave [M1]. Exacte geboorte-, huwelijks- en eventuele overlijdensdatum zijn onbekend — op te vragen via CBG.',
-    sources: ['M1'],
-    notes: 'Grootvader van Charlotte en Reinout. Huwelijk met Henriette de Groot vond plaats ná 18 september 1945 (toen zij nog als ongehuwd geregistreerd stond op [A1]).'
+    birth: 'onbekend (tussen 1925 en 1942)', death: 'onbekend', occupation: 'onbekend', religion: 'onbekend',
+    addresses: ['Zwolle (jeugd, sec.)', 'Heemstede / Aerdenhout (mondeling)'], status: 'uncertain',
+    reliabilityNote: 'Naam, ouders (Jacobus & Breggitha) en huwelijk met Henriette de Groot via mondelinge opgave [M1]. Data opvragen via CBG.',
+    sources: ['M1'], notes: 'Trouwde ná 18 september 1945 met Henriette de Groot (op die datum was zij nog ongehuwd op [A1]).'
   },
   henriette_dg: {
     id: 'henriette_dg', gen: 'IV', name: 'Henriette de Groot', initials: 'HG', branch: 'dg',
-    birth: '26-03-1926, Rotterdam', death: 'onbekend',
-    occupation: 'Zonder beroep (1942–1945 [A1])', religion: 'Nederlands-Israëlitisch (N.I.) [R2]',
-    addresses: ['Rotterdam: Beukelsdijk 43/55b/112a → Burg. Meineszlaan 20b [R2]', 'Haarlem, Muiderslotweg 140 (1942) [A1]', 'Heemstede, Zandvoorterallee 26 (18-09-1945) [A1]'],
-    status: 'confirmed',
-    reliabilityNote: 'Geboorte, ouders, religie, adressen en overleving WOII primair bevestigd door [R2], [A1], [A2] en [A3]. Huwelijk met Johan van den Kerkhoff en moederschap over Robert Elia & Elizabeth via familieopgave [M1] (trouw- en overlijdensdatum onbekend; opvragen via CBG).',
-    sources: ['R2', 'A1', 'A2', 'A3', 'M1'],
-    notes: 'Was op 18-09-1945 nog ongehuwd ("ongeh.") [A1]. Haar Rotterdamse geboorteakte (1926) wordt op 1 januari 2027 openbaar.'
+    birth: '26-03-1926, Rotterdam', death: 'onbekend', occupation: 'Zonder beroep (1942–1945 [A1])', religion: 'N.I. [R2]',
+    addresses: ['Rotterdam: Beukelsdijk → Burg. Meineszlaan 20b [R2]', 'Haarlem, Muiderslotweg 140 (1942) [A1]', 'Heemstede, Zandvoorterallee 26 (18-09-1945) [A1]'], status: 'confirmed',
+    reliabilityNote: 'Geboorte, ouders en overleving WOII primair bevestigd door [R2, A1, A2, A3]. Huwelijk met Johan en kinderen via [M1].',
+    sources: ['R2', 'A1', 'A2', 'A3', 'M1'], notes: 'Haar Rotterdamse geboorteakte (1926) wordt op 1 januari 2027 openbaar.'
   },
   nico_dg: {
     id: 'nico_dg', gen: 'IV', name: 'Nico de Groot', initials: 'NG', branch: 'dg',
-    birth: '21-12-1933, Rotterdam', death: 'onbekend',
-    occupation: 'onbekend', religion: 'Nederlands-Israëlitisch (N.I.) [R2]',
-    addresses: ['Rotterdam: Beukelsdijk 55b/112a → Burg. Meineszlaan 20b [R2]', 'Haarlem, Muiderslotweg 140 (1942) [A2]', 'Ondergedoken tijdens WOII: exacte plek onbewezen'],
-    status: 'confirmed',
-    reliabilityNote: 'Officiële voornaam ("Nico", voluit geschreven), geboorte, ouders en religie primair bevestigd door [R2], [A2] en [A3]. Onderduik op een Waddeneiland is mondelinge overlevering [M1] (onbewezen); ChatGPT\'s Kampereiland-claim is onbewezen en uitgesloten. Latere levensloop en eventuele overlijdensdatum onbekend.',
-    sources: ['R2', 'A2', 'A3', 'M1'],
-    notes: 'Jongere broer van Henriette. Kreeg als 8-jarige geen eigen Arolsen-kaart, maar staat op Eliazars kaart [A2] en op de achterkant van Henriettes kaart [A3].'
+    birth: '21-12-1933, Rotterdam', death: 'onbekend', occupation: 'onbekend', religion: 'N.I. [R2]',
+    addresses: ['Rotterdam: Beukelsdijk → Burg. Meineszlaan 20b [R2]', 'Haarlem, Muiderslotweg 140 (1942) [A2]', 'Onderduikadres WOII: onbewezen (mondeling: Waddeneiland)'], status: 'confirmed',
+    reliabilityNote: 'Officiële voornaam ("Nico"), geboorte en ouders primair bevestigd door [R2, A2, A3]. Huwelijk met Mariska, drie zonen en onderduik op Waddeneiland via mondelinge opgave [M1].',
+    sources: ['R2', 'A2', 'A3', 'M1'], notes: 'Jongere broer van Henriette. ChatGPT\'s Kampereiland-claim is onbewezen.'
+  },
+  mariska_dg: {
+    id: 'mariska_dg', gen: 'IV', name: 'Mariska [achternaam onbekend]', initials: 'M?', branch: 'other',
+    birth: 'onbekend', death: 'onbekend', occupation: 'Vroedvrouw / verloskundige (mondeling [M1])', religion: 'onbekend',
+    addresses: ['onbekend'], status: 'uncertain',
+    reliabilityNote: 'Voornaam, beroep, huwelijk met Nico de Groot en moederschap over Erik, Edwin en Ernst uitsluitend gebaseerd op mondelinge familieopgave [M1]. Meisjesnaam en data onbekend.',
+    sources: ['M1'], notes: 'Echtgenote van oudoom Nico de Groot.'
   },
 
-  // GENERATIE V
+  // GEN V
   elizabeth_vdk: {
     id: 'elizabeth_vdk', gen: 'V', name: 'Elizabeth van den Kerkhoff', initials: 'EK', branch: 'vdk',
-    birth: 'onbekend', death: 'onbekend (in leven volgens context [M1])',
-    occupation: 'onbekend', religion: 'onbekend',
-    addresses: ['Heemstede / Aerdenhout (jeugd, mondeling)'],
-    status: 'uncertain',
-    reliabilityNote: 'Naam en familiepositie (zus van Robert Elia, tante van Charlotte) uitsluitend gebaseerd op mondelinge opgave [M1]. Leverde de familieoverzichten [F1, F2]. Geen geüploade burgerlijke akte.',
-    sources: ['M1', 'F1', 'F2'],
-    notes: 'Tante van Charlotte en Reinout.'
+    birth: 'onbekend', death: 'onbekend', occupation: 'onbekend', religion: 'onbekend',
+    addresses: ['Heemstede / Aerdenhout (jeugd, mondeling)'], status: 'uncertain',
+    reliabilityNote: 'Naam en familierelatie via [M1]; leverde familieoverzichten [F1, F2]. Geen burgerlijke akte geüpload.',
+    sources: ['M1', 'F1', 'F2'], notes: 'Tante van Charlotte en Reinout.'
   },
   robert_vdk: {
     id: 'robert_vdk', gen: 'V', name: 'Robert Elia van den Kerkhoff', initials: 'RK', branch: 'vdk',
-    birth: 'onbekend', death: 'onbekend',
-    occupation: 'onbekend', religion: 'onbekend',
-    addresses: ['Heemstede / Aerdenhout (jeugd, mondeling)'],
-    status: 'uncertain',
-    reliabilityNote: 'Naam, ouders (Johan van den Kerkhoff & Henriette de Groot), huwelijk met Suzanne Wilhelmina Korevaar en vaderschap over Reinout & Charlotte uitsluitend gebaseerd op mondelinge opgave [M1]. Data onbekend.',
-    sources: ['M1'],
-    notes: 'Zijn tweede voornaam "Elia" weerspiegelt de naam Eliazar (overgrootvader Eliazar de Groot en betovergrootvader Eliazar Alter).'
+    birth: 'onbekend', death: 'onbekend', occupation: 'onbekend', religion: 'onbekend',
+    addresses: ['Heemstede / Aerdenhout (jeugd, mondeling)'], status: 'uncertain',
+    reliabilityNote: 'Naam, ouders, huwelijk met Suzanne Wilhelmina Korevaar en kinderen via mondelinge opgave [M1]. Data onbekend.',
+    sources: ['M1'], notes: 'Tweede voornaam "Elia" weerspiegelt de familienaam Eliazar.'
   },
   suzanne_kor: {
     id: 'suzanne_kor', gen: 'V', name: 'Suzanne Wilhelmina Korevaar', initials: 'SK', branch: 'other',
-    birth: 'onbekend', death: 'onbekend',
-    occupation: 'onbekend', religion: 'onbekend',
-    addresses: ['onbekend'],
-    status: 'uncertain',
-    reliabilityNote: 'Naam, huwelijk met Robert Elia van den Kerkhoff en moederschap over Reinout & Charlotte uitsluitend gebaseerd op mondelinge opgave [M1]. Data en ouders (tak Korevaar) nog niet onderzocht.',
-    sources: ['M1'],
-    notes: 'Moeder van Reinout en Charlotte. De familietak Korevaar is een logisch volgend onderzoeksspoor.'
+    birth: 'onbekend', death: 'onbekend', occupation: 'onbekend', religion: 'onbekend',
+    addresses: ['onbekend'], status: 'uncertain',
+    reliabilityNote: 'Naam, huwelijk en moederschap via mondelinge opgave [M1]. Data en ouders (tak Korevaar) nog onbekend.',
+    sources: ['M1'], notes: 'Moeder van Reinout en Charlotte.'
+  },
+  erik_dg: {
+    id: 'erik_dg', gen: 'V', name: 'Erik de Groot', initials: 'EG', branch: 'dg',
+    birth: 'onbekend', death: 'onbekend', occupation: 'onbekend', religion: 'onbekend',
+    addresses: ['onbekend'], status: 'uncertain',
+    reliabilityNote: 'Naam en ouders (Nico de Groot & Mariska) uitsluitend op basis van mondelinge opgave [M1]. Data onbekend.',
+    sources: ['M1'], notes: 'Neef van Robert Elia en Elizabeth van den Kerkhoff.'
+  },
+  edwin_dg: {
+    id: 'edwin_dg', gen: 'V', name: 'Edwin de Groot', initials: 'EG', branch: 'dg',
+    birth: 'onbekend', death: 'onbekend', occupation: 'Textielhandelaar (mondeling [M1])', religion: 'onbekend',
+    addresses: ['Castricum (mondeling [M1])'], status: 'uncertain',
+    reliabilityNote: 'Naam, beroep, woonplaats Castricum en ouders (Nico de Groot & Mariska) op basis van mondelinge opgave [M1]. Data onbekend.',
+    sources: ['M1'], notes: 'Zet de familietraditie in textiel/confectie voort (opa Eliazar coupeur, overgrootvader Noach confectie).'
+  },
+  ernst_dg: {
+    id: 'ernst_dg', gen: 'V', name: 'Ernst de Groot', initials: 'EG', branch: 'dg',
+    birth: 'onbekend', death: 'onbekend', occupation: 'onbekend', religion: 'onbekend',
+    addresses: ['onbekend'], status: 'uncertain',
+    reliabilityNote: 'Naam en ouders (Nico de Groot & Mariska) uitsluitend op basis van mondelinge opgave [M1]. Data onbekend.',
+    sources: ['M1'], notes: 'Neef van Robert Elia en Elizabeth van den Kerkhoff.'
   },
 
-  // GENERATIE VI
+  // GEN VI
   reinout_vdk: {
     id: 'reinout_vdk', gen: 'VI', name: 'Reinout van den Kerkhoff', initials: 'RK', branch: 'vdk',
-    birth: 'onbekend', death: '—',
-    occupation: 'onbekend', religion: 'onbekend',
-    addresses: ['onbekend'],
-    status: 'uncertain',
-    reliabilityNote: 'Naam en ouders (Robert Elia van den Kerkhoff & Suzanne Wilhelmina Korevaar) op basis van opgave gebruiker [M1]. Geen akte geüpload (privacywetgeving levende personen).',
-    sources: ['M1'],
-    notes: 'Broer van Charlotte.'
+    birth: 'onbekend', death: '—', occupation: 'onbekend', religion: 'onbekend', addresses: ['onbekend'], status: 'uncertain',
+    reliabilityNote: 'Naam en ouders via eigen familieopgave [M1].', sources: ['M1'], notes: 'Broer van Charlotte.'
   },
   charlotte_vdk: {
     id: 'charlotte_vdk', gen: 'VI', name: 'Charlotte van den Kerkhoff', initials: 'CK', branch: 'vdk',
-    birth: 'onbekend (niet in akten)', death: '—',
-    occupation: 'Samensteller onderzoek', religion: 'onbekend',
-    addresses: ['onbekend (niet in archiefdossier)'],
-    status: 'uncertain',
-    reliabilityNote: 'Naam en ouders op basis van eigen opgave [M1]. Geen geboorteakte in dit archiefdossier (levend persoon).',
-    sources: ['M1'],
-    notes: 'Directe nakomeling van beide onderzochte hoofdlijnen (Van den Kerkhoff–Lobensteijn en De Groot–Alter).'
+    birth: 'onbekend (niet in akten)', death: '—', occupation: 'Samensteller onderzoek', religion: 'onbekend', addresses: ['onbekend'], status: 'uncertain',
+    reliabilityNote: 'Naam en ouders via eigen opgave [M1].', sources: ['M1'], notes: 'Directe nakomeling van beide onderzochte hoofdlijnen.'
   }
 };
 
-/* =========================================================
-   DATA: ARCHIEFMATERIAAL (gegroepeerd per familietak)
-   ========================================================= */
 const ARCHIVES = [
-  // Groep 1: De Groot – Alter – Mok (Arolsen)
   {
     id: 'A1', group: 'Tak De Groot – Alter (Arolsen Archives / WOII)', branch: 'dg',
     title: 'Joodse Raad-kaart Henriette de Groot (voorkant)',
-    file: 'AED3BA67-1D6E-40B2-B767-B55A0D57B1EC.png',
     date: '23 augustus 1942; bijgewerkt 18 september 1945',
-    what: 'Wartime registratie- en naoorlogse opsporingskaart (nr. 06901, Joodse Raad Cartotheek / Arolsen Archives).',
-    proves: 'Bevestigt geboorte (26-03-1926, Rotterdam), ongehuwde staat in september 1945 ("ongeh."), overleving WOII, koppeling aan Eliazar de Groot (25-01-1897) en adressen Muiderslotweg 140 (Haarlem) → Zandvoorterallee 26 (Heemstede).',
-    people: ['henriette_dg', 'eliazar_dg']
+    what: 'Registratie- en naoorlogse opsporingskaart (nr. 06901, Arolsen Archives).',
+    proves: 'Bevestigt geboorte (26-03-1926, Rotterdam), ongehuwde staat in sep. 1945, overleving WOII, koppeling aan Eliazar (25-01-1897) en adressen Muiderslotweg 140 → Zandvoorterallee 26, Heemstede.',
+    people: ['henriette_dg', 'eliazar_dg'],
+    files: [{ filename: 'AED3BA67-1D6E-40B2-B767-B55A0D57B1EC.png', label: 'Kaart Henriette (voorkant)' }]
   },
   {
     id: 'A2', group: 'Tak De Groot – Alter (Arolsen Archives / WOII)', branch: 'dg',
     title: 'Joodse Raad-kaart Eliazar de Groot (voorkant)',
-    file: '5641B678-0987-4FAF-A85E-39C9343106C1.png',
-    date: '23 augustus 1942; aantekeningen okt. 1942 & aug.–sep. 1945',
+    date: '23 augustus 1942; aantekeningen okt. 1942 & 1945',
     what: 'Registratiekaart Joodse Raad Cartotheek (nr. 4822, Arolsen Archives).',
-    proves: 'Bevestigt geboorte (25-01-1897, Delft), beroep coupeur, volledige gezinsleden (Sara Alter 14-05-1902, Henriette 26-03-1926, Nico 21-12-1933), overbrenging Westerbork ("Tr 5-10-42") en ontsnapping ("ontvlucht uit Wbk in Oct. 42 — Waarsch. ondergedoken! Niet meer te Wbk."). Noemt in rood potlood hypothetisch Zandvoorterallee 24, Heemstede.',
-    people: ['eliazar_dg', 'sara_alt', 'henriette_dg', 'nico_dg']
+    proves: 'Bevestigt geboorte (25-01-1897, Delft), beroep coupeur, volledige gezin (Sara, Henriette, Nico), transport Westerbork ("Tr 5-10-42") en ontsnapping ("ontvlucht uit Wbk in Oct. 42 — Waarsch. ondergedoken!").',
+    people: ['eliazar_dg', 'sara_alt', 'henriette_dg', 'nico_dg'],
+    files: [{ filename: '5641B678-0987-4FAF-A85E-39C9343106C1.png', label: 'Kaart Eliazar (voorkant)' }]
   },
   {
     id: 'A2b', group: 'Tak De Groot – Alter (Arolsen Archives / WOII)', branch: 'dg',
     title: 'Joodse Raad-kaart Eliazar de Groot (achterkant)',
-    file: '3D91917D-08E5-494D-B6BA-F0793762E200.png',
     date: '1945 – 11 januari 1946',
     what: 'Achterzijde van kaart nr. 4822 (Arolsen Archives).',
-    proves: 'Bevestigt naoorlogse opsporingsaanvraag ("formulier Weteringschans") en bewijst dat Eliazar op 11-01-1946 in leven was en ingeschreven stond op Grote Houtstraat 36, Haarlem.',
-    people: ['eliazar_dg']
+    proves: 'Bevestigt naoorlogse opsporingsaanvraag (Weteringschans) en bewijst dat Eliazar op 11-01-1946 woonde op Grote Houtstraat 36, Haarlem.',
+    people: ['eliazar_dg'],
+    files: [{ filename: '3D91917D-08E5-494D-B6BA-F0793762E200.png', label: 'Kaart Eliazar (achterkant)' }]
   },
   {
     id: 'A3', group: 'Tak De Groot – Alter (Arolsen Archives / WOII)', branch: 'dg',
     title: 'Joodse Raad-kaart Henriette de Groot (achterkant — Barak 66)',
-    file: 'F46049DA-725E-4F3C-B07D-EA38B3086D89.png',
     date: '17 of 19 oktober 1942',
     what: 'Achterzijde van kaart nr. 06901 (K 219, Arolsen Archives).',
-    proves: 'Bewijst dat Eliazar de Groot vanuit Barak 66 in Kamp Westerbork ("Anfrage von E de Groot Barak 66. Wbk.") navraag deed naar zijn beide kinderen Henriette (26-03-1926) en Nico (21-12-1933).',
-    people: ['henriette_dg', 'nico_dg', 'eliazar_dg']
+    proves: 'Bewijst dat Eliazar de Groot vanuit Barak 66 in Kamp Westerbork navraag deed naar zijn beide kinderen Henriette (26-03-1926) en Nico (21-12-1933).',
+    people: ['henriette_dg', 'nico_dg', 'eliazar_dg'],
+    files: [{ filename: 'F46049DA-725E-4F3C-B07D-EA38B3086D89.png', label: 'Achterkant Barak 66' }]
   },
   {
     id: 'A4', group: 'Tak De Groot – Alter (Arolsen Archives / WOII)', branch: 'alt',
     title: 'Joodse Raad-kaart Sara de Groot-Alter',
-    file: '73EEE457-0033-481F-86E6-39D963040F3A.png',
     date: '23 augustus 1942; bijgewerkt 18 september 1945',
     what: 'Registratiekaart Joodse Raad Cartotheek (I.B. 2872, Arolsen Archives).',
-    proves: 'Bevestigt geboorte (14-05-1902, Den Haag), huwelijk met Eliazar de Groot, afwezigheid van deportatie en overleving WOII op adres Zandvoorterallee 26, Heemstede per 18-09-1945.',
-    people: ['sara_alt', 'eliazar_dg']
+    proves: 'Bevestigt geboorte (14-05-1902, Den Haag), huwelijk met Eliazar en overleving WOII op Zandvoorterallee 26, Heemstede per 18-09-1945.',
+    people: ['sara_alt', 'eliazar_dg'],
+    files: [{ filename: '73EEE457-0033-481F-86E6-39D963040F3A.png', label: 'Kaart Sara de Groot-Alter' }]
   },
 
-  // Groep 2: Stadsarchief Rotterdam — De Groot / Alter / Mok
   {
     id: 'R1', group: 'Tak De Groot – Alter – Mok (Stadsarchief Rotterdam)', branch: 'alt',
-    title: 'Huwelijksakte Eliazar de Groot & Sara Alter',
-    file: 'NL-RtSA_999-06_1924M_0140.jpg (toegang 999-06, fol. m140, akte 3876)',
+    title: 'Huwelijksakte Eliazar de Groot & Sara Alter (akte + index)',
     date: '22 oktober 1924',
-    what: 'Originele handgeschreven burgerlijke huwelijksakte van Rotterdam, incl. zeven familiehandtekeningen.',
-    proves: 'Bevestigt huwelijksdatum, beroepen (Eliazar kleermaker; Noach winkelbediende), ouders (Abraham de Groot † & Jetje Alter 53 jr.; Noach Alter 51 jr. & Sophia Alter 46 jr. → bewijst geboortejaar 1878!) en getuigen David Alter (49, Den Haag, oom bruid) en Gabriel Alter (59, Leiden, oom bruidegom).',
-    people: ['eliazar_dg', 'sara_alt', 'abraham_dg', 'jetje_alt', 'noach_alt', 'sophia_alt', 'gabriel_alt']
+    what: 'Originele handgeschreven huwelijksakte Rotterdam (toegang 999-06, fol. m140, akte 3876) en de bijbehorende archiefindex.',
+    proves: 'Bevestigt huwelijksdatum, 7 originele handtekeningen, beroepen, ouders, Sophia\'s leeftijd (46 jr. → 1878!) en getuigen David Alter (Den Haag) en Gabriel Alter (Leiden).',
+    people: ['eliazar_dg', 'sara_alt', 'abraham_dg', 'jetje_alt', 'noach_alt', 'sophia_alt', 'gabriel_alt'],
+    files: [
+      { filename: 'NL-RtSA_999-06_1924M_0140.jpg', label: 'Originele akte (fol. m140)' },
+      { filename: 'Screenshot 2026-12-23 at 09.59.19.png', label: 'Index Stadsarchief Rotterdam' }
+    ]
   },
   {
     id: 'R2', group: 'Tak De Groot – Alter – Mok (Stadsarchief Rotterdam)', branch: 'dg',
-    title: 'Gezinskaart Eliazar de Groot & Sara Alter',
-    file: 'NL-RtGAR_494-03_851-163_0173064R.jpg & ...V.jpg (toegang 494-03, inv. 851-163)',
+    title: 'Gezinskaart Eliazar de Groot & Sara Alter (voor- & achterkant + index)',
     date: '1924 – ca. 1939',
-    what: 'Voor- en achterkant van de Rotterdamse gezinskaart (met stempel "VOOR No. 1 t/m 4 P.K. AANGELEGD").',
-    proves: 'Bevestigt dat Nico\'s officiële volledige voornaam echt "Nico" was en dat hij in Rotterdam werd geboren (21-12-1933), N.I.-lidmaatschap van alle 4 gezinsleden, Rotterdamse adressen (Beukelsdijk 43/55b/112a → Burg. Meineszlaan 20b in 1937) en Eliazars eerdere verblijf in Utrecht (tot 11-04-1916).',
-    people: ['eliazar_dg', 'sara_alt', 'henriette_dg', 'nico_dg']
+    what: 'Rotterdamse gezinskaart (toegang 494-03, inv. 851-163) met bijbehorende archief-screenshots.',
+    proves: 'Bevestigt dat Nico\'s officiële voornaam echt "Nico" was en dat hij in Rotterdam is geboren (21-12-1933), N.I.-lidmaatschap, Rotterdamse adressen (Beukelsdijk → Burg. Meineszlaan 20b) en Eliazars herkomst uit Utrecht (1916).',
+    people: ['eliazar_dg', 'sara_alt', 'henriette_dg', 'nico_dg'],
+    files: [
+      { filename: 'NL-RtGAR_494-03_851-163_0173064R.jpg', label: 'Gezinskaart voorkant (gezinsleden)' },
+      { filename: 'NL-RtGAR_494-03_851-163_0173064V.jpg', label: 'Gezinskaart achterkant (adressen)' },
+      { filename: 'Screenshot 2026-12-23 at 10.50.59.png', label: 'Zoekresultaten Rotterdam' },
+      { filename: 'Screenshot 2026-12-23 at 10.53.22.png', label: 'Inventarisoverzicht 851-163' }
+    ]
   },
   {
     id: 'R3', group: 'Tak De Groot – Alter – Mok (Stadsarchief Rotterdam)', branch: 'alt',
     title: 'Overlijdensakte Jetje Alter',
-    file: 'NL-RtGAR_999-09_1940E_00153.jpg (toegang 999-09, 1940 deel E, akte 6093)',
     date: '30 december 1940 (overlijden: 28 december 1940 om 21:00)',
-    what: 'Originele overlijdensakte van de Burgerlijke Stand Rotterdam.',
-    proves: 'Bevestigt exact overlijden van Jetje Alter (69 jr., geb. Den Haag), beide huwelijken ("eerder weduwe van Abraham de Groot, laatst echtgenote van Machiel Mok") én primair haar ouders: Eliazar Alter en Saartje Kuit (beiden overleden).',
-    people: ['jetje_alt', 'abraham_dg', 'machiel_mok', 'eliazar_alt', 'saartje_kuit']
+    what: 'Originele overlijdensakte Rotterdam (toegang 999-09, 1940 deel E, akte 6093).',
+    proves: 'Bevestigt overlijden van Jetje Alter (69 jr.), beide huwelijken (weduwe van Abraham de Groot, laatst echtgenote van Machiel Mok) en haar ouders Eliazar Alter & Saartje Kuit.',
+    people: ['jetje_alt', 'abraham_dg', 'machiel_mok', 'eliazar_alt', 'saartje_kuit'],
+    files: [{ filename: 'NL-RtGAR_999-09_1940E_00153.jpg', label: 'Overlijdensakte nr. 6093' }]
   },
   {
     id: 'R4', group: 'Tak De Groot – Alter – Mok (Stadsarchief Rotterdam)', branch: 'mok',
-    title: 'Gezinskaart Machiel Mok & Jetje Alter',
-    file: 'NL-RtGAR_494-03_851-330_0352050R.jpg & ...V.jpg (toegang 494-03, inv. 851-330)',
+    title: 'Gezinskaart Machiel Mok & Jetje Alter (voor- & achterkant)',
     date: '1913 – 1940',
-    what: 'Voor- en achterkant van de Rotterdamse gezinskaart van het samengestelde gezin.',
-    proves: 'Onderscheidt de 7 kinderen uit Jetjes 1e huwelijk (Duifje, Eliazar, Sara [1898, echte naam!], Emanuel [†17-02-1917], Izaak, Samuel, Anna [∞ 10-05-1933 Levi van Wittene]) van de 2 kinderen uit haar 2e huwelijk met Machiel Mok (Sophie 1911 & Marcus 1912, incl. diens verblijf in Manchester 1933–1937).',
-    people: ['machiel_mok', 'jetje_alt', 'eliazar_dg', 'duifje_dg', 'sara_dg', 'emanuel_dg', 'izaak_dg', 'samuel_dg', 'anna_dg', 'sophie_mok', 'marcus_mok']
+    what: 'Rotterdamse gezinskaart van het samengestelde gezin (toegang 494-03, inv. 851-330).',
+    proves: 'Onderscheidt de 7 stiefkinderen De Groot (incl. Sara 1898, Emanuel †1917 en Izaak 1902) van de 2 kinderen Mok (Sophie 1911 & Marcus 1912, incl. Manchester 1933–1937).',
+    people: ['machiel_mok', 'jetje_alt', 'eliazar_dg', 'duifje_dg', 'sara_dg', 'emanuel_dg', 'izaak_dg', 'samuel_dg', 'anna_dg', 'sophie_mok', 'marcus_mok'],
+    files: [
+      { filename: 'NL-RtGAR_494-03_851-330_0352050R.jpg', aliases: ['NL-RtGAR_494-03_851-330_0352050R(1).jpg'], label: 'Gezinskaart voorkant' },
+      { filename: 'NL-RtGAR_494-03_851-330_0352050V.jpg', aliases: ['NL-RtGAR_494-03_851-330_0352050V(1).jpg'], label: 'Gezinskaart achterkant' }
+    ]
   },
   {
     id: 'R5', group: 'Tak De Groot – Alter – Mok (Stadsarchief Rotterdam)', branch: 'alt',
-    title: 'Gezinskaart Noach Alter & Sophia Alter',
-    file: 'NL-RtGAR_494-03_851-006_0005842R.jpg & ...V.jpg (toegang 494-03, inv. 851-006)',
+    title: 'Gezinskaart Noach Alter & Sophia Alter (voor- & achterkant)',
     date: '1905 – ca. 1939',
-    what: 'Voor- en achterkant van de Rotterdamse gezinskaart.',
-    proves: 'Bewijst definitief Sophia\'s geboortedatum 26-09-1878 (corrigeert 1876), Noachs beroep ("winkelbed. confectie"), aankomst uit Den Haag (10-04-1905), verhuizing naar Burg. Meineszlaan 27a (1930), kinderen Sara, Rebecca (∞ 20-05-1931 David Spetter) en Eduard, plus inwonende schoonzus Johanna Alter (1885) en nicht Sara Alter (1895).',
-    people: ['noach_alt', 'sophia_alt', 'sara_alt', 'rebecca_alt', 'eduard_alt']
+    what: 'Rotterdamse gezinskaart (toegang 494-03, inv. 851-006).',
+    proves: 'Bewijst Sophia\'s geboortejaar 1878, Noachs confectieberoep, verhuizing naar Burg. Meineszlaan 27a, kinderen Sara, Rebecca & Eduard, plus schoonzus Johanna Alter (1885).',
+    people: ['noach_alt', 'sophia_alt', 'sara_alt', 'rebecca_alt', 'eduard_alt'],
+    files: [
+      { filename: 'NL-RtGAR_494-03_851-006_0005842R.jpg', label: 'Gezinskaart voorkant' },
+      { filename: 'NL-RtGAR_494-03_851-006_0005842V.jpg', label: 'Gezinskaart achterkant' }
+    ]
   },
 
-  // Groep 3: Van den Kerkhoff – Lobensteijn
   {
     id: 'R6', group: 'Tak Van den Kerkhoff – Lobensteijn (Stadsarchief Rotterdam)', branch: 'vdk',
     title: 'Gezinskaart Petrus Martinus van den Kerkhoff & Cornelia Alida Lobensteijn',
-    file: 'NL-RtGAR_494-03_851-237_0255480R.jpg & ...V.jpg (toegang 494-03, inv. 851-237)',
     date: '1896 – ca. 1939',
-    what: 'Voor- en achterkant van de Rotterdamse gezinskaart.',
-    proves: 'Bewijst de juiste naam Petrus Martinus (geb. 10-11-1860 Heinkenszand, R.K., timmerman), Cornelia Alida Lobensteijn (09-01-1872 Rotterdam, NH), alle 8 kinderen (NH) incl. Jacobus (10-10-1898, vertrek naar Hoensbroek, Haarlem en op 22-06-1925 naar Velsen), jong overlijden van Anthonius (1900), Johanna Cornelia I (1903) en Julianus Jacobus (1925), en huwelijk Johanna Cornelia II (1936).',
-    people: ['petrus_vdk', 'cornelia_lob', 'jacobus_vdk', 'willem_vdk', 'hendrika_vdk', 'anthonius_vdk', 'julianus_vdk', 'johanna1_vdk', 'petrus_jr_vdk', 'johanna2_vdk']
+    what: 'Rotterdamse gezinskaart (toegang 494-03, inv. 851-237).',
+    proves: 'Bewijst de juiste naam Petrus Martinus (10-11-1860 Heinkenszand, R.K.), Cornelia Alida Lobensteijn (09-01-1872 Rotterdam, NH), alle 8 kinderen (NH) incl. Jacobus en diens vertrek naar Hoensbroek, Haarlem en Velsen.',
+    people: ['petrus_vdk', 'cornelia_lob', 'jacobus_vdk', 'willem_vdk', 'hendrika_vdk', 'anthonius_vdk', 'julianus_vdk', 'johanna1_vdk', 'petrus_jr_vdk', 'johanna2_vdk'],
+    files: [
+      { filename: 'NL-RtGAR_494-03_851-237_0255480R.jpg', label: 'Gezinskaart voorkant' },
+      { filename: 'NL-RtGAR_494-03_851-237_0255480V.jpg', label: 'Gezinskaart achterkant' }
+    ]
   },
   {
     id: 'R7', group: 'Tak Van den Kerkhoff – Lobensteijn (Stadsarchief Rotterdam)', branch: 'lob',
     title: 'Bevolkingsregister Jacobus Lobensteijn & Hendrika Wilhelmina van den Bos',
-    file: 'NL-RtGAR_494-03_291_0197.jpg (toegang 494-03, inv. 291, blad 439)',
     date: '1860 – 1874',
-    what: 'Wijkregister Rotterdam (Wijk 15 nr. 9², Nadorstlaan).',
-    proves: 'Bewijst de ouders van Cornelia Alida Lobensteijn (09-01-1872), hun huwelijk (12-09-1860), Jacobus\' geboorte (12-02-1837 Schoonhoven) en beroep (boekbinder), 6 broers/zussen en dat het hele gezin Nederlands Hervormd ("Ned Herv") was. (Let op: de eerste 2 regels op dit blad betreffen de niet-verwante familie Gelton.)',
-    people: ['jacobus_lob', 'hendrika_bos', 'cornelia_lob', 'julianus_lob', 'boudewijn_lob', 'jacobus_lob_jr', 'wilhelmina_lob', 'geertruida_lob', 'johanna_lob']
+    what: 'Wijkregister Rotterdam (toegang 494-03, inv. 291, blad 439, Nadorstlaan).',
+    proves: 'Bewijst ouders van Cornelia Alida Lobensteijn, hun huwelijk (12-09-1860), Jacobus\' geboorte (12-02-1837 Schoonhoven, boekbinder), 6 broers/zussen en dat het hele gezin Nederlands Hervormd was.',
+    people: ['jacobus_lob', 'hendrika_bos', 'cornelia_lob', 'julianus_lob', 'boudewijn_lob', 'jacobus_lob_jr', 'wilhelmina_lob', 'geertruida_lob', 'johanna_lob'],
+    files: [{ filename: 'NL-RtGAR_494-03_291_0197.jpg', label: 'Bevolkingsregister blad 439' }]
   },
 
-  // Groep 4: Familieoverzichten, mondelinge opgave & uitgesloten scans
   {
-    id: 'F1', group: 'Familieoverzichten, Mondelinge Opgave & Controle-uitsluitingen', branch: 'other',
+    id: 'F1', group: 'Familieoverzichten, Mondelinge Opgave & Uitsluitingen', branch: 'other',
     title: 'Schema van tante Elizabeth (deel 1: ouders Sara & Eliazar)',
-    file: 'PHOTO-2026-12-23-09-09-11.jpg',
     date: 'Ongedateerd (gefotografeerd dec. 2026)',
-    what: 'Geprint familieschema ontvangen van tante Elizabeth van den Kerkhoff.',
-    proves: 'Secundaire samenvatting die het neef-en-nichthuwelijk via Eliazar Alter weergeeft. Bevat twee fouten die primair zijn gecorrigeerd: Eliazar 1887 (handmatig gecorrigeerd naar 1897) en Sophia 1876 (primair bewezen: 1878).',
-    people: ['sara_alt', 'noach_alt', 'sophia_alt', 'eliazar_alt', 'eliazar_dg', 'abraham_dg', 'jetje_alt', 'elizabeth_vdk']
+    what: 'Geprint familieschema ontvangen van tante Elizabeth.',
+    proves: 'Secundair schema van het neef-en-nichthuwelijk via Eliazar Alter. Bevat twee primair gecorrigeerde fouten (Eliazar 1887 → 1897; Sophia 1876 → 1878).',
+    people: ['sara_alt', 'noach_alt', 'sophia_alt', 'eliazar_alt', 'eliazar_dg', 'abraham_dg', 'jetje_alt', 'elizabeth_vdk'],
+    files: [{ filename: 'PHOTO-2026-12-23-09-09-11.jpg', label: 'Foto schema deel 1' }]
   },
   {
-    id: 'F2', group: 'Familieoverzichten, Mondelinge Opgave & Controle-uitsluitingen', branch: 'other',
+    id: 'F2', group: 'Familieoverzichten, Mondelinge Opgave & Uitsluitingen', branch: 'other',
     title: 'Overzicht "Families Alter - de Groot" van tante Elizabeth (deel 2)',
-    file: 'PHOTO-2026-12-23-09-08-53.jpg',
-    date: 'Ongedateerd (samengesteld uit joodsmonument.nl & genealogieonline.nl)',
-    what: 'Geprinte familielijst met oorlogs- en overlijdensdata en laatste adressen.',
-    proves: 'Levert belangrijke aanvullende data (o.a. overlijden Sara Alter 19-03-1971, Machiel Mok 1963, Arthur Bessem 1934 en Sobibor/Auschwitz-data). Bevat fouten die met primaire akten zijn verbeterd: Sophia 1876 (is 1878), "Sara Abraham" (is Sara de Groot), ontbrekende zonen Emanuel & Izaak, en dubbele rolvermelding bij Eliazar.',
-    people: ['eliazar_alt', 'salomon_alt', 'gabriel_alt', 'hendrik_alt', 'israel_alt', 'jetje_alt', 'noach_alt', 'sophia_alt', 'sara_alt', 'rebecca_alt', 'eduard_alt', 'eliazar_dg', 'abraham_dg', 'duifje_dg', 'sara_dg', 'samuel_dg', 'anna_dg', 'machiel_mok', 'sophie_mok', 'marcus_mok', 'elizabeth_vdk']
+    date: 'Ongedateerd (uit joodsmonument.nl & genealogieonline.nl)',
+    what: 'Geprinte familielijst met oorlogsdata en laatste adressen.',
+    proves: 'Levert aanvullende data (o.a. overlijden Sara Alter 19-03-1971, Machiel Mok 1963, Arthur Bessem 1934). Fouten (Sophia 1876, "Sara Abraham", ontbrekende zonen) zijn met primaire akten verbeterd.',
+    people: ['eliazar_alt', 'salomon_alt', 'gabriel_alt', 'hendrik_alt', 'israel_alt', 'jetje_alt', 'noach_alt', 'sophia_alt', 'sara_alt', 'rebecca_alt', 'eduard_alt', 'eliazar_dg', 'abraham_dg', 'duifje_dg', 'sara_dg', 'samuel_dg', 'anna_dg', 'machiel_mok', 'sophie_mok', 'marcus_mok', 'elizabeth_vdk'],
+    files: [{ filename: 'PHOTO-2026-12-23-09-08-53.jpg', label: 'Foto schema deel 2' }]
   },
   {
-    id: 'M1', group: 'Familieoverzichten, Mondelinge Opgave & Controle-uitsluitingen', branch: 'other',
+    id: 'M1', group: 'Familieoverzichten, Mondelinge Opgave & Uitsluitingen', branch: 'other',
     title: 'Mondelinge familieoverlevering & opgave gebruiker',
-    file: 'Gespreksnotities (geen archiefscan)',
     date: 'December 2026',
-    what: 'Rechtstreekse familie-informatie over de jongste drie generaties (IV–VI) en familieverhalen.',
-    proves: 'Koppelt de nog door privacy afgeschermde generaties: Jacobus & Breggitha → Johan van den Kerkhoff ∞ Henriette de Groot → Robert Elia (∞ Suzanne Wilhelmina Korevaar) & Elizabeth → Reinout & Charlotte. Bevat ook de nog onbewezen overlevering dat Nico tijdens WOII op een Waddeneiland zat ondergedoken.',
-    people: ['breggitha_stam', 'johan_vdk', 'henriette_dg', 'nico_dg', 'elizabeth_vdk', 'robert_vdk', 'suzanne_kor', 'reinout_vdk', 'charlotte_vdk']
+    what: 'Rechtstreekse familie-informatie over generaties IV–VI (geen scan).',
+    proves: 'Koppelt Jacobus & Breggitha → Johan ∞ Henriette → Robert Elia (∞ Suzanne Korevaar) & Elizabeth → Reinout & Charlotte; én Nico ∞ Mariska → Erik, Edwin (Castricum) & Ernst.',
+    people: ['breggitha_stam', 'johan_vdk', 'henriette_dg', 'nico_dg', 'mariska_dg', 'elizabeth_vdk', 'robert_vdk', 'suzanne_kor', 'erik_dg', 'edwin_dg', 'ernst_dg', 'reinout_vdk', 'charlotte_vdk'],
+    files: []
   },
   {
-    id: 'X1', group: 'Familieoverzichten, Mondelinge Opgave & Controle-uitsluitingen', branch: 'other',
+    id: 'X1', group: 'Familieoverzichten, Mondelinge Opgave & Uitsluitingen', branch: 'other',
     title: 'UITGESLOTEN: Huwelijksakte Visser–Smit (geen familie)',
-    file: 'NL-RtSA_999-06_1924M_0141.jpg (fol. 140v, akte 3879)',
     date: '22 oktober 1924',
-    what: 'Achterzijde van het huwelijksblad van Eliazar & Sara, met handtekening "E de Groot".',
-    proves: 'Uitgesloten na verificatie: betreft de niet-verwante Elisabeth de Groot (51 jr., weduwe van Coenraad Smit, Den Haag) bij het huwelijk van haar dochter Antje Smit met Karel Willem Visser.',
-    people: []
+    what: 'Achterzijde van het huwelijksblad van Eliazar & Sara (fol. 140v, akte 3879).',
+    proves: 'Uitgesloten na controle: betreft de niet-verwante Elisabeth de Groot (weduwe van Coenraad Smit, Den Haag).',
+    people: [],
+    files: [{ filename: 'NL-RtSA_999-06_1924M_0141.jpg', label: 'Uitgesloten akte 3879' }]
   }
 ];
 
-/* =========================================================
-   RELATIES VOOR DE SVG-LIJNEN
-   ========================================================= */
 const MARRIAGES = [
   { id: 'm-lob1', a: 'jacobus_lob', b: 'hendrika_bos', label: '∞ 1860', type: 'primary' },
   { id: 'm-alt1', a: 'eliazar_alt', b: 'saartje_kuit', label: '∞', type: 'primary' },
   { id: 'm-vdk2', a: 'petrus_vdk', b: 'cornelia_lob', label: '∞', type: 'primary' },
-  { id: 'm-jetje2', a: 'machiel_mok', b: 'jetje_alt', label: '2e huw.', type: 'second' },
+  { id: 'm-jetje2', a: 'machiel_mok', b: 'jetje_alt', label: '2e huw.', sub: 'stiefvader', type: 'second' },
   { id: 'm-jetje1', a: 'jetje_alt', b: 'abraham_dg', label: '1e huw.', type: 'primary' },
   { id: 'm-noach', a: 'noach_alt', b: 'sophia_alt', label: '∞', type: 'primary' },
   { id: 'm-jacobus', a: 'jacobus_vdk', b: 'breggitha_stam', label: '∞ 1925?', type: 'secondary' },
-  { id: 'm-eliazar', a: 'eliazar_dg', b: 'sara_alt', label: '∞ 1924 (neef/nicht)', type: 'cousin' },
+  { id: 'm-eliazar', a: 'eliazar_dg', b: 'sara_alt', label: '∞ 1924', sub: 'neef & nicht', type: 'cousin' },
   { id: 'm-johan', a: 'johan_vdk', b: 'henriette_dg', label: '∞ >1945?', type: 'secondary' },
+  { id: 'm-nico', a: 'nico_dg', b: 'mariska_dg', label: '∞ ?', type: 'secondary' },
   { id: 'm-robert', a: 'robert_vdk', b: 'suzanne_kor', label: '∞', type: 'secondary' }
 ];
 
 const PARENT_CHILD = [
-  { marriage: 'm-lob1', type: 'primary', children: ['cornelia_lob', 'julianus_lob', 'boudewijn_lob', 'jacobus_lob_jr', 'wilhelmina_lob', 'geertruida_lob', 'johanna_lob'] },
-  { marriage: 'm-alt1', type: 'primary', children: ['jetje_alt', 'noach_alt', 'salomon_alt', 'gabriel_alt', 'hendrik_alt', 'israel_alt'] },
-  { marriage: 'm-vdk2', type: 'primary', children: ['willem_vdk', 'hendrika_vdk', 'anthonius_vdk', 'julianus_vdk', 'johanna1_vdk', 'petrus_jr_vdk', 'johanna2_vdk', 'jacobus_vdk'] },
-  { marriage: 'm-jetje2', type: 'second', children: ['sophie_mok', 'marcus_mok'] },
-  { marriage: 'm-jetje1', type: 'primary', children: ['duifje_dg', 'sara_dg', 'emanuel_dg', 'izaak_dg', 'samuel_dg', 'anna_dg', 'eliazar_dg'] },
-  { marriage: 'm-noach', type: 'primary', children: ['sara_alt', 'rebecca_alt', 'eduard_alt'] },
-  { marriage: 'm-jacobus', type: 'secondary', children: ['johan_vdk'] },
-  { marriage: 'm-eliazar', type: 'primary', children: ['henriette_dg', 'nico_dg'] },
-  { marriage: 'm-johan', type: 'secondary', children: ['elizabeth_vdk', 'robert_vdk'] },
-  { marriage: 'm-robert', type: 'secondary', children: ['reinout_vdk', 'charlotte_vdk'] }
+  { marriage: 'm-lob1', type: 'primary', busOffset: 30, children: ['cornelia_lob', 'julianus_lob', 'boudewijn_lob', 'jacobus_lob_jr', 'wilhelmina_lob', 'geertruida_lob', 'johanna_lob'] },
+  { marriage: 'm-alt1', type: 'primary', busOffset: 30, children: ['jetje_alt', 'noach_alt', 'salomon_alt', 'gabriel_alt', 'hendrik_alt', 'israel_alt'] },
+  { marriage: 'm-vdk2', type: 'primary', busOffset: 32, children: ['willem_vdk', 'hendrika_vdk', 'anthonius_vdk', 'julianus_vdk', 'johanna1_vdk', 'petrus_jr_vdk', 'johanna2_vdk', 'jacobus_vdk'] },
+  { marriage: 'm-jetje2', type: 'second', busOffset: 48, children: ['sophie_mok', 'marcus_mok'] },
+  { marriage: 'm-jetje1', type: 'primary', busOffset: 32, children: ['duifje_dg', 'sara_dg', 'emanuel_dg', 'izaak_dg', 'samuel_dg', 'anna_dg', 'eliazar_dg'] },
+  { marriage: 'm-noach', type: 'primary', busOffset: 18, children: ['sara_alt', 'rebecca_alt', 'eduard_alt'] },
+  { marriage: 'm-jacobus', type: 'secondary', busOffset: 34, children: ['johan_vdk'] },
+  { marriage: 'm-eliazar', type: 'primary', busOffset: 20, children: ['henriette_dg', 'nico_dg'] },
+  { marriage: 'm-johan', type: 'secondary', busOffset: 34, children: ['elizabeth_vdk', 'robert_vdk'] },
+  { marriage: 'm-nico', type: 'secondary', busOffset: 20, children: ['erik_dg', 'edwin_dg', 'ernst_dg'] },
+  { marriage: 'm-robert', type: 'secondary', busOffset: 28, children: ['reinout_vdk', 'charlotte_vdk'] }
 ];
 
-/* Ingesloten foto's & scans (worden gevuld als gebruiker uploadt; bij export meegenomen) */
 window.EMBEDDED_PHOTOS = window.EMBEDDED_PHOTOS || {};
 window.EMBEDDED_SCANS = window.EMBEDDED_SCANS || {};
 
-const BRANCH_COLORS = {
-  vdk: '#2c4a6e', lob: '#3d6b59', dg: '#9e582b', alt: '#7a3348', mok: '#8c6d23', other: '#52646b'
-};
-
+const BRANCH_COLORS = { vdk: '#2c4a6e', lob: '#3d6b59', dg: '#9e582b', alt: '#7a3348', mok: '#8c6d23', other: '#52646b' };
 let currentZoom = 1;
 let currentMode = 'direct';
+const loadedScansSet = new Set();
 
+function totalScanCount() { return ARCHIVES.reduce((sum, d) => sum + d.files.length, 0); }
+function updateScanCounter() {
+  const el = document.getElementById('bulk-status');
+  if (el) el.textContent = `Scans zichtbaar: ${loadedScansSet.size} / ${totalScanCount()}`;
+}
 function statusInfo(status) {
   if (status === 'confirmed') return { cls: 'badge-ok', text: 'Bevestigd (archief)', cardCls: '' };
   if (status === 'probable') return { cls: 'badge-prob', text: 'Waarschijnlijk ?', cardCls: 'status-probable' };
   return { cls: 'badge-unc', text: 'Onzeker / mondeling ?', cardCls: 'status-uncertain' };
 }
-
 function escapeHTML(str) {
   return String(str || '').replace(/[&<>"']/g, s => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
+}
+function getScanSrc(filename) { return window.EMBEDDED_SCANS[filename] || filename; }
+function countPersonScans(pid) {
+  const p = PEOPLE[pid];
+  if (!p) return 0;
+  return p.sources.reduce((n, sid) => {
+    const d = ARCHIVES.find(x => x.id === sid);
+    return n + (d ? d.files.length : 0);
+  }, 0);
 }
 
 function renderCards() {
@@ -1738,21 +1218,20 @@ function renderCards() {
     const st = statusInfo(p.status);
     const color = BRANCH_COLORS[p.branch] || '#445';
     const photo = window.EMBEDDED_PHOTOS[pid];
+    const scanCnt = countPersonScans(pid);
 
     const avatarHtml = photo
       ? `<img src="${photo.dataUrl}" alt="${escapeHTML(p.name)}">`
       : `<span>${escapeHTML(p.initials)}</span>`;
 
     const chips = p.sources.map(sid =>
-      `<a class="src-chip" href="#doc-${sid}" onclick="event.stopPropagation(); focusDoc('${sid}')" title="Ga naar archiefstuk ${sid}">[${sid}]</a>`
+      `<a class="src-chip" href="#doc-${sid}" onclick="event.stopPropagation(); focusDoc('${sid}')">[${sid}]</a>`
     ).join('');
 
-    const halfBadge = p.isHalf ? `<span class="badge badge-half">Halfsib (2e huw.)</span>` : '';
-
     slot.innerHTML = `
-      <article class="card ${st.cardCls} ${p.isSibling ? 'is-sibling' : ''}" id="card-${pid}" data-pid="${pid}" style="--branch-color:${color}" onclick="openPerson('${pid}')">
+      <article class="card ${st.cardCls} ${p.isSibling ? 'is-sibling' : ''}" id="card-${pid}" style="--branch-color:${color}" onclick="openPerson('${pid}')">
         <div class="card-top">
-          <div class="avatar" title="${photo ? escapeHTML(photo.caption || 'Portretfoto') : 'Geen portretfoto geüpload — klik op kaart om toe te voegen'}">${avatarHtml}</div>
+          <div class="avatar">${avatarHtml}</div>
           <div style="min-width:0;">
             <div class="card-name">${escapeHTML(p.name)}</div>
             <div class="card-sub">${photo ? escapeHTML(photo.year || 'Portretfoto') : 'Geen portretfoto'}</div>
@@ -1764,7 +1243,9 @@ function renderCards() {
         </div>
         <div class="card-meta">
           <span class="badge ${st.cls}">${st.text}</span>
-          ${halfBadge}
+          ${p.isHalf ? '<span class="badge badge-half">Halfsib</span>' : ''}
+          ${p.roleTag ? `<span class="badge badge-half">${escapeHTML(p.roleTag)}</span>` : ''}
+          ${scanCnt > 0 ? `<span class="badge badge-scan">${scanCnt} scan${scanCnt > 1 ? 's' : ''}</span>` : ''}
         </div>
         <div class="src-chips">${chips}</div>
       </article>
@@ -1772,7 +1253,16 @@ function renderCards() {
   });
 }
 
+function onScanLoaded(key) { loadedScansSet.add(key); updateScanCounter(); }
+function onScanError(img, key) {
+  img.style.display = 'none';
+  if (img.nextElementSibling) img.nextElementSibling.style.display = 'block';
+  loadedScansSet.delete(key);
+  updateScanCounter();
+}
+
 function renderArchives() {
+  loadedScansSet.clear();
   const container = document.getElementById('archive-container');
   const groups = {};
   ARCHIVES.forEach(doc => {
@@ -1785,18 +1275,36 @@ function renderArchives() {
     html += `<h3 class="archive-group-title serif">${escapeHTML(gName)}</h3><div class="archive-grid">`;
     groups[gName].forEach(doc => {
       const color = BRANCH_COLORS[doc.branch] || '#2c4a6e';
-      const scan = window.EMBEDDED_SCANS[doc.id];
       const peopleBtns = doc.people.length
         ? doc.people.map(pid => `<button class="person-link-btn" onclick="focusPerson('${pid}')">${escapeHTML(PEOPLE[pid]?.name || pid)}</button>`).join('')
         : `<span style="font-size:0.74rem;color:var(--muted);">Geen verwantschap (uitgesloten)</span>`;
 
+      const scansHtml = doc.files.length ? `<div class="scan-grid">` + doc.files.map((f, idx) => {
+        const src = getScanSrc(f.filename);
+        const key = `${doc.id}:${idx}`;
+        return `
+          <div class="scan-slot">
+            <img src="${escapeHTML(src)}" alt="${escapeHTML(f.label)}"
+                 onload="onScanLoaded('${key}')"
+                 onerror="onScanError(this, '${key}')"
+                 onclick="openLightbox('${doc.id}', ${idx})">
+            <div class="scan-fallback">
+              Scan niet in deze map gevonden:
+              <code>${escapeHTML(f.filename)}</code>
+            </div>
+            <div class="scan-caption">${escapeHTML(f.label)}</div>
+            <label class="scan-upload-link">
+              ${window.EMBEDDED_SCANS[f.filename] ? 'Ingesloten (vervang)' : 'Handmatig laden'}
+              <input type="file" accept="image/*" style="display:none" onchange="uploadSingleScan('${doc.id}', ${idx}, this)">
+            </label>
+          </div>
+        `;
+      }).join('') + `</div>` : '';
+
       html += `
         <article class="doc-card" id="doc-${doc.id}" style="--branch-color:${color}">
           <div class="doc-head">
-            <div>
-              <div class="doc-title">${escapeHTML(doc.title)}</div>
-              <div class="doc-file">Bestand: ${escapeHTML(doc.file)}</div>
-            </div>
+            <div class="doc-title">${escapeHTML(doc.title)}</div>
             <span class="doc-id">${doc.id}</span>
           </div>
           <div class="doc-body">
@@ -1804,16 +1312,7 @@ function renderArchives() {
             <p><strong>Wat het is:</strong> ${escapeHTML(doc.what)}</p>
             <p><strong>Wat het bewijst:</strong> ${escapeHTML(doc.proves)}</p>
           </div>
-          <div class="doc-preview">
-            ${scan
-              ? `<img src="${scan}" alt="${escapeHTML(doc.title)}" onclick="window.open('${scan}','_blank')"><div>Scan ingesloten in dit bestand</div>`
-              : `<div>Placeholder archiefscan (<code>${escapeHTML(doc.file.split(' ')[0])}</code>)</div>`
-            }
-            <label style="display:inline-block;margin-top:0.3rem;cursor:pointer;color:#2c4a6e;font-weight:600;">
-              ${scan ? 'Vervang scan' : '+ Scan insluiten'}
-              <input type="file" accept="image/*" style="display:none" onchange="uploadScan('${doc.id}', this)">
-            </label>
-          </div>
+          ${scansHtml}
           <div class="doc-people">${peopleBtns}</div>
         </article>
       `;
@@ -1821,11 +1320,12 @@ function renderArchives() {
     html += `</div>`;
   });
   container.innerHTML = html;
+  updateScanCounter();
 }
 
 function renderAuditTable() {
   const tbody = document.querySelector('#audit-table tbody');
-  const rows = Object.values(PEOPLE).map(p => {
+  tbody.innerHTML = Object.values(PEOPLE).map(p => {
     const st = statusInfo(p.status);
     const srcs = p.sources.map(sid => `<a class="src-chip" href="#doc-${sid}" onclick="focusDoc('${sid}')">[${sid}]</a>`).join(' ');
     return `
@@ -1838,45 +1338,112 @@ function renderAuditTable() {
       </tr>
     `;
   }).join('');
-  tbody.innerHTML = rows;
 }
 
+/* Bulk upload */
+function findMatchingFileEntry(uploadedName) {
+  const norm = uploadedName.trim().toLowerCase();
+  for (const doc of ARCHIVES) {
+    for (const f of doc.files) {
+      if (f.filename.toLowerCase() === norm) return f;
+      if (f.aliases && f.aliases.some(a => a.toLowerCase() === norm)) return f;
+      const baseExpected = f.filename.toLowerCase().replace(/\(\d+\)/g, '').replace(/\s+/g, '');
+      const baseUploaded = norm.replace(/\(\d+\)/g, '').replace(/\s+/g, '');
+      if (baseExpected === baseUploaded) return f;
+    }
+  }
+  return null;
+}
+
+function handleBulkFiles(fileList) {
+  const files = Array.from(fileList || []);
+  if (!files.length) return;
+  let pending = 0, matched = 0;
+  const unmatched = [];
+  files.forEach(file => {
+    const entry = findMatchingFileEntry(file.name);
+    if (!entry) { unmatched.push(file.name); return; }
+    pending++; matched++;
+    const reader = new FileReader();
+    reader.onload = ev => {
+      window.EMBEDDED_SCANS[entry.filename] = ev.target.result;
+      pending--;
+      if (pending === 0) {
+        renderArchives();
+        if (unmatched.length) alert(`${matched} scan(s) gekoppeld.\n\nNiet herkend:\n- ${unmatched.join('\n- ')}`);
+      }
+    };
+    reader.readAsDataURL(file);
+  });
+  if (matched === 0 && unmatched.length) {
+    alert(`Geen overeenkomende bestandsnamen gevonden voor:\n- ${unmatched.join('\n- ')}`);
+  }
+}
+
+function uploadSingleScan(docId, fileIdx, input) {
+  const file = input.files && input.files[0];
+  if (!file) return;
+  const doc = ARCHIVES.find(d => d.id === docId);
+  if (!doc || !doc.files[fileIdx]) return;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    window.EMBEDDED_SCANS[doc.files[fileIdx].filename] = ev.target.result;
+    renderArchives();
+    focusDoc(docId);
+  };
+  reader.readAsDataURL(file);
+}
+
+const bulkDrop = document.getElementById('bulk-drop');
+['dragenter', 'dragover'].forEach(evt => bulkDrop.addEventListener(evt, e => { e.preventDefault(); bulkDrop.classList.add('dragover'); }));
+['dragleave', 'drop'].forEach(evt => bulkDrop.addEventListener(evt, e => { e.preventDefault(); bulkDrop.classList.remove('dragover'); }));
+bulkDrop.addEventListener('drop', e => handleBulkFiles(e.dataTransfer.files));
+
 /* =========================================================
-   NAUWKEURIGE SVG-VERBINDINGSLIJNEN
+   ZOOM-ONAFHANKELIJKE SVG-VERBINDINGSLIJNEN (offset-coördinaten)
    ========================================================= */
+function getRelativeBox(el, ancestor) {
+  if (!el || el.offsetParent === null) return null;
+  let x = 0, y = 0;
+  let cur = el;
+  while (cur && cur !== ancestor) {
+    x += cur.offsetLeft;
+    y += cur.offsetTop;
+    cur = cur.offsetParent;
+  }
+  const w = el.offsetWidth;
+  const h = el.offsetHeight;
+  return { x, y, w, h, cx: x + w / 2, cy: y + h / 2, right: x + w, bottom: y + h };
+}
+
 function drawLines() {
   const stage = document.getElementById('tree-stage');
-  const svg = document.getElementById('tree-lines');
-  if (!stage || !svg) return;
+  const svgLines = document.getElementById('tree-lines');
+  const svgLabels = document.getElementById('tree-labels');
+  if (!stage || !svgLines || !svgLabels) return;
 
-  const stageRect = stage.getBoundingClientRect();
-  const z = currentZoom || 1;
-  svg.setAttribute('width', stage.scrollWidth);
-  svg.setAttribute('height', stage.scrollHeight);
-  svg.innerHTML = '';
+  const W = stage.offsetWidth;
+  const H = stage.offsetHeight;
+  [svgLines, svgLabels].forEach(s => {
+    s.setAttribute('width', W);
+    s.setAttribute('height', H);
+    s.innerHTML = '';
+  });
 
   function box(pid) {
-    const el = document.getElementById('card-' + pid);
-    if (!el || el.offsetParent === null) return null;
-    const r = el.getBoundingClientRect();
-    const x = (r.left - stageRect.left) / z;
-    const y = (r.top - stageRect.top) / z;
-    const w = r.width / z;
-    const h = r.height / z;
-    return { x, y, w, h, cx: x + w / 2, cy: y + h / 2, right: x + w, bottom: y + h };
+    return getRelativeBox(document.getElementById('card-' + pid), stage);
   }
-
-  function svgEl(tag, attrs, text) {
+  function addSvg(target, tag, attrs, text) {
     const el = document.createElementNS('http://www.w3.org/2000/svg', tag);
     Object.entries(attrs).forEach(([k, v]) => el.setAttribute(k, v));
     if (text !== undefined) el.textContent = text;
-    svg.appendChild(el);
+    target.appendChild(el);
     return el;
   }
 
   const marriagePoints = {};
 
-  // 1. Huwelijksbalken tussen partners
+  // 1. Huwelijksbalken (altijd strak op vaste hoogte tussen beide partners)
   MARRIAGES.forEach(m => {
     const A = box(m.a);
     const B = box(m.b);
@@ -1884,7 +1451,7 @@ function drawLines() {
 
     const left = A.cx < B.cx ? A : B;
     const right = A.cx < B.cx ? B : A;
-    const y = Math.min(left.cy, right.cy);
+    const y = Math.min(left.y, right.y) + 46;
     const x1 = left.right;
     const x2 = right.x;
     const mx = (x1 + x2) / 2;
@@ -1894,24 +1461,32 @@ function drawLines() {
       m.type === 'second' ? 'svg-line-second-m' :
       m.type === 'secondary' ? 'svg-line-secondary' : 'svg-line-primary';
 
-    svgEl('line', { x1, y1: y, x2, y2: y, class: lineClass });
+    addSvg(svgLines, 'line', { x1, y1: y, x2, y2: y, class: lineClass });
 
-    // Label pilletje
-    const pillW = Math.max(24, m.label.length * 6.2 + 12);
+    const pillW = Math.min(x2 - x1 - 8, Math.max(28, m.label.length * 6.3 + 14));
     const pillCls =
       m.type === 'cousin' ? 'svg-pill-cousin' :
       m.type === 'second' ? 'svg-pill-second' : 'svg-pill-bg';
-    svgEl('rect', { x: mx - pillW / 2, y: y - 9, width: pillW, height: 18, rx: 9, class: pillCls });
-    svgEl('text', { x: mx, y: y, class: 'svg-pill-text' }, m.label);
 
-    marriagePoints[m.id] = { x: mx, y: y + 9, bottomRef: Math.max(left.bottom, right.bottom) };
+    addSvg(svgLabels, 'rect', { x: mx - pillW / 2, y: y - 10, width: pillW, height: 20, rx: 10, class: pillCls });
+    addSvg(svgLabels, 'text', { x: mx, y: y, class: 'svg-pill-text' }, m.label);
+
+    let stemStartY = y + 10;
+    if (m.sub) {
+      addSvg(svgLabels, 'text', {
+        x: mx, y: y + 20,
+        class: 'svg-sub-text ' + (m.type === 'cousin' ? 'svg-sub-cousin' : '')
+      }, m.sub);
+      stemStartY = y + 28;
+    }
+
+    marriagePoints[m.id] = { x: mx, y: stemStartY };
   });
 
-  // 2. Ouder-kindlijnen (orthogonaal zonder kruisingen)
-  PARENT_CHILD.forEach((rel, idx) => {
+  // 2. Ouder-kindlijnen (orthogonaal in de open gangen tussen de kaarten)
+  PARENT_CHILD.forEach(rel => {
     const mp = marriagePoints[rel.marriage];
     if (!mp) return;
-
     const visibleChildren = rel.children.map(cid => ({ id: cid, b: box(cid) })).filter(c => c.b);
     if (!visibleChildren.length) return;
 
@@ -1920,32 +1495,30 @@ function drawLines() {
       rel.type === 'secondary' ? 'svg-line-secondary' : 'svg-line-primary';
 
     const minChildY = Math.min(...visibleChildren.map(c => c.b.y));
-    // Kleine verticale staffeling bij meerdere parallelle takken op dezelfde rij
-    const busOffset = rel.type === 'second' ? 16 : 24;
-    const busY = minChildY - busOffset;
+    const busY = minChildY - (rel.busOffset || 28);
 
-    // Lijn vanaf huwelijksknooppunt naar de horizontale kind-bus
-    const pathParts = [`M ${mp.x} ${mp.y} L ${mp.x} ${busY}`];
-
+    const parts = [`M ${mp.x} ${mp.y} L ${mp.x} ${busY}`];
     const xs = visibleChildren.map(c => c.b.cx);
     const minX = Math.min(mp.x, ...xs);
     const maxX = Math.max(mp.x, ...xs);
+    if (maxX - minX > 1) parts.push(`M ${minX} ${busY} L ${maxX} ${busY}`);
+    visibleChildren.forEach(c => parts.push(`M ${c.b.cx} ${busY} L ${c.b.cx} ${c.b.y}`));
 
-    if (maxX - minX > 1) {
-      pathParts.push(`M ${minX} ${busY} L ${maxX} ${busY}`);
-    }
-
-    visibleChildren.forEach(c => {
-      pathParts.push(`M ${c.b.cx} ${busY} L ${c.b.cx} ${c.b.y}`);
-    });
-
-    svgEl('path', { d: pathParts.join(' '), class: lineClass });
+    addSvg(svgLines, 'path', { d: parts.join(' '), class: lineClass });
   });
+
+  updateScaleBox();
 }
 
-/* =========================================================
-   INTERACTIE: MODAL, FOTO-UPLOAD, NAVIGATIE & EXPORT
-   ========================================================= */
+function updateScaleBox() {
+  const stage = document.getElementById('tree-stage');
+  const scaleBox = document.getElementById('tree-scale-box');
+  if (!stage || !scaleBox) return;
+  scaleBox.style.width = Math.ceil(stage.offsetWidth * currentZoom) + 'px';
+  scaleBox.style.height = Math.ceil(stage.offsetHeight * currentZoom) + 'px';
+}
+
+/* Modal & Lightbox */
 function openPerson(pid) {
   const p = PEOPLE[pid];
   if (!p) return;
@@ -1953,20 +1526,17 @@ function openPerson(pid) {
   const color = BRANCH_COLORS[p.branch] || '#2c4a6e';
   const photo = window.EMBEDDED_PHOTOS[pid];
 
-  const modalCard = document.getElementById('modal-card');
-  modalCard.style.borderTopColor = color;
-
+  document.getElementById('modal-card').style.borderTopColor = color;
   const av = document.getElementById('modal-avatar');
   av.style.color = color;
-  av.innerHTML = photo
-    ? `<img src="${photo.dataUrl}" alt="${escapeHTML(p.name)}">`
-    : escapeHTML(p.initials);
+  av.innerHTML = photo ? `<img src="${photo.dataUrl}" alt="${escapeHTML(p.name)}">` : escapeHTML(p.initials);
 
   document.getElementById('modal-title').textContent = p.name;
   document.getElementById('modal-badges').innerHTML = `
     <span class="badge ${st.cls}">${st.text}</span>
     <span class="badge badge-role">Generatie ${p.gen}</span>
-    ${p.isHalf ? '<span class="badge badge-half">Halfbroer/-zus (2e huw. Jetje Alter)</span>' : ''}
+    ${p.isHalf ? '<span class="badge badge-half">Halfsib (2e huw. Jetje Alter)</span>' : ''}
+    ${p.roleTag ? `<span class="badge badge-half">${escapeHTML(p.roleTag)}</span>` : ''}
   `;
 
   const addrs = p.addresses.map(a => `<li>${escapeHTML(a)}</li>`).join('');
@@ -1976,6 +1546,24 @@ function openPerson(pid) {
     return `<li><a href="#doc-${sid}" onclick="closeModal(); focusDoc('${sid}')" style="color:#2c4a6e;font-weight:600;">[${sid}] ${escapeHTML(d.title)}</a> — <span style="color:var(--muted);">${escapeHTML(d.date)}</span></li>`;
   }).join('');
 
+  const thumbs = [];
+  p.sources.forEach(sid => {
+    const d = ARCHIVES.find(x => x.id === sid);
+    if (!d) return;
+    d.files.forEach((f, idx) => {
+      const src = getScanSrc(f.filename);
+      thumbs.push(`
+        <div class="modal-scan-thumb">
+          <img src="${escapeHTML(src)}" alt="${escapeHTML(f.label)}"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+               onclick="openLightbox('${d.id}', ${idx})">
+          <div style="display:none;padding:12px 4px;background:#f5f2eb;border-radius:4px;margin-bottom:4px;">[${d.id}]</div>
+          <div><strong>[${d.id}]</strong> ${escapeHTML(f.label)}</div>
+        </div>
+      `);
+    });
+  });
+
   document.getElementById('modal-body').innerHTML = `
     <div class="detail-grid">
       <div class="detail-item"><label>Geboren</label>${escapeHTML(p.birth)}</div>
@@ -1983,63 +1571,65 @@ function openPerson(pid) {
       <div class="detail-item"><label>Beroep</label>${escapeHTML(p.occupation)}</div>
       <div class="detail-item"><label>Kerkgenootschap</label>${escapeHTML(p.religion)}</div>
     </div>
-
     <div class="detail-item" style="margin-bottom:0.8rem;">
       <label>Betrouwbaarheid &amp; bronverificatie</label>
       <div>${escapeHTML(p.reliabilityNote)}</div>
     </div>
-
     <div class="detail-item" style="margin-bottom:0.8rem;">
       <label>Aantekeningen</label>
       <div>${escapeHTML(p.notes)}</div>
     </div>
-
     <div class="detail-item" style="margin-bottom:0.8rem;">
       <label>Bekende woonadressen</label>
       <ul style="margin:0.25rem 0 0; padding-left:1.1rem;">${addrs}</ul>
     </div>
-
+    ${thumbs.length ? `
+      <div class="detail-item" style="margin-bottom:0.8rem;">
+        <label>Gekoppelde archiefscans (klik om te vergroten)</label>
+        <div class="modal-scan-strip">${thumbs.join('')}</div>
+      </div>
+    ` : ''}
     <div class="photo-upload-box">
       <strong>Portretfoto op dit kaartje:</strong>
-      ${photo
-        ? `<div style="margin-top:0.3rem;">Ingesloten foto — <em>${escapeHTML(photo.caption || 'Onbekende beschrijving')}</em> (${escapeHTML(photo.year || 'jaartal onbekend')}, bron: ${escapeHTML(photo.origin || 'onbekend')})</div>`
-        : `<div style="margin-top:0.25rem;color:var(--muted);">Er is nog geen portretfoto geüpload voor deze persoon. Voeg hieronder optioneel een foto toe (wordt als base64 ingesloten bij exporteren):</div>`
-      }
-      <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.45rem;">
+      <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.4rem;">
         <input type="text" id="photo-year-${pid}" placeholder="Jaartal (bijv. ca. 1930)" value="${escapeHTML(photo?.year || '')}" style="padding:0.28rem 0.45rem;border:1px solid #cfc8ba;border-radius:5px;font-size:0.78rem;width:140px;">
         <input type="text" id="photo-origin-${pid}" placeholder="Herkomst / collectie" value="${escapeHTML(photo?.origin || '')}" style="padding:0.28rem 0.45rem;border:1px solid #cfc8ba;border-radius:5px;font-size:0.78rem;flex:1;min-width:150px;">
       </div>
-      <input type="file" accept="image/*" onchange="uploadPortrait('${pid}', this)">
+      <input type="file" accept="image/*" style="margin-top:0.4rem;" onchange="uploadPortrait('${pid}', this)">
     </div>
-
     <div class="detail-item">
-      <label>Gekoppelde archiefstukken</label>
+      <label>Verwijzingen naar archiefstukken</label>
       <ul style="margin:0.3rem 0 0; padding-left:1.1rem;">${linkedDocs}</ul>
     </div>
   `;
-
   document.getElementById('modal-backdrop').classList.add('open');
 }
 
-function closeModal() {
-  document.getElementById('modal-backdrop').classList.remove('open');
+function closeModal() { document.getElementById('modal-backdrop').classList.remove('open'); }
+document.getElementById('modal-backdrop').addEventListener('click', e => { if (e.target.id === 'modal-backdrop') closeModal(); });
+
+function openLightbox(docId, fileIdx) {
+  const doc = ARCHIVES.find(d => d.id === docId);
+  if (!doc || !doc.files[fileIdx]) return;
+  const f = doc.files[fileIdx];
+  document.getElementById('lb-title').textContent = `[${doc.id}] ${doc.title} — ${f.label}`;
+  document.getElementById('lb-sub').textContent = `Bestand: ${f.filename} · ${doc.date}`;
+  document.getElementById('lb-img').src = getScanSrc(f.filename);
+  document.getElementById('lightbox').classList.add('open');
 }
-document.getElementById('modal-backdrop').addEventListener('click', e => {
-  if (e.target.id === 'modal-backdrop') closeModal();
-});
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+function closeLightbox() { document.getElementById('lightbox').classList.remove('open'); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeLightbox(); closeModal(); } });
 
 function uploadPortrait(pid, input) {
   const file = input.files && input.files[0];
   if (!file) return;
   const reader = new FileReader();
   reader.onload = ev => {
-    const year = document.getElementById('photo-year-' + pid)?.value || 'jaartal onbekend';
-    const origin = document.getElementById('photo-origin-' + pid)?.value || 'familiecollectie';
     window.EMBEDDED_PHOTOS[pid] = {
       dataUrl: ev.target.result,
       caption: PEOPLE[pid].name,
-      year, origin
+      year: document.getElementById('photo-year-' + pid)?.value || 'jaartal onbekend',
+      origin: document.getElementById('photo-origin-' + pid)?.value || 'familiecollectie'
     };
     renderCards();
     requestAnimationFrame(drawLines);
@@ -2048,25 +1638,11 @@ function uploadPortrait(pid, input) {
   reader.readAsDataURL(file);
 }
 
-function uploadScan(docId, input) {
-  const file = input.files && input.files[0];
-  if (!file) return;
-  const reader = new FileReader();
-  reader.onload = ev => {
-    window.EMBEDDED_SCANS[docId] = ev.target.result;
-    renderArchives();
-    focusDoc(docId);
-  };
-  reader.readAsDataURL(file);
-}
-
 function focusDoc(sid) {
   const el = document.getElementById('doc-' + sid);
   if (!el) return;
   el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  el.classList.remove('highlight-pulse');
-  void el.offsetWidth;
-  el.classList.add('highlight-pulse');
+  el.classList.remove('highlight-pulse'); void el.offsetWidth; el.classList.add('highlight-pulse');
   setTimeout(() => el.classList.remove('highlight-pulse'), 2200);
 }
 
@@ -2077,45 +1653,36 @@ function focusPerson(pid) {
     const el = document.getElementById('card-' + pid);
     if (!el) return;
     el.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'center' });
-    el.classList.remove('highlight-pulse');
-    void el.offsetWidth;
-    el.classList.add('highlight-pulse');
+    el.classList.remove('highlight-pulse'); void el.offsetWidth; el.classList.add('highlight-pulse');
     setTimeout(() => el.classList.remove('highlight-pulse'), 2200);
   });
 }
 
 function setMode(mode) {
   currentMode = mode;
-  const stage = document.getElementById('tree-stage');
-  stage.classList.toggle('mode-direct', mode === 'direct');
+  document.getElementById('tree-stage').classList.toggle('mode-direct', mode === 'direct');
   document.getElementById('btn-direct').classList.toggle('active', mode === 'direct');
   document.getElementById('btn-full').classList.toggle('active', mode === 'full');
   requestAnimationFrame(() => requestAnimationFrame(drawLines));
 }
 
 function changeZoom(delta) {
-  currentZoom = Math.min(1.3, Math.max(0.55, +(currentZoom + delta).toFixed(2)));
+  currentZoom = Math.min(1.3, Math.max(0.45, +(currentZoom + delta).toFixed(2)));
   applyZoom();
 }
-function resetZoom() {
-  currentZoom = 1;
-  applyZoom();
-}
+function resetZoom() { currentZoom = 1; applyZoom(); }
 function applyZoom() {
   const stage = document.getElementById('tree-stage');
   stage.style.transform = `scale(${currentZoom})`;
   document.getElementById('zoom-label').textContent = Math.round(currentZoom * 100) + '%';
-  requestAnimationFrame(drawLines);
+  updateScaleBox();
 }
 
 function exportStandaloneHTML() {
   const clone = document.documentElement.cloneNode(true);
-  // Sluit modal in export
-  const mb = clone.querySelector('#modal-backdrop');
-  if (mb) mb.classList.remove('open');
-  // Verwijder eventueel eerder geinjecteerde data-script
-  const oldState = clone.querySelector('#embedded-user-media');
-  if (oldState) oldState.remove();
+  clone.querySelector('#modal-backdrop')?.classList.remove('open');
+  clone.querySelector('#lightbox')?.classList.remove('open');
+  clone.querySelector('#embedded-user-media')?.remove();
 
   const stateScript = document.createElement('script');
   stateScript.id = 'embedded-user-media';
@@ -2125,18 +1692,18 @@ function exportStandaloneHTML() {
   const blob = new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = 'stamboom_geverifieerd_vandenkerkhoff_degroot.html';
+  a.download = 'stamboom_compleet_met_scans.html';
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1500);
 }
 
-/* Initialisatie */
 window.addEventListener('DOMContentLoaded', () => {
   renderCards();
   renderArchives();
   renderAuditTable();
   requestAnimationFrame(() => requestAnimationFrame(drawLines));
 });
+window.addEventListener('load', () => requestAnimationFrame(drawLines));
 window.addEventListener('resize', () => requestAnimationFrame(drawLines));
 </script>
 </body>
