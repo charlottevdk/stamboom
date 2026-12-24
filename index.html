@@ -1415,6 +1415,70 @@ const PEOPLE = [
     sources: ["R6", "N1", "K1", "K2", "OA-HUA1945", "VHV"]
   },
   {
+    id: "willem_vdk_jr", gen: 3, x: 30, y: 656, branch: "vdk", group: "vdk-stam",
+    name: "Willem van den Kerkhoff", dates: "01-08-1896 – ?", religion: "Ned. Herv.",
+    tier: "Primair archief",
+    birth: "1 augustus 1896, Rotterdam", death: "Onbekend",
+    occupation: "Timmerman",
+    addresses: ["Assendelftstraat 5 / Schoutenstraat, Rotterdam"],
+    notes: "Oudste broer van Jacobus ('Koos') van den Kerkhoff (zoon van Petrus Martinus van den Kerkhoff & Cornelia Alida Lobensteijn). Gehuwd op 2 november 1921 (eigen gezinskaart 02-11-1921).",
+    sources: ["R6"]
+  },
+  {
+    id: "hendrika_vdk", gen: 3, x: 248, y: 656, branch: "vdk", group: "vdk-stam",
+    name: "Hendrika Wilhelmina van den Kerkhoff", dates: "05-09-1897 – ?", religion: "Ned. Herv.",
+    tier: "Primair archief",
+    birth: "5 september 1897, Rotterdam", death: "Onbekend",
+    occupation: "Dagdienstbode",
+    addresses: ["Rotterdam", "Bergen op Zoom (1922–1923)"],
+    notes: "Oudste zus van Jacobus ('Koos') van den Kerkhoff. Vertrok o.a. op 16 oktober 1922 naar Bergen op Zoom, keerde op 1 mei 1923 terug naar Rotterdam en kreeg op 7 juli 1924 een eigen gezinskaart.",
+    sources: ["R6"]
+  },
+  {
+    id: "anthonius_vdk", gen: 3, x: 30, y: 762, branch: "vdk", group: "vdk-stam",
+    name: "Anthonius van den Kerkhoff", dates: "08-01-1900 – 06-08-1900", religion: "Ned. Herv.",
+    tier: "Primair archief",
+    birth: "8 januari 1900, Rotterdam", death: "6 augustus 1900, Rotterdam (7 maanden oud)",
+    notes: "Jongere broer van Jacobus ('Koos') van den Kerkhoff; overleed als baby van zeven maanden in Rotterdam.",
+    sources: ["R6"]
+  },
+  {
+    id: "julianus_vdk", gen: 3, x: 248, y: 762, branch: "vdk", group: "vdk-stam",
+    name: "Julianus Jacobus van den Kerkhoff", dates: "20-08-1901 – 01-02-1925", religion: "Ned. Herv.",
+    tier: "Primair archief",
+    birth: "20 augustus 1901, Rotterdam", death: "1 februari 1925, Schiedam (23 jr.)",
+    notes: "Jongere broer van Jacobus ('Koos') van den Kerkhoff; vernoemd naar moeders broer Julianus Jacobus Lobensteijn. Overleed op 23-jarige leeftijd in Schiedam.",
+    sources: ["R6"]
+  },
+  {
+    id: "johanna1_vdk", gen: 3, x: 30, y: 868, branch: "vdk", group: "vdk-stam",
+    name: "Johanna Cornelia van den Kerkhoff (I)", dates: "30-04-1903 – 20-10-1903", religion: "Ned. Herv.",
+    tier: "Primair archief",
+    birth: "30 april 1903, Rotterdam", death: "20 oktober 1903, Rotterdam (5 maanden oud)",
+    notes: "Jongere zus van Jacobus ('Koos') van den Kerkhoff; overleed als baby van vijf maanden. Haar jongste zus geboren in 1906 kreeg opnieuw de naam Johanna Cornelia.",
+    sources: ["R6"]
+  },
+  {
+    id: "petrus_vdk_jr", gen: 3, x: 248, y: 868, branch: "vdk", group: "vdk-stam",
+    name: "Petrus Martinus van den Kerkhoff (jr.)", dates: "01-06-1904 – ?", religion: "Ned. Herv.",
+    tier: "Primair archief",
+    birth: "1 juni 1904, Rotterdam", death: "Onbekend",
+    occupation: "Timmerman",
+    addresses: ["Rotterdam", "Velsen / IJmuiden, Planciusstraat 20 (dec. 1926)"],
+    notes: "Jongere broer van Jacobus ('Koos') van den Kerkhoff; timmerman net als zijn vader en broers Willem en Koos. Kreeg op 30 november 1929 een eigen gezinskaart in Rotterdam.",
+    sources: ["R6"]
+  },
+  {
+    id: "johanna2_vdk", gen: 3, x: 30, y: 974, branch: "vdk", group: "vdk-stam",
+    name: "Johanna Cornelia van den Kerkhoff (II)", dates: "03-12-1906 – ?", religion: "Ned. Herv.",
+    tier: "Primair archief",
+    birth: "3 december 1906, Rotterdam", death: "Onbekend",
+    occupation: "Naaister",
+    addresses: ["Rotterdam", "Velsen / IJmuiden, Planciusstraat 20 (1930)"],
+    notes: "Jongste zus van Jacobus ('Koos') van den Kerkhoff. Verbleef in 1930 korte tijd in IJmuiden en huwde op 29 april 1936 in Rotterdam met Johannes Broeder (overgeschreven naar G.K. Johannes Broeder).",
+    sources: ["R6"]
+  },
+  {
     id: "breggitha_stam", gen: 3, x: 480, y: 530, branch: "stam", group: "vdk-stam", ww2Survivor: true,
     name: "Breggitha Engelina Stam", dates: "29-05-1893 – 09-12-1977", religion: "R.C. (ouderlijk gezin)",
     tier: "Primair archief",
@@ -1689,7 +1753,7 @@ const DESCENTS = [
   { p1: "jacobus_lobensteijn", p2: "hendrika_vdbos", children: ["cornelia_lobensteijn"], type: "first", dropY: 312 },
   { p1: "eliazar_alter_sr", p2: "saartje_kuijt", children: ["jetje_alter", "noach_alter"], type: "first", dropY: 306 },
   { p1: "meijer_d_alter", p2: "rebecca_crevel", children: ["sophia_alter"], type: "first", dropY: 312 },
-  { p1: "petrus_vdk", p2: "cornelia_lobensteijn", children: ["koos_vdk"], type: "first", dropY: 482 },
+  { p1: "petrus_vdk", p2: "cornelia_lobensteijn", children: ["koos_vdk"], spineChildren: ["willem_vdk_jr", "hendrika_vdk", "anthonius_vdk", "julianus_vdk", "johanna1_vdk", "petrus_vdk_jr", "johanna2_vdk"], spineX: 233, type: "first", dropY: 482 },
   { p1: "jozef_stam", p2: "grietje_hopman", children: ["breggitha_stam"], type: "first", dropY: 494 },
   { p1: "abraham_degroot", p2: "jetje_alter", children: ["eliazar_degroot"], subChildren: ["duifje_degroot", "sara1_degroot", "sara2_degroot", "emanuel_degroot", "izaak_degroot", "samuel_degroot", "anna_degroot"], trunkX: 1234, subDropY: 636, type: "first", dropY: 482 },
   { p1: "jetje_alter", p2: "machiel_mok", children: ["sophie_mok", "marcus_mok"], type: "second", dropY: 496 },
@@ -1923,6 +1987,7 @@ function renderTree() {
 
     const childXs = d.children.map(cid => peopleMap[cid].x + CARD_W / 2);
     if (d.subChildren && d.subChildren.length && d.trunkX) childXs.push(d.trunkX);
+    if (d.spineChildren && d.spineChildren.length && d.spineX) childXs.push(d.spineX);
     const minX = Math.min(midX, ...childXs);
     const maxX = Math.max(midX, ...childXs);
     svgHtml += `<line x1="${minX}" y1="${d.dropY}" x2="${maxX}" y2="${d.dropY}" stroke="${stroke}" stroke-width="2"${dash}/>`;
@@ -1945,6 +2010,18 @@ function renderTree() {
         svgHtml += `<line x1="${cx}" y1="${d.subDropY}" x2="${cx}" y2="${c.y}" stroke="${stroke}" stroke-width="2"${dash}/>`;
       });
     }
+
+    if (d.spineChildren && d.spineChildren.length && d.spineX) {
+      const spYs = d.spineChildren.map(cid => peopleMap[cid].y + CARD_H / 2);
+      const maxSpY = Math.max(...spYs);
+      svgHtml += `<line x1="${d.spineX}" y1="${d.dropY}" x2="${d.spineX}" y2="${maxSpY}" stroke="${stroke}" stroke-width="2"${dash}/>`;
+      d.spineChildren.forEach(cid => {
+        const c = peopleMap[cid];
+        const cy = c.y + CARD_H / 2;
+        const targetX = c.x + CARD_W < d.spineX ? (c.x + CARD_W) : c.x;
+        svgHtml += `<line x1="${d.spineX}" y1="${cy}" x2="${targetX}" y2="${cy}" stroke="${stroke}" stroke-width="2"${dash}/>`;
+      });
+    }
   });
 
   svg.innerHTML = svgHtml;
@@ -1953,7 +2030,8 @@ function renderTree() {
   const q = state.search.trim().toLowerCase();
   let html = "";
   genLabels.forEach(g => {
-    html += `<div class="gen-band" style="top:${g.y}px;"><span class="gen-tag">${g.text}</span></div>`;
+    const tagLeft = (g.y === 815 || g.y === 981) ? " style=\"left:490px;\"" : "";
+    html += `<div class="gen-band" style="top:${g.y}px;"><span class="gen-tag"${tagLeft}>${g.text}</span></div>`;
   });
 
   PEOPLE.forEach(p => {
@@ -2997,6 +3075,52 @@ const EN_PEOPLE = {
     birth: "19 January 1905, Delft",
     death: "10 September 1943, Auschwitz (murdered, age 38)",
     notes: "Youngest sister of Eliazar de Groot (daughter of Abraham de Groot & Jetje Alter). Married Levi van Wittene (1902–1941) on 10 May 1933. Murdered in Auschwitz on 10 September 1943 together with her young son Ruben van Wittene (1936–1943) and eldest sister Duifje. See Digital Jewish Monument (joodsmonument.nl/nl/page/216575/anna-van-wittene-de-groot)."
+  },
+  willem_vdk_jr: {
+    tier: "Primary archive",
+    birth: "1 August 1896, Rotterdam",
+    death: "Unknown",
+    occupation: "Carpenter (timmerman)",
+    notes: "Eldest brother of Jacobus ('Koos') van den Kerkhoff (son of Petrus Martinus van den Kerkhoff & Cornelia Alida Lobensteijn). Married on 2 November 1921 (own Rotterdam family card 02-11-1921)."
+  },
+  hendrika_vdk: {
+    tier: "Primary archive",
+    birth: "5 September 1897, Rotterdam",
+    death: "Unknown",
+    occupation: "Day domestic servant (dagdienstbode)",
+    notes: "Eldest sister of Jacobus ('Koos') van den Kerkhoff. Moved to Bergen op Zoom on 16 October 1922, returned to Rotterdam on 1 May 1923, and received her own family card on 7 July 1924."
+  },
+  anthonius_vdk: {
+    tier: "Primary archive",
+    birth: "8 January 1900, Rotterdam",
+    death: "6 August 1900, Rotterdam (7 months old)",
+    notes: "Younger brother of Jacobus ('Koos') van den Kerkhoff; died in infancy at seven months old in Rotterdam."
+  },
+  julianus_vdk: {
+    tier: "Primary archive",
+    birth: "20 August 1901, Rotterdam",
+    death: "1 February 1925, Schiedam (age 23)",
+    notes: "Younger brother of Jacobus ('Koos') van den Kerkhoff; named after his maternal uncle Julianus Jacobus Lobensteijn. Died at age 23 in Schiedam."
+  },
+  johanna1_vdk: {
+    tier: "Primary archive",
+    birth: "30 April 1903, Rotterdam",
+    death: "20 October 1903, Rotterdam (5 months old)",
+    notes: "Younger sister of Jacobus ('Koos') van den Kerkhoff; died in infancy at five months old. Her youngest sister born in 1906 was again named Johanna Cornelia."
+  },
+  petrus_vdk_jr: {
+    tier: "Primary archive",
+    birth: "1 June 1904, Rotterdam",
+    death: "Unknown",
+    occupation: "Carpenter (timmerman)",
+    notes: "Younger brother of Jacobus ('Koos') van den Kerkhoff; carpenter like his father and brothers Willem and Koos. Received his own Rotterdam family card on 30 November 1929."
+  },
+  johanna2_vdk: {
+    tier: "Primary archive",
+    birth: "3 December 1906, Rotterdam",
+    death: "Unknown",
+    occupation: "Seamstress (naaister)",
+    notes: "Youngest sister of Jacobus ('Koos') van den Kerkhoff. Lived briefly in IJmuiden in 1930 and married Johannes Broeder on 29 April 1936 in Rotterdam."
   }
 };
 
