@@ -184,20 +184,20 @@
     top: 0;
     left: 0;
     transform-origin: 0 0;
-    width: 2480px;
+    width: 3440px;
     height: 1310px;
   }
   #treeSvg {
     position: absolute;
     inset: 0;
-    width: 2480px;
+    width: 3440px;
     height: 1310px;
     pointer-events: none;
   }
   #treeNodes {
     position: absolute;
     inset: 0;
-    width: 2480px;
+    width: 3440px;
     height: 1310px;
   }
 
@@ -205,7 +205,7 @@
   .gen-band {
     position: absolute;
     left: 0;
-    width: 2480px;
+    width: 3440px;
     border-top: 1px dashed rgba(27,42,74,0.1);
     pointer-events: none;
   }
@@ -1015,7 +1015,7 @@
 
     <div class="tree-stage" id="treeStage">
       <div id="treeCanvas">
-        <svg id="treeSvg" viewBox="0 0 2480 1310" xmlns="http://www.w3.org/2000/svg"></svg>
+        <svg id="treeSvg" viewBox="0 0 3440 1310" xmlns="http://www.w3.org/2000/svg"></svg>
         <div id="treeNodes"></div>
       </div>
     </div>
@@ -1173,7 +1173,7 @@
 const PEOPLE = [
   // GEN 0
   {
-    id: "willem_vdk", gen: 0, x: 60, y: 34, branch: "vdk", group: "vdk-stam", uncertain: true,
+    id: "willem_vdk", gen: 0, x: 1020, y: 34, branch: "vdk", group: "vdk-stam", uncertain: true,
     name: "Willem van den Kerkhoff", dates: "19e eeuw", religion: "R.K. (waarschijnlijk)",
     tier: "Secundair / akten op te vragen",
     birth: "Onbekend (regio Zeeland / West-Brabant)", death: "Onbekend",
@@ -1182,7 +1182,7 @@ const PEOPLE = [
     sources: ["OA-Jordans"]
   },
   {
-    id: "johanna_aazen", gen: 0, x: 266, y: 34, branch: "vdk", group: "vdk-stam", uncertain: true,
+    id: "johanna_aazen", gen: 0, x: 1226, y: 34, branch: "vdk", group: "vdk-stam", uncertain: true,
     name: "Johanna Cornelia Aazen (Haazé)", dates: "19e eeuw", religion: "Onbekend",
     tier: "Secundair / akten op te vragen",
     birth: "Onbekend", death: "Onbekend",
@@ -1190,7 +1190,7 @@ const PEOPLE = [
     sources: ["OA-Jordans"]
   },
   {
-    id: "engel_stam", gen: 0, x: 620, y: 34, branch: "stam", group: "vdk-stam",
+    id: "engel_stam", gen: 0, x: 1580, y: 34, branch: "stam", group: "vdk-stam",
     name: "Engel Stam", dates: "19e eeuw", religion: "R.K.",
     tier: "Primair archief",
     birth: "Egmond aan Zee (regio)", death: "Onbekend",
@@ -1198,7 +1198,7 @@ const PEOPLE = [
     sources: ["OA-NHA1899"]
   },
   {
-    id: "ariaantje_duin", gen: 0, x: 826, y: 34, branch: "stam", group: "vdk-stam",
+    id: "ariaantje_duin", gen: 0, x: 1786, y: 34, branch: "stam", group: "vdk-stam",
     name: "Ariaantje van Duin", dates: "19e eeuw", religion: "R.K.",
     tier: "Primair archief",
     birth: "Onbekend", death: "Onbekend",
@@ -1206,7 +1206,7 @@ const PEOPLE = [
     sources: ["OA-NHA1899"]
   },
   {
-    id: "david_e_alter", gen: 0, x: 1640, y: 34, branch: "degroot", group: "degroot-alter",
+    id: "david_e_alter", gen: 0, x: 2600, y: 34, branch: "degroot", group: "degroot-alter",
     name: "David Eliazar Alter", dates: "† vóór dec. 1871", religion: "N.I.",
     tier: "Primair archief",
     birth: "Vroege 19e eeuw", death: "Vóór 06-12-1871",
@@ -1214,7 +1214,7 @@ const PEOPLE = [
     sources: ["H3", "H5"]
   },
   {
-    id: "sophia_snoek", gen: 0, x: 1846, y: 34, branch: "degroot", group: "degroot-alter",
+    id: "sophia_snoek", gen: 0, x: 2806, y: 34, branch: "degroot", group: "degroot-alter",
     name: "Sophia Snoek", dates: "leefde dec. 1871", religion: "N.I.",
     tier: "Primair archief",
     birth: "Vroege 19e eeuw", death: "Tussen dec. 1871 en jan. 1923",
@@ -1222,7 +1222,7 @@ const PEOPLE = [
     sources: ["H3", "H5"]
   },
   {
-    id: "abraham_crevel", gen: 0, x: 2060, y: 34, branch: "degroot", group: "degroot-alter",
+    id: "abraham_crevel", gen: 0, x: 3020, y: 34, branch: "degroot", group: "degroot-alter",
     name: "Abraham van Crevel", dates: "leefde dec. 1871", religion: "N.I.",
     tier: "Primair archief",
     birth: "Vroege 19e eeuw", death: "Na dec. 1871",
@@ -1231,7 +1231,7 @@ const PEOPLE = [
     sources: ["H3"]
   },
   {
-    id: "johanna_levi", gen: 0, x: 2266, y: 34, branch: "degroot", group: "degroot-alter",
+    id: "johanna_levi", gen: 0, x: 3226, y: 34, branch: "degroot", group: "degroot-alter",
     name: "Johanna Meijer Levi", dates: "† vóór dec. 1871", religion: "N.I.",
     tier: "Primair archief",
     birth: "Vroege 19e eeuw", death: "Vóór 06-12-1871",
@@ -1241,7 +1241,7 @@ const PEOPLE = [
 
   // GEN I
   {
-    id: "jacobus_lobensteijn", gen: 1, x: 285, y: 188, branch: "vdk", group: "vdk-stam",
+    id: "jacobus_lobensteijn", gen: 1, x: 1245, y: 188, branch: "vdk", group: "vdk-stam",
     name: "Jacobus Lobensteijn", dates: "12-02-1837 – 1911*", religion: "Ned. Herv.",
     tier: "Primair archief",
     birth: "12 februari 1837, Schoonhoven", death: "Onbekend primair (sec.: 03-08-1911)",
@@ -1252,7 +1252,7 @@ const PEOPLE = [
     sources: ["R7", "OA-HGA1903", "OA-SMH1840"]
   },
   {
-    id: "hendrika_vdbos", gen: 1, x: 491, y: 188, branch: "vdk", group: "vdk-stam",
+    id: "hendrika_vdbos", gen: 1, x: 1451, y: 188, branch: "vdk", group: "vdk-stam",
     name: "Hendrika Wilhelmina van den Bos", dates: "24-11-1837 – 1915*", religion: "Ned. Herv.",
     tier: "Primair archief",
     birth: "24 november 1837", death: "Onbekend primair (sec.: 05-05-1915)",
@@ -1261,7 +1261,7 @@ const PEOPLE = [
     sources: ["R7", "OA-HGA1903"]
   },
   {
-    id: "eliazar_alter_sr", gen: 1, x: 1230, y: 188, branch: "degroot", group: "degroot-alter",
+    id: "eliazar_alter_sr", gen: 1, x: 2190, y: 188, branch: "degroot", group: "degroot-alter",
     name: "Eliazar Alter", dates: "ca. 1837 – 1917", religion: "N.I.",
     tier: "Primair archief",
     birth: "ca. 01-01-1837", death: "11-01-1917 (begr. Den Haag–Wassenaar 174/a12-33)",
@@ -1271,7 +1271,7 @@ const PEOPLE = [
     sources: ["R3", "H1", "G2", "JM-Israel"]
   },
   {
-    id: "saartje_kuijt", gen: 1, x: 1436, y: 188, branch: "degroot", group: "degroot-alter",
+    id: "saartje_kuijt", gen: 1, x: 2396, y: 188, branch: "degroot", group: "degroot-alter",
     name: "Saartje Kuijt / Kuit", dates: "1835 – 1914", religion: "N.I.",
     tier: "Primair archief",
     birth: "16-02-1835 (sec.)", death: "07-10-1914 (sec.)",
@@ -1279,7 +1279,7 @@ const PEOPLE = [
     sources: ["R3", "H1", "G2"]
   },
   {
-    id: "meijer_d_alter", gen: 1, x: 1745, y: 188, branch: "degroot", group: "degroot-alter",
+    id: "meijer_d_alter", gen: 1, x: 2705, y: 188, branch: "degroot", group: "degroot-alter",
     name: "Meijer David Alter", dates: "ca. 1846 – 09-01-1923", religion: "N.I.",
     tier: "Primair archief",
     birth: "ca. 1846, Den Haag", death: "9 januari 1923 (20:30), Den Haag (akte 122, 76 jr.)",
@@ -1289,7 +1289,7 @@ const PEOPLE = [
     sources: ["H3", "H5", "H1", "H7"]
   },
   {
-    id: "rebecca_crevel", gen: 1, x: 2055, y: 188, branch: "degroot", group: "degroot-alter",
+    id: "rebecca_crevel", gen: 1, x: 3015, y: 188, branch: "degroot", group: "degroot-alter",
     name: "Rebecca van Crevel", dates: "ca. 1847 – na 09-01-1923", religion: "N.I.",
     tier: "Primair archief",
     birth: "ca. 1847, Voorschoten", death: "Na 9 januari 1923 (leefde nog bij overlijden Meijer David)",
@@ -1299,7 +1299,7 @@ const PEOPLE = [
 
   // GEN II
   {
-    id: "petrus_vdk", gen: 2, x: 75, y: 350, branch: "vdk", group: "vdk-stam",
+    id: "petrus_vdk", gen: 2, x: 1035, y: 350, branch: "vdk", group: "vdk-stam",
     name: "Petrus Martinus van den Kerkhoff", dates: "10-11-1860 – na 1925", religion: "R.K.",
     tier: "Primair archief",
     birth: "10 november 1860, Heinkenszand (Zeeland)", death: "Na 17-06-1925 (aanwezig op huwelijk Jacobus; sec.: ca. 1940)",
@@ -1310,7 +1310,7 @@ const PEOPLE = [
     sources: ["R6", "N1", "OA-SRT1903", "OA-SCH1925"]
   },
   {
-    id: "cornelia_lobensteijn", gen: 2, x: 281, y: 350, branch: "vdk", group: "vdk-stam",
+    id: "cornelia_lobensteijn", gen: 2, x: 1241, y: 350, branch: "vdk", group: "vdk-stam",
     name: "Cornelia Alida Lobensteijn", dates: "09-01-1872 – na 1925", religion: "Ned. Herv.",
     tier: "Primair archief",
     birth: "9 januari 1872, Rotterdam", death: "Na 17-06-1925 (aanwezig en ondertekende op huwelijk Jacobus)",
@@ -1319,7 +1319,7 @@ const PEOPLE = [
     sources: ["R6", "R7", "N1"]
   },
   {
-    id: "hendrika_kuijl", gen: 2, x: 535, y: 350, branch: "mok", group: "vdk-stam",
+    id: "hendrika_kuijl", gen: 2, x: 1495, y: 350, branch: "mok", group: "vdk-stam",
     name: "Hendrika Kuijl", dates: "16-08-1865 – ?", religion: "R.C.",
     tier: "Primair archief",
     birth: "16 augustus 1865, Heemskerk", death: "Onbekend",
@@ -1329,7 +1329,7 @@ const PEOPLE = [
     sources: ["N2", "N3", "OA-NHA1899"]
   },
   {
-    id: "jozef_stam", gen: 2, x: 741, y: 350, branch: "stam", group: "vdk-stam",
+    id: "jozef_stam", gen: 2, x: 1701, y: 350, branch: "stam", group: "vdk-stam",
     name: "Jozef / Jozeph Stam", dates: "14-03-1859 – na 1925", religion: "R.C.",
     tier: "Primair archief",
     birth: "14 maart 1859, Egmond aan Zee", death: "Na 17-06-1925 (66 jr., getuige bij Breggitha's huwelijk in Haarlem)",
@@ -1340,7 +1340,7 @@ const PEOPLE = [
     sources: ["N1", "N2", "N3", "N4", "N5", "OA-NHA1899"]
   },
   {
-    id: "grietje_hopman", gen: 2, x: 947, y: 350, branch: "stam", group: "vdk-stam", uncertain: true,
+    id: "grietje_hopman", gen: 2, x: 1907, y: 350, branch: "stam", group: "vdk-stam", uncertain: true,
     name: "Grietje / Margaretha Hopman", dates: "04-11-1862* – 21-04-1898", religion: "R.C.",
     tier: "Primair archief (jaartalcheck)",
     birth: "4 november 1862, Egmond aan Zee [N2–N5] (sec. bomen noemen 04-11-1852 — te checken)",
@@ -1349,7 +1349,7 @@ const PEOPLE = [
     sources: ["N1", "N2", "N4", "N5"]
   },
   {
-    id: "abraham_degroot", gen: 2, x: 1155, y: 350, branch: "degroot", group: "degroot-alter",
+    id: "abraham_degroot", gen: 2, x: 2115, y: 350, branch: "degroot", group: "degroot-alter",
     name: "Abraham de Groot", dates: "25-02-1866 – 11-05-1907", religion: "N.I.",
     tier: "Primair archief / G2",
     birth: "25 februari 1866, Den Haag", death: "11 mei 1907, Delft (begr. Joodse Begraafplaats Delft, graf 20/47)",
@@ -1359,7 +1359,7 @@ const PEOPLE = [
     sources: ["R1", "R3", "R4", "G1", "G2", "JM-Duifje", "JM-Anna", "JM-Sara"]
   },
   {
-    id: "jetje_alter", gen: 2, x: 1361, y: 350, branch: "degroot", group: "degroot-alter",
+    id: "jetje_alter", gen: 2, x: 2321, y: 350, branch: "degroot", group: "degroot-alter",
     name: "Jetje (Henriette) Alter", dates: "14-04-1871 – 28-12-1940", religion: "N.I.",
     tier: "Primair archief",
     birth: "14 april 1871 (23 Nissan 5631), Den Haag (akte 1041)",
@@ -1370,7 +1370,7 @@ const PEOPLE = [
     sources: ["R1", "R3", "R4", "G2"]
   },
   {
-    id: "machiel_mok", gen: 2, x: 1567, y: 350, branch: "mok", group: "degroot-alter", ww2Survivor: true,
+    id: "machiel_mok", gen: 2, x: 2527, y: 350, branch: "mok", group: "degroot-alter", ww2Survivor: true,
     name: "Machiel Mok", dates: "02-08-1887 – 06-10-1963", religion: "N.I.",
     tier: "Primair archief",
     birth: "2 augustus 1887, Haarlem", death: "6 oktober 1963, Rotterdam (overleefde WOII)",
@@ -1380,7 +1380,7 @@ const PEOPLE = [
     sources: ["R3", "R4", "G2", "JM-Marcus"]
   },
   {
-    id: "noach_alter", gen: 2, x: 1805, y: 350, branch: "degroot", group: "degroot-alter", ww2: true,
+    id: "noach_alter", gen: 2, x: 2765, y: 350, branch: "degroot", group: "degroot-alter", ww2: true,
     name: "Noach Alter", dates: "09-10-1873 – 05-03-1943", religion: "N.I.",
     tier: "Primair archief",
     birth: "9 oktober 1873, Den Haag", death: "5 maart 1943, Sobibor (vermoord, 69 jr.)",
@@ -1391,7 +1391,7 @@ const PEOPLE = [
     sources: ["H1", "R5", "JM-Sophia"]
   },
   {
-    id: "sophia_alter", gen: 2, x: 2011, y: 350, branch: "degroot", group: "degroot-alter", ww2: true,
+    id: "sophia_alter", gen: 2, x: 2971, y: 350, branch: "degroot", group: "degroot-alter", ww2: true,
     name: "Sophia Alter", dates: "26-09-1878 – 05-03-1943", religion: "N.I.",
     tier: "Primair archief",
     birth: "26 september 1878 (16:30), Den Haag (akte 3088; corrigeert 1876 op [F1/F2])",
@@ -1403,7 +1403,7 @@ const PEOPLE = [
 
   // GEN III
   {
-    id: "koos_vdk", gen: 3, x: 260, y: 530, branch: "vdk", group: "vdk-stam", ww2: true,
+    id: "koos_vdk", gen: 3, x: 1220, y: 530, branch: "vdk", group: "vdk-stam", ww2: true,
     name: "Jacobus ('Koos') van den Kerkhoff", dates: "10-10-1898 – 16-10-1942", religion: "Ned. Herv.",
     tier: "Primair archief",
     birth: "10 oktober 1898, Rotterdam",
@@ -1425,7 +1425,7 @@ const PEOPLE = [
     sources: ["R6"]
   },
   {
-    id: "hendrika_vdk", gen: 3, x: 248, y: 656, branch: "vdk", group: "vdk-stam",
+    id: "hendrika_vdk", gen: 3, x: 228, y: 656, branch: "vdk", group: "vdk-stam",
     name: "Hendrika Wilhelmina van den Kerkhoff", dates: "05-09-1897 – ?", religion: "Ned. Herv.",
     tier: "Primair archief",
     birth: "5 september 1897, Rotterdam", death: "Onbekend",
@@ -1435,7 +1435,7 @@ const PEOPLE = [
     sources: ["R6"]
   },
   {
-    id: "anthonius_vdk", gen: 3, x: 30, y: 762, branch: "vdk", group: "vdk-stam",
+    id: "anthonius_vdk", gen: 3, x: 426, y: 656, branch: "vdk", group: "vdk-stam",
     name: "Anthonius van den Kerkhoff", dates: "08-01-1900 – 06-08-1900", religion: "Ned. Herv.",
     tier: "Primair archief",
     birth: "8 januari 1900, Rotterdam", death: "6 augustus 1900, Rotterdam (7 maanden oud)",
@@ -1443,7 +1443,7 @@ const PEOPLE = [
     sources: ["R6"]
   },
   {
-    id: "julianus_vdk", gen: 3, x: 248, y: 762, branch: "vdk", group: "vdk-stam",
+    id: "julianus_vdk", gen: 3, x: 624, y: 656, branch: "vdk", group: "vdk-stam",
     name: "Julianus Jacobus van den Kerkhoff", dates: "20-08-1901 – 01-02-1925", religion: "Ned. Herv.",
     tier: "Primair archief",
     birth: "20 augustus 1901, Rotterdam", death: "1 februari 1925, Schiedam (23 jr.)",
@@ -1451,7 +1451,7 @@ const PEOPLE = [
     sources: ["R6"]
   },
   {
-    id: "johanna1_vdk", gen: 3, x: 30, y: 868, branch: "vdk", group: "vdk-stam",
+    id: "johanna1_vdk", gen: 3, x: 822, y: 656, branch: "vdk", group: "vdk-stam",
     name: "Johanna Cornelia van den Kerkhoff (I)", dates: "30-04-1903 – 20-10-1903", religion: "Ned. Herv.",
     tier: "Primair archief",
     birth: "30 april 1903, Rotterdam", death: "20 oktober 1903, Rotterdam (5 maanden oud)",
@@ -1459,7 +1459,7 @@ const PEOPLE = [
     sources: ["R6"]
   },
   {
-    id: "petrus_vdk_jr", gen: 3, x: 248, y: 868, branch: "vdk", group: "vdk-stam",
+    id: "petrus_vdk_jr", gen: 3, x: 1020, y: 656, branch: "vdk", group: "vdk-stam",
     name: "Petrus Martinus van den Kerkhoff (jr.)", dates: "01-06-1904 – ?", religion: "Ned. Herv.",
     tier: "Primair archief",
     birth: "1 juni 1904, Rotterdam", death: "Onbekend",
@@ -1469,7 +1469,7 @@ const PEOPLE = [
     sources: ["R6"]
   },
   {
-    id: "johanna2_vdk", gen: 3, x: 30, y: 974, branch: "vdk", group: "vdk-stam",
+    id: "johanna2_vdk", gen: 3, x: 1218, y: 656, branch: "vdk", group: "vdk-stam",
     name: "Johanna Cornelia van den Kerkhoff (II)", dates: "03-12-1906 – ?", religion: "Ned. Herv.",
     tier: "Primair archief",
     birth: "3 december 1906, Rotterdam", death: "Onbekend",
@@ -1479,7 +1479,7 @@ const PEOPLE = [
     sources: ["R6"]
   },
   {
-    id: "breggitha_stam", gen: 3, x: 480, y: 530, branch: "stam", group: "vdk-stam", ww2Survivor: true,
+    id: "breggitha_stam", gen: 3, x: 1440, y: 530, branch: "stam", group: "vdk-stam", ww2Survivor: true,
     name: "Breggitha Engelina Stam", dates: "29-05-1893 – 09-12-1977", religion: "R.C. (ouderlijk gezin)",
     tier: "Primair archief",
     birth: "29 mei 1893, Den Helder", death: "9 december 1977, Sassenheim (84 jr., sec.)",
@@ -1488,7 +1488,7 @@ const PEOPLE = [
     sources: ["N1", "N2", "N3", "N4", "N5"]
   },
   {
-    id: "simon_trompetter", gen: 3, x: 1020, y: 530, branch: "foster", group: "degroot-alter", ww2Survivor: true,
+    id: "simon_trompetter", gen: 3, x: 1980, y: 530, branch: "foster", group: "degroot-alter", ww2Survivor: true,
     name: "Simon Trompetter", dates: "08-11-1897 – 18-09-1954", religion: "N.I.",
     tier: "Primair archief (oud-pleegbroer)",
     birth: "8 november 1897, Amsterdam", death: "18 september 1954, Amsterdam (akte 10-257)",
@@ -1498,7 +1498,7 @@ const PEOPLE = [
     sources: ["K4", "K4b"]
   },
   {
-    id: "eliazar_degroot", gen: 3, x: 1260, y: 530, branch: "degroot", group: "degroot-alter", ww2Survivor: true,
+    id: "eliazar_degroot", gen: 3, x: 2220, y: 530, branch: "degroot", group: "degroot-alter", ww2Survivor: true,
     name: "Eliazar de Groot", dates: "25-01-1897 – 09-09-1964", religion: "N.I.",
     tier: "Primair archief",
     birth: "25 januari 1897, Delft", death: "9 september 1964, Heemstede (67 jr., onverwachts; gecremeerd Westerveld)",
@@ -1508,7 +1508,7 @@ const PEOPLE = [
     sources: ["R1", "R2", "R4", "A2", "A2b", "A3", "G2", "K3", "K4", "K4b", "K5"]
   },
   {
-    id: "sara_alter", gen: 3, x: 1530, y: 530, branch: "degroot", group: "degroot-alter", ww2Survivor: true,
+    id: "sara_alter", gen: 3, x: 2490, y: 530, branch: "degroot", group: "degroot-alter", ww2Survivor: true,
     name: "Sara Alter", dates: "14-05-1902 – 19-03-1971", religion: "N.I.",
     tier: "Primair archief",
     birth: "14 mei 1902 (10:00), Den Haag (akte 2311)",
@@ -1518,7 +1518,7 @@ const PEOPLE = [
     sources: ["R1", "R2", "H2", "A4", "K3", "K4", "K5"]
   },
   {
-    id: "duifje_degroot", gen: 3, x: 630, y: 656, branch: "degroot", group: "degroot-alter", ww2: true,
+    id: "duifje_degroot", gen: 3, x: 1590, y: 656, branch: "degroot", group: "degroot-alter", ww2: true,
     name: "Duifje de Groot", dates: "05-01-1896 – 10-09-1943", religion: "N.I.",
     tier: "Primair archief / Joods Monument",
     birth: "5 januari 1896, Delft", death: "10 september 1943, Auschwitz (vermoord, 47 jr.)",
@@ -1528,7 +1528,7 @@ const PEOPLE = [
     sources: ["R4", "JM-Duifje / Anna / Sara", "F1", "F2"]
   },
   {
-    id: "sara1_degroot", gen: 3, x: 832, y: 656, branch: "degroot", group: "degroot-alter",
+    id: "sara1_degroot", gen: 3, x: 1792, y: 656, branch: "degroot", group: "degroot-alter",
     name: "Sara de Groot (I)", dates: "13-12-1897 – 16-12-1897", religion: "N.I.",
     tier: "Secundair / archiefbevestigd",
     birth: "13 december 1897, Delft", death: "16 december 1897, Delft (3 dagen oud)",
@@ -1536,7 +1536,7 @@ const PEOPLE = [
     sources: ["G2"]
   },
   {
-    id: "sara2_degroot", gen: 3, x: 1034, y: 656, branch: "degroot", group: "degroot-alter", ww2: true,
+    id: "sara2_degroot", gen: 3, x: 1994, y: 656, branch: "degroot", group: "degroot-alter", ww2: true,
     name: "Sara Turksma–de Groot (II)", dates: "28-11-1898 – 1944", religion: "N.I.",
     tier: "Primair archief / Joods Monument",
     birth: "28 november 1898, Delft", death: "1944, Auschwitz (vermoord)",
@@ -1545,7 +1545,7 @@ const PEOPLE = [
     sources: ["R4", "JM-Duifje / Anna / Sara", "F1", "F2"]
   },
   {
-    id: "emanuel_degroot", gen: 3, x: 1236, y: 656, branch: "degroot", group: "degroot-alter",
+    id: "emanuel_degroot", gen: 3, x: 2196, y: 656, branch: "degroot", group: "degroot-alter",
     name: "Emanuel de Groot", dates: "09-05-1900 – 17-02-1917", religion: "N.I.",
     tier: "Primair archief + grafsteen",
     birth: "9 mei 1900, Delft (akte 388)", death: "17 februari 1917, Rotterdam (akte 1031, 16 jr.)",
@@ -1554,7 +1554,7 @@ const PEOPLE = [
     sources: ["R4", "G1"]
   },
   {
-    id: "izaak_degroot", gen: 3, x: 1550, y: 656, branch: "degroot", group: "degroot-alter", ww2: true,
+    id: "izaak_degroot", gen: 3, x: 2510, y: 656, branch: "degroot", group: "degroot-alter", ww2: true,
     name: "Izaak (Isaak) de Groot", dates: "15-06-1902 – 15-01-1944", religion: "N.I.",
     tier: "Primair archief / Joods Monument",
     birth: "15 juni 1902, Delft", death: "15 januari 1944, Auschwitz (vermoord, 41 jr.)",
@@ -1563,7 +1563,7 @@ const PEOPLE = [
     sources: ["R4", "G2"]
   },
   {
-    id: "samuel_degroot", gen: 3, x: 1752, y: 656, branch: "degroot", group: "degroot-alter", ww2: true,
+    id: "samuel_degroot", gen: 3, x: 2712, y: 656, branch: "degroot", group: "degroot-alter", ww2: true,
     name: "Samuel de Groot", dates: "14-08-1903 – 31-03-1944", religion: "N.I.",
     tier: "Primair archief / Joods Monument",
     birth: "14 augustus 1903, Delft", death: "31 maart 1944, Auschwitz (vermoord, 40 jr.)",
@@ -1572,7 +1572,7 @@ const PEOPLE = [
     sources: ["R4", "F1", "F2", "G2"]
   },
   {
-    id: "anna_degroot", gen: 3, x: 1954, y: 656, branch: "degroot", group: "degroot-alter", ww2: true,
+    id: "anna_degroot", gen: 3, x: 2914, y: 656, branch: "degroot", group: "degroot-alter", ww2: true,
     name: "Anna van Wittene–de Groot", dates: "19-01-1905 – 10-09-1943", religion: "N.I.",
     tier: "Primair archief / Joods Monument",
     birth: "19 januari 1905, Delft", death: "10 september 1943, Auschwitz (vermoord, 38 jr.)",
@@ -1581,7 +1581,7 @@ const PEOPLE = [
     sources: ["R4", "JM-Duifje / Anna / Sara", "F1", "F2"]
   },
   {
-    id: "sophie_mok", gen: 3, x: 1770, y: 530, branch: "mok", group: "degroot-alter", ww2: true,
+    id: "sophie_mok", gen: 3, x: 2730, y: 530, branch: "mok", group: "degroot-alter", ww2: true,
     name: "Sophie Mok (Bessem–Mok)", dates: "28-05-1911 – 31-01-1944", religion: "N.I.",
     tier: "Primair archief / Joods Monument",
     birth: "28 mei 1911, Delft", death: "31 januari 1944, Auschwitz (vermoord, 32 jr.)",
@@ -1590,7 +1590,7 @@ const PEOPLE = [
     sources: ["R4", "JM-Sophie"]
   },
   {
-    id: "marcus_mok", gen: 3, x: 1975, y: 530, branch: "mok", group: "degroot-alter", ww2: true,
+    id: "marcus_mok", gen: 3, x: 2935, y: 530, branch: "mok", group: "degroot-alter", ww2: true,
     name: "Marcus Mok", dates: "10-09-1912* – 10-05-1945", religion: "N.I.",
     tier: "Primair archief / Joods Monument",
     birth: "10 september 1912, Delft [R4] ([G2] vermeldt 18-09-1912 — te checken via geboorteakte Delft)",
@@ -1600,7 +1600,7 @@ const PEOPLE = [
     sources: ["R4", "G2", "JM-Marcus"]
   },
   {
-    id: "rebecca_spetter", gen: 3, x: 2180, y: 530, branch: "degroot", group: "degroot-alter", ww2: true,
+    id: "rebecca_spetter", gen: 3, x: 3140, y: 530, branch: "degroot", group: "degroot-alter", ww2: true,
     name: "Rebecca Spetter–Alter & Eduard Alter", dates: "1908–1943 / 1913–1942", religion: "N.I.",
     tier: "Primair archief / Joods Monument",
     birth: "Rebecca: 17/27-08-1908 Rotterdam; Eduard: 15-06-1913 Rotterdam",
@@ -1612,7 +1612,7 @@ const PEOPLE = [
 
   // GEN IV
   {
-    id: "johan_vdk", gen: 4, x: 760, y: 845, branch: "vdk", group: "vdk-stam", ww2Survivor: true,
+    id: "johan_vdk", gen: 4, x: 1720, y: 845, branch: "vdk", group: "vdk-stam", ww2Survivor: true,
     name: "Johan ('Boy') van den Kerkhoff", dates: "ca. 1925/26 – ?", religion: "Onbekend",
     tier: "Eigentijdse krant / Familie",
     birth: "ca. 1925–1926 (16 jr. in okt. 1942 blijkens brief Koos)",
@@ -1622,7 +1622,7 @@ const PEOPLE = [
     sources: ["K3", "K5", "M1"]
   },
   {
-    id: "henriette_degroot", gen: 4, x: 990, y: 845, branch: "degroot", group: "degroot-alter", ww2Survivor: true,
+    id: "henriette_degroot", gen: 4, x: 1950, y: 845, branch: "degroot", group: "degroot-alter", ww2Survivor: true,
     name: "Henriette ('Jetty') de Groot", dates: "26-03-1926 – ?", religion: "N.I.",
     tier: "Primair archief / Krant",
     birth: "26 maart 1926, Rotterdam (geboorteakte openbaar op 1 jan. 2027)",
@@ -1632,7 +1632,7 @@ const PEOPLE = [
     sources: ["R2", "A1", "A3", "K3", "K5", "M1"]
   },
   {
-    id: "nico_degroot", gen: 4, x: 1420, y: 845, branch: "degroot", group: "degroot-alter", ww2Survivor: true,
+    id: "nico_degroot", gen: 4, x: 2380, y: 845, branch: "degroot", group: "degroot-alter", ww2Survivor: true,
     name: "Nico de Groot", dates: "21-12-1933 – ?", religion: "N.I.",
     tier: "Primair archief / Krant",
     birth: "21 december 1933, Rotterdam (geboorteakte gesloten t/m 2033/2034)",
@@ -1642,7 +1642,7 @@ const PEOPLE = [
     sources: ["R2", "A2", "K3", "K5", "M1"]
   },
   {
-    id: "ej_moolenaar", gen: 4, x: 1630, y: 845, branch: "degroot", group: "degroot-alter", uncertain: true,
+    id: "ej_moolenaar", gen: 4, x: 2590, y: 845, branch: "degroot", group: "degroot-alter", uncertain: true,
     name: "E. J. Moolenaar ('Mariska'?)", dates: "20e eeuw", religion: "Onbekend",
     tier: "Eigentijdse krant / Mondeling",
     birth: "Onbekend", death: "Onbekend",
@@ -1654,7 +1654,7 @@ const PEOPLE = [
 
   // GEN V
   {
-    id: "elizabeth_vdk", gen: 5, x: 640, y: 1010, branch: "vdk", group: "vdk-stam",
+    id: "elizabeth_vdk", gen: 5, x: 1600, y: 1010, branch: "vdk", group: "vdk-stam",
     name: "Elizabeth ('Liesje') van den Kerkhoff", dates: "geb. vóór 09-09-1964", religion: "—",
     tier: "Eigentijdse krant / Familie",
     birth: "Vóór 9 september 1964, Haarlem", death: "In leven",
@@ -1662,7 +1662,7 @@ const PEOPLE = [
     sources: ["K3", "K5", "F1/F2", "M1"]
   },
   {
-    id: "robert_vdk", gen: 5, x: 860, y: 1010, branch: "vdk", group: "vdk-stam",
+    id: "robert_vdk", gen: 5, x: 1820, y: 1010, branch: "vdk", group: "vdk-stam",
     name: "Robert Elia ('Robbie') van den Kerkhoff", dates: "vóór 09-09-1964 – 03-06-2022", religion: "—",
     tier: "Eigentijdse krant / Familie",
     birth: "Vóór 9 september 1964, Haarlem", death: "3 juni 2022",
@@ -1670,7 +1670,7 @@ const PEOPLE = [
     sources: ["K3", "K5", "M1"]
   },
   {
-    id: "suzanne_korevaar", gen: 5, x: 1066, y: 1010, branch: "stam", group: "vdk-stam", uncertain: true,
+    id: "suzanne_korevaar", gen: 5, x: 2026, y: 1010, branch: "stam", group: "vdk-stam", uncertain: true,
     name: "Suzanne Wilhelmina Korevaar", dates: "Moederskant (nog te onderzoeken)", religion: "—",
     tier: "Familieopgave [M1]",
     birth: "Onbekend", death: "—",
@@ -1678,7 +1678,7 @@ const PEOPLE = [
     sources: ["M1"]
   },
   {
-    id: "erik_degroot", gen: 5, x: 1340, y: 1010, branch: "degroot", group: "degroot-alter",
+    id: "erik_degroot", gen: 5, x: 2300, y: 1010, branch: "degroot", group: "degroot-alter",
     name: "Erik / Eric de Groot", dates: "geb. vóór 09-09-1964", religion: "—",
     tier: "Eigentijdse krant / Familie",
     birth: "Vóór 9 september 1964 (Heemstede)", death: "—",
@@ -1686,7 +1686,7 @@ const PEOPLE = [
     sources: ["K3", "K5", "M1"]
   },
   {
-    id: "ernst_degroot", gen: 5, x: 1546, y: 1010, branch: "degroot", group: "degroot-alter",
+    id: "ernst_degroot", gen: 5, x: 2506, y: 1010, branch: "degroot", group: "degroot-alter",
     name: "Ernst de Groot", dates: "geb. 1964–1971", religion: "—",
     tier: "Eigentijdse krant / Familie",
     birth: "Tussen 11-09-1964 en 19-03-1971 (Heemstede)", death: "—",
@@ -1694,7 +1694,7 @@ const PEOPLE = [
     sources: ["K5", "M1"]
   },
   {
-    id: "edwin_degroot", gen: 5, x: 1752, y: 1010, branch: "degroot", group: "degroot-alter",
+    id: "edwin_degroot", gen: 5, x: 2712, y: 1010, branch: "degroot", group: "degroot-alter",
     name: "Edwin de Groot", dates: "geb. 1964–1971", religion: "—",
     tier: "Eigentijdse krant / Familie",
     birth: "Tussen 11-09-1964 en 19-03-1971 (Heemstede)", death: "—",
@@ -1705,7 +1705,7 @@ const PEOPLE = [
 
   // GEN VI
   {
-    id: "reinout_vdk", gen: 6, x: 850, y: 1170, branch: "vdk", group: "vdk-stam",
+    id: "reinout_vdk", gen: 6, x: 1810, y: 1170, branch: "vdk", group: "vdk-stam",
     name: "Reinout van den Kerkhoff", dates: "Gen. VI", religion: "—",
     tier: "Familieopgave [M1]",
     birth: "—", death: "—",
@@ -1713,7 +1713,7 @@ const PEOPLE = [
     sources: ["M1"]
   },
   {
-    id: "charlotte_vdk", gen: 6, x: 1066, y: 1170, branch: "vdk", group: "vdk-stam",
+    id: "charlotte_vdk", gen: 6, x: 2026, y: 1170, branch: "vdk", group: "vdk-stam",
     name: "Charlotte van den Kerkhoff", dates: "Gen. VI • Samensteller", religion: "—",
     tier: "Familieopgave [M1]",
     birth: "—", death: "—",
@@ -1753,9 +1753,9 @@ const DESCENTS = [
   { p1: "jacobus_lobensteijn", p2: "hendrika_vdbos", children: ["cornelia_lobensteijn"], type: "first", dropY: 312 },
   { p1: "eliazar_alter_sr", p2: "saartje_kuijt", children: ["jetje_alter", "noach_alter"], type: "first", dropY: 306 },
   { p1: "meijer_d_alter", p2: "rebecca_crevel", children: ["sophia_alter"], type: "first", dropY: 312 },
-  { p1: "petrus_vdk", p2: "cornelia_lobensteijn", children: ["koos_vdk"], spineChildren: ["willem_vdk_jr", "hendrika_vdk", "anthonius_vdk", "julianus_vdk", "johanna1_vdk", "petrus_vdk_jr", "johanna2_vdk"], spineX: 233, type: "first", dropY: 482 },
+  { p1: "petrus_vdk", p2: "cornelia_lobensteijn", children: ["koos_vdk"], subChildren: ["willem_vdk_jr", "hendrika_vdk", "anthonius_vdk", "julianus_vdk", "johanna1_vdk", "petrus_vdk_jr", "johanna2_vdk"], trunkX: 1190, subDropY: 636, type: "first", dropY: 482 },
   { p1: "jozef_stam", p2: "grietje_hopman", children: ["breggitha_stam"], type: "first", dropY: 494 },
-  { p1: "abraham_degroot", p2: "jetje_alter", children: ["eliazar_degroot"], subChildren: ["duifje_degroot", "sara1_degroot", "sara2_degroot", "emanuel_degroot", "izaak_degroot", "samuel_degroot", "anna_degroot"], trunkX: 1234, subDropY: 636, type: "first", dropY: 482 },
+  { p1: "abraham_degroot", p2: "jetje_alter", children: ["eliazar_degroot"], subChildren: ["duifje_degroot", "sara1_degroot", "sara2_degroot", "emanuel_degroot", "izaak_degroot", "samuel_degroot", "anna_degroot"], trunkX: 2194, subDropY: 636, type: "first", dropY: 482 },
   { p1: "jetje_alter", p2: "machiel_mok", children: ["sophie_mok", "marcus_mok"], type: "second", dropY: 496 },
   { p1: "noach_alter", p2: "sophia_alter", children: ["sara_alter", "rebecca_spetter"], type: "first", dropY: 472 },
   { p1: "koos_vdk", p2: "breggitha_stam", children: ["johan_vdk"], type: "first", dropY: 793 },
@@ -1863,10 +1863,10 @@ function applyTransform() {
 function fitTree() {
   const rect = stage.getBoundingClientRect();
   if (!rect.width || !rect.height) return;
-  const scaleX = (rect.width - 28) / 2480;
+  const scaleX = (rect.width - 28) / 3440;
   const scaleY = (rect.height - 28) / 1310;
-  state.zoom = Math.max(0.32, Math.min(0.95, Math.min(scaleX, scaleY)));
-  state.panX = Math.max(12, (rect.width - 2480 * state.zoom) / 2);
+  state.zoom = Math.max(0.24, Math.min(0.95, Math.min(scaleX, scaleY)));
+  state.panX = Math.max(12, (rect.width - 3440 * state.zoom) / 2);
   state.panY = 12;
   applyTransform();
 }
@@ -2030,8 +2030,7 @@ function renderTree() {
   const q = state.search.trim().toLowerCase();
   let html = "";
   genLabels.forEach(g => {
-    const tagLeft = (g.y === 815 || g.y === 981) ? " style=\"left:490px;\"" : "";
-    html += `<div class="gen-band" style="top:${g.y}px;"><span class="gen-tag"${tagLeft}>${g.text}</span></div>`;
+    html += `<div class="gen-band" style="top:${g.y}px;"><span class="gen-tag">${g.text}</span></div>`;
   });
 
   PEOPLE.forEach(p => {
